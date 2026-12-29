@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ケミカル・ラブ！ 〜恋と分子の共通テスト〜</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Zen Maru Gothic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Zen Maru Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      min-height: 100vh;
+      transition: background 0.8s ease;
+    }
+
+    /* 時間帯別背景グラデーション（mix-blend-mode: multiplyが綺麗になじむ明るめパステル） */
+    .bg-morning {
+      background: linear-gradient(160deg, #f0f9ff 0%, #fefce8 48%, #ffedd5 100%);
+    }
+    .bg-afterschool {
+      background: linear-gradient(160deg, #fef3c7 0%, #fed7aa 48%, #fbcfe8 100%);
+    }
+    .bg-night {
+      background: linear-gradient(160deg, #e0e7ff 0%, #ddd6fe 50%, #f5d0fe 100%);
+    }
+
+    /* 背景シート（3行構成：上段3列・中段3列・下段4列） */
+    .bg-scene-layer {
+      background-image: url('bg_sheet.png');
+      background-repeat: no-repeat;
+      transition: background-position 0.5s ease, background-size 0.5s ease;
+    }
+    /* 上段（3分割・学校）：background-size: 300% 300% */
+    .bg-classroom-sunset { background-size: 300% 300%; background-position: 0% 0%; }
+    .bg-classroom-day    { background-size: 300% 300%; background-position: 50% 0%; }
+    .bg-library          { background-size: 300% 300%; background-position: 100% 0%; }
+
+    /* 中段（3分割・通常デート）：background-size: 300% 300% */
+    .bg-park             { background-size: 300% 300%; background-position: 0% 50%; }
+    .bg-aquarium         { background-size: 300% 300%; background-position: 50% 50%; }
+    .bg-cafe             { background-size: 300% 300%; background-position: 100% 50%; }
+
+    /* 下段（4分割・季節＆特別デート）：background-size: 400% 300% */
+    .bg-festival         { background-size: 400% 300%; background-position: 0% 100%; }
+    .bg-beach            { background-size: 400% 300%; background-position: 33.333% 100%; }
+    .bg-pool             { background-size: 400% 300%; background-position: 66.666% 100%; }
+    .bg-winter           { background-size: 400% 300%; background-position: 100% 100%; }
+
+    /* 背景の上で立ち絵(mix-blend-mode: multiply)を綺麗に見せるソフトオーバーレイ */
+    .scene-overlay {
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.28) 0%,
+        rgba(255, 255, 255, 0.52) 55%,
+        rgba(255, 255, 255, 0.72) 100%
+      );
+      pointer-events: none;
+    }
+
+    /* ガラスモーフィズム */
+    .glass {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1.5px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 8px 32px rgba(31, 38, 135, 0.1);
+    }
+
+    /* Live2D風 呼吸アニメーション */
+    @keyframes breathe {
+      0%, 100% { transform: translateY(0px) scale(1); }
+      50% { transform: translateY(-4px) scale(1.015); }
+    }
+    @keyframes floatHeart {
+      0% { transform: translateY(0) scale(0.8); opacity: 1; }
+      100% { transform: translateY(-60px) scale(1.35); opacity: 0; }
+    }
+    @keyframes popIn {
+      0% { transform: scale(0.94); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* スプライト立ち絵スタイル */
+    .sprite-viewport {
+      width: 240px;
+      height: 290px;
+      background-repeat: no-repeat;
+      mix-blend-mode: multiply;
+      animation: breathe 3.8s ease-in-out infinite;
+      transform-origin: center bottom;
+      transition: background-position 0.25s ease, transform 0.25s ease;
+      filter: contrast(1.02) saturate(1.03);
+    }
+    @media (min-width: 640px) {
+      .sprite-viewport {
+        width: 270px;
+        height: 315px;
+      }
+    }
+    .sprite-viewport-sm {
+      width: 140px;
+      height: 170px;
+      background-repeat: no-repeat;
+      mix-blend-mode: multiply;
+      transition: background-position 0.2s ease;
+    }
+
+    .pop-in {
+      animation: popIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .heart-particle {
+      position: absolute;
+      pointer-events: none;
+      animation: floatHeart 1.15s ease-out forwards;
+      font-size: 1.5rem;
+      z-index: 40;
+    }
+
+    /* ボタンスタイル */
+    .btn-game {
+      transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-game:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+    .btn-game:active:not(:disabled) {
+      transform: translateY(0px) scale(0.98);
+    }
+    .btn-game:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+    }
+
+    /* スマホで横並びタブを使う場合にも文字が切れないよう調整 */
+    .tab-btn-responsive {
+      font-size: 11px;
+      padding: 6px 4px;
+      white-space: nowrap;
+    }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.5); border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-afterschool text-slate-800">
+  <div id="app" class="min-h-screen flex flex-col max-w-5xl mx-auto px-3 sm:px-5 pb-6 pt-3">
+
+    <!-- ヘッダー / ステータスバー -->
+    <header class="glass rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 mb-4 sticky top-2 z-30">
+      <div class="flex items-center gap-2.5 cursor-pointer" onclick="goHome()">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-pink-400 to-rose-500 text-white font-black shadow">C</span>
+        <div>
+          <h1 class="text-sm sm:text-base font-black text-slate-800 leading-tight">ケミカル・ラブ！</h1>
+          <p class="text-[11px] text-slate-500 font-medium">恋と分子の共通テスト</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-bold">
+        <!-- 所持金 -->
+        <div class="flex items-center gap-1.5 bg-amber-100/90 text-amber-800 px-3 py-1.5 rounded-full border border-amber-200">
+          <span>💰</span>
+          <span id="status-money">¥1,500</span>
+        </div>
+
+        <!-- 時間帯切替 -->
+        <button id="btn-time-toggle" onclick="cycleTime()" class="btn-game flex items-center gap-1.5 bg-sky-100/90 hover:bg-sky-200 text-sky-800 px-3 py-1.5 rounded-full border border-sky-200">
+          <span id="time-icon">🌇</span>
+          <span id="time-label">放課後</span>
+        </button>
+
+        <!-- 選択中ヒロイン -->
+        <div class="flex items-center gap-1.5 bg-pink-100/90 text-pink-800 px-3 py-1.5 rounded-full border border-pink-200">
+          <span>♥</span>
+          <span id="status-heroine">白川 栞</span>
+          <span id="status-rank" class="bg-white/80 px-2 py-0.5 rounded-full text-[11px]">知り合い</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- メインコンテンツ領域 -->
+    <main class="flex-1 flex flex-col">
+
+      <!-- 画面1: ホーム画面 -->
+      <section id="screen-home" class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch flex-1">
+        <!-- 左/中央: ヒロイン立ち絵エリア -->
+        <div id="home-scene-card" class="glass bg-scene-layer bg-classroom-sunset rounded-3xl p-4 sm:p-5 flex flex-col justify-between relative overflow-hidden min-h-[450px] lg:col-span-7">
+          <div class="absolute inset-0 scene-overlay z-0"></div>
+
+          <!-- 上部バッジ -->
+          <div class="relative z-10 flex flex-wrap items-center justify-between gap-2">
+            <span id="home-heroine-tag" class="bg-white/85 text-slate-700 text-xs font-bold px-3 py-1 rounded-full shadow-sm border border-white">
+              担当：無機化学（非金属・気体・酸塩基）
+            </span>
+            <div class="flex items-center gap-2 bg-white/85 px-3 py-1 rounded-full shadow-sm">
+              <span class="text-pink-500 text-xs font-black">好感度</span>
+              <div class="w-20 sm:w-24 h-2.5 bg-pink-100 rounded-full overflow-hidden">
+                <div id="home-affection-bar" class="h-full bg-gradient-to-r from-pink-400 to-rose-500 transition-all duration-500" style="width: 15%;"></div>
+              </div>
+              <span id="home-affection-num" class="text-xs font-black text-rose-600">15</span>
+            </div>
+          </div>
+
+          <!-- 立ち絵ステージ -->
+          <div id="home-char-stage" class="relative z-10 flex-1 flex items-end justify-center my-1 min-h-[285px]">
+            <!-- JSでスプライト立ち絵を描画 -->
+          </div>
+
+          <!-- セリフ吹き出し -->
+          <div class="relative z-10 bg-white/95 rounded-2xl p-3.5 sm:p-4 shadow-md border-2 border-pink-100">
+            <div class="flex items-center justify-between mb-1">
+              <span id="home-dialogue-name" class="text-xs font-black px-2.5 py-0.5 rounded-full bg-pink-500 text-white">白川 栞</span>
+              <button onclick="refreshHomeDialogue()" class="text-[11px] font-bold text-slate-400 hover:text-pink-500 transition">💬 話しかける</button>
+            </div>
+            <p id="home-dialogue-text" class="text-sm sm:text-base font-medium text-slate-700 leading-relaxed min-h-[48px]">
+              放課後の図書室、静かで落ち着きますね。……あ、もしよかったら一緒に化学の復習、しませんか？
+            </p>
+          </div>
+        </div>
+
+        <!-- 右: キャラ切替＆メニュー -->
+        <div class="lg:col-span-5 flex flex-col gap-4">
+          <div class="glass rounded-3xl p-4">
+            <h2 class="text-xs font-black text-slate-500 uppercase tracking-wider mb-2.5">ヒロイン選択（全員解放済み）</h2>
+            <div id="heroine-selector" class="grid grid-cols-2 gap-2">
+              <!-- JSで生成 -->
+            </div>
+          </div>
+
+          <div class="glass rounded-3xl p-4 flex-1 flex flex-col justify-between gap-2.5">
+            <h2 class="text-xs font-black text-slate-500 uppercase tracking-wider">メニュー</h2>
+            <div class="grid grid-cols-1 gap-2.5 flex-1">
+              <button onclick="startQuizMode('heroine')" class="btn-game w-full bg-gradient-to-r from-pink-500 to-rose-500 text-white rounded-2xl p-3.5 flex items-center justify-between shadow-md">
+                <div class="text-left min-w-0">
+                  <div class="font-black text-sm sm:text-base">📖 会話クイズで学ぶ</div>
+                  <div class="text-[11px] text-pink-100">制服で一緒に勉強！正解で好感度UP</div>
+                </div>
+                <span class="text-xl shrink-0 ml-2">→</span>
+              </button>
+
+              <button onclick="startTutorMode()" class="btn-game w-full bg-gradient-to-r from-amber-400 to-orange-500 text-white rounded-2xl p-3.5 flex items-center justify-between shadow-md">
+                <div class="text-left min-w-0">
+                  <div class="font-black text-sm sm:text-base whitespace-nowrap">💼 家庭教師バイト</div>
+                  <div class="text-[11px] text-amber-100">友達に教えて報酬（¥1,000〜）をゲット</div>
+                </div>
+                <span class="text-xl shrink-0 ml-2">→</span>
+              </button>
+
+              <div class="grid grid-cols-2 gap-2.5">
+                <button onclick="openShop()" class="btn-game bg-gradient-to-br from-emerald-400 to-teal-500 text-white rounded-2xl p-3 text-left shadow">
+                  <div class="font-black text-sm">🎁 ショップ</div>
+                  <div class="text-[11px] text-emerald-100">プレゼント購入</div>
+                </button>
+                <button onclick="openReviewNotebook()" class="btn-game bg-gradient-to-br from-indigo-400 to-blue-500 text-white rounded-2xl p-3 text-left shadow">
+                  <div class="font-black text-sm">📝 復習ノート</div>
+                  <div class="text-[11px] text-indigo-100">弱点問題 (<span id="review-count">0</span>)</div>
+                </button>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2.5">
+                <button onclick="openDateSelector()" class="btn-game bg-gradient-to-br from-fuchsia-500 to-purple-500 text-white rounded-2xl p-3 text-left shadow">
+                  <div class="font-black text-sm">🎡 デート</div>
+                  <div class="text-[11px] text-purple-100">私服・浴衣・冬・水着</div>
+                </button>
+                <button onclick="openGallery()" class="btn-game bg-gradient-to-br from-sky-500 to-cyan-500 text-white rounded-2xl p-3 text-left shadow">
+                  <div class="font-black text-sm">🖼️ ギャラリー</div>
+                  <div class="text-[11px] text-sky-100">立ち絵・表情ビューア</div>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 画面2: 会話クイズ / 家庭教師バイト / デート共通ステージ -->
+      <section id="screen-quiz" class="hidden flex-1 flex flex-col gap-3 pop-in">
+        <div id="quiz-scene-card" class="glass bg-scene-layer bg-classroom-sunset rounded-3xl p-4 sm:p-5 flex-1 flex flex-col justify-between relative overflow-hidden transition-all duration-500">
+          <div class="absolute inset-0 scene-overlay z-0"></div>
+          <!-- 上部ナビ -->
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2 relative z-10">
+            <button onclick="goHome()" class="btn-game bg-white/90 hover:bg-white text-slate-700 text-xs font-bold px-3 py-1.5 rounded-full shadow-sm">← ホームに戻る</button>
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="quiz-mode-badge" class="bg-pink-500 text-white text-xs font-black px-3 py-1 rounded-full shadow-sm">会話クイズ</span>
+              <span id="quiz-outfit-badge" class="bg-white/85 text-slate-700 text-xs font-bold px-2.5 py-1 rounded-full shadow-sm">制服</span>
+              <span id="quiz-streak-badge" class="hidden bg-amber-400 text-white text-xs font-black px-2.5 py-1 rounded-full shadow-sm">🔥 0連続正解</span>
+            </div>
+          </div>
+
+          <!-- 立ち絵ステージ -->
+          <div id="quiz-char-stage" class="flex items-end justify-center min-h-[260px] sm:min-h-[290px] relative z-10">
+            <!-- JSでスプライト立ち絵を描画 -->
+          </div>
+
+          <!-- 会話・問題・選択肢 -->
+          <div class="bg-white/95 rounded-2xl p-4 sm:p-5 shadow-lg border-2 border-pink-100 relative z-10">
+            <div class="flex items-center justify-between mb-1.5">
+              <span id="quiz-speaker-name" class="text-xs font-black px-2.5 py-0.5 rounded-full bg-pink-500 text-white">白川 栞</span>
+              <span id="quiz-topic-tag" class="text-[11px] font-bold text-slate-500 bg-slate-100 px-2 py-0.5 rounded-full">無機化学</span>
+            </div>
+
+            <p id="quiz-intro" class="text-xs sm:text-sm text-slate-500 font-medium mb-2"></p>
+            <h3 id="quiz-question" class="text-sm sm:text-base font-black text-slate-800 leading-relaxed mb-3.5"></h3>
+
+            <div id="quiz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+
+            <div id="quiz-result-box" class="hidden mt-4 p-3.5 rounded-xl border-2 pop-in">
+              <div class="flex items-center justify-between mb-1">
+                <span id="quiz-result-title" class="font-black text-sm"></span>
+                <span id="quiz-reward-text" class="text-xs font-black px-2 py-0.5 rounded-full"></span>
+              </div>
+              <p id="quiz-reaction" class="text-sm font-bold text-slate-700 mb-2"></p>
+              <div class="bg-white/85 rounded-lg p-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed border border-slate-200">
+                <span class="font-black text-indigo-600">【ワンポイント解説】</span>
+                <span id="quiz-explanation"></span>
+              </div>
+              <div class="mt-3 flex justify-end gap-2">
+                <button id="btn-quiz-next" onclick="nextQuizQuestion()" class="btn-game bg-gradient-to-r from-pink-500 to-rose-500 text-white text-xs sm:text-sm font-black px-5 py-2 rounded-full shadow">
+                  次の問題へ →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 画面3: デート場所選択画面 -->
+      <section id="screen-date" class="hidden flex-1 flex flex-col gap-3 pop-in">
+        <div class="glass rounded-3xl p-4 sm:p-6 flex-1 flex flex-col">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <h2 class="text-lg sm:text-xl font-black text-slate-800">🎡 デート先を選ぼう</h2>
+              <p class="text-xs text-slate-500 font-medium">
+                <strong id="date-target-name" class="text-pink-600">白川 栞</strong> とお出かけ！行き先に合わせて<strong>私服・浴衣・冬服・水着</strong>へ自動着替えします。
+              </p>
+            </div>
+            <button onclick="goHome()" class="btn-game bg-white text-slate-700 text-xs font-bold px-3.5 py-2 rounded-full shadow-sm">← 戻る</button>
+          </div>
+
+          <div id="date-spots-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <!-- JSで生成 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 画面4: ショップ＆プレゼント -->
+      <section id="screen-shop" class="hidden flex-1 flex flex-col gap-3 pop-in">
+        <div class="glass rounded-3xl p-4 sm:p-6 flex-1 flex flex-col">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <h2 class="text-lg sm:text-xl font-black text-slate-800">🎁 プレゼントショップ</h2>
+              <p class="text-xs text-slate-500 font-medium">購入すると <strong id="shop-target-name" class="text-pink-600">白川 栞</strong> にプレゼントできます！</p>
+            </div>
+            <button onclick="goHome()" class="btn-game bg-white text-slate-700 text-xs font-bold px-3.5 py-2 rounded-full shadow-sm">← 戻る</button>
+          </div>
+
+          <div id="shop-feedback" class="hidden mb-4 p-3.5 rounded-2xl bg-pink-50 border-2 border-pink-200 flex items-center gap-4 pop-in">
+            <div id="shop-feedback-sprite" class="w-20 h-24 shrink-0 overflow-hidden flex items-end justify-center"></div>
+            <div>
+              <div id="shop-feedback-title" class="text-xs font-black text-pink-600"></div>
+              <p id="shop-feedback-text" class="text-sm font-bold text-slate-700 mt-0.5"></p>
+            </div>
+          </div>
+
+          <div id="shop-items" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+        </div>
+      </section>
+
+      <!-- 画面5: 復習ノート -->
+      <section id="screen-review" class="hidden flex-1 flex flex-col gap-3 pop-in">
+        <div class="glass rounded-3xl p-4 sm:p-6 flex-1 flex flex-col">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <h2 class="text-lg sm:text-xl font-black text-slate-800">📝 弱点復習ノート</h2>
+              <p class="text-xs text-slate-500 font-medium">間違えた問題が自動で記録されます。解き直して正解するとクリアできます！</p>
+            </div>
+            <button onclick="goHome()" class="btn-game bg-white text-slate-700 text-xs font-bold px-3.5 py-2 rounded-full shadow-sm">← 戻る</button>
+          </div>
+
+          <div id="review-list" class="flex-1 space-y-3 overflow-y-auto max-h-[520px] pr-1"></div>
+        </div>
+      </section>
+
+      <!-- 画面6: ギャラリー／立ち絵ビューア -->
+      <section id="screen-gallery" class="hidden flex-1 flex flex-col gap-3 pop-in">
+        <div class="glass rounded-3xl p-4 sm:p-6 flex-1 flex flex-col">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 class="text-lg sm:text-xl font-black text-slate-800">🖼️ ギャラリー / 立ち絵ビューア</h2>
+              <p class="text-xs text-slate-500 font-medium">全4キャラ × 全5衣装 × 全4表情のスプライト切り抜きをいつでも確認できます。</p>
+            </div>
+            <button onclick="goHome()" class="btn-game bg-white text-slate-700 text-xs font-bold px-3.5 py-2 rounded-full shadow-sm">← 戻る</button>
+          </div>
+
+          <!-- キャラ & 衣装セレクタ -->
+          <div class="flex flex-wrap gap-2 mb-3">
+            <div id="gallery-heroine-tabs" class="flex flex-wrap gap-1.5"></div>
+          </div>
+          <div class="flex flex-wrap gap-1.5 mb-5">
+            <div id="gallery-outfit-tabs" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <!-- 4表情プレビューグリッド -->
+          <div id="gallery-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 flex-1 items-stretch"></div>
+
+          <!-- 全10背景ビューア -->
+          <div class="mt-6 pt-5 border-t border-white/70">
+            <h3 class="text-sm font-black text-slate-800 mb-1">🏞️ 背景シート一覧（全10種）</h3>
+            <p class="text-[11px] text-slate-500 font-medium mb-3">上段3分割（学校）・中段3分割（通常デート）・下段4分割（季節＆特別デート）の切り出し確認です。</p>
+            <div id="gallery-bg-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5"></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    /*************************************************************************
+     * 1. スプライトシート定義（ファイル名・行・列マッピング）
+     *************************************************************************/
+    const OUTFIT_MAP = {
+      uniform:  { sheet: 'base',  rows: 2, row: 0, label: '制服' },
+      casual:   { sheet: 'base',  rows: 2, row: 1, label: 'デート私服' },
+      swimsuit: { sheet: 'extra', rows: 3, row: 0, label: '水着' },
+      yukata:   { sheet: 'extra', rows: 3, row: 1, label: '浴衣' },
+      winter:   { sheet: 'extra', rows: 3, row: 2, label: '冬服' }
+    };
+
+    const EXPRESSION_MAP = {
+      normal: { col: 0, label: '通常' },
+      happy:  { col: 1, label: '笑顔・喜び' },
+      shy:    { col: 2, label: '照れ・赤面' },
+      sad:    { col: 3, label: '困り・拗ね' }
+    };
+
+    const TIMES = [
+      { id: 'morning', label: '朝', icon: '🌅', bgClass: 'bg-morning' },
+      { id: 'afterschool', label: '放課後', icon: '🌇', bgClass: 'bg-afterschool' },
+      { id: 'night', label: '夜', icon: '🌙', bgClass: 'bg-night' }
+    ];
+
+    const HEROINES = {
+      shiori: {
+        id: 'shiori',
+        name: '白川 栞',
+        tag: '無機化学（非金属元素・気体・酸塩基）',
+        themeColor: '#3b82f6',
+        sheets: {
+          base: 'shiori_base.png',
+          extra: 'shiori_extra.png'
+        },
+        favoriteGifts: ['bookmark', 'herbtea'],
+        dialogues: {
+          morning: [
+            'おはようございます！朝の空気は澄んでいますね。今日も一日、頑張りましょう。',
+            '朝一番の図書室、窓から入る光が好きなんです。……あ、隣、空いてますよ？'
+          ],
+          afterschool: [
+            '放課後の図書室、静かで落ち着きますね。……あ、もしよかったら一緒に化学の復習、しませんか？',
+            'ふふ、こうして二人で勉強していると、あっという間に時間が過ぎてしまいますね。'
+          ],
+          night: [
+            'もうこんな時間ですね……。無理はしないでくださいね？私がずっと応援していますから。',
+            '夜遅くまで勉強するなんて偉いです。……温かいハーブティー、淹れましょうか？'
+          ],
+          correct: [
+            'ふふ、すごいです！大正解ですよ♪',
+            'さすがですね！私の説明、ちゃんと伝わっていたみたいで嬉しいです。',
+            'わあ、完璧です！……その調子で、私にももっと頼ってくださいね？'
+          ],
+          streak: [
+            'これで{n}連続正解ですね！もうすっかり無機化学マスターです……かっこいいです！',
+            'すごい、{n}問連続！私、ちょっとドキドキしてきちゃいました……♪'
+          ],
+          wrong: [
+            '惜しいです……でも大丈夫、間違えたところこそ覚え直すチャンスですから。',
+            'むぅ、ここは少し引っ掛けでしたね。次はきっとできますよ、一緒に確認しましょう？'
+          ],
+          giftFav: 'えっ……これを私に？すごく嬉しいです、大切にしますね……！',
+          giftOther: 'ありがとうございます。お気持ちが何より嬉しいです♪'
+        }
+      },
+      milk: {
+        id: 'milk',
+        name: '桃瀬 みるく',
+        tag: '有機化学（脂肪族・官能基・異性体）',
+        themeColor: '#ec4899',
+        sheets: {
+          base: 'milk_base.png',
+          extra: 'milk_extra.png'
+        },
+        favoriteGifts: ['macaron', 'plushie'],
+        dialogues: {
+          morning: [
+            'おはよーっ！眠いから、みるくのことギュッてして起こして〜？',
+            '朝ごはんに甘いマカロン食べたいな〜。ねえ、勉強終わったら一緒に食べよっ！'
+          ],
+          afterschool: [
+            'ねえねえ、放課後なのに他の子見てない？みるくだけ見てなきゃダメなの！',
+            '有機化学って名前がかわいいの多いよね〜。一緒に覚えよっ、えへへ！'
+          ],
+          night: [
+            'こんな遅くまで起きてるの？えらいけど……みるくとお話しして寝よっ？',
+            '夜はちょっと寂しいの……。だから、たくさん構ってくれたら嬉しいなっ。'
+          ],
+          correct: [
+            'わぁい、大正解なの！えへへ、褒めて〜！',
+            'おっ、やるじゃん！ちょっと見直しちゃった〜♪',
+            'すごいすごい！みるくの応援のおかげだねっ！'
+          ],
+          streak: [
+            'きゃーっ！{n}連続正解だよっ！天才なの！？ご褒美に頭なでなでしてあげる〜！',
+            '{n}問連続とかすごすぎ〜！みるく、ちょっと惚れ直しちゃうかも……！'
+          ],
+          wrong: [
+            'ぶーっ、不正解なの！もう、しっかりしてよね〜。',
+            'あーあ、惜しかったのにぃ。しょんぼりしないで、次がんばろっ！'
+          ],
+          giftFav: 'きゃあ〜っ！これみるくが欲しかったやつ！大好きーっ！！',
+          giftOther: 'えへへ、プレゼントありがとっ！嬉しいなの〜♪'
+        }
+      },
+      hina: {
+        id: 'hina',
+        name: '赤城 陽菜',
+        tag: '無機化学（金属元素・錯イオン・炎色反応）',
+        themeColor: '#f97316',
+        sheets: {
+          base: 'hina_base.png',
+          extra: 'hina_extra.png'
+        },
+        favoriteGifts: ['energy', 'hairtie'],
+        dialogues: {
+          morning: [
+            'おっす！朝練終わってめっちゃ元気〜！今日も全力でいこうじゃん！',
+            'おはよー！眠そうな顔してるぞ？ほら、ストレッチして目覚ませって！'
+          ],
+          afterschool: [
+            '部活も終わったし、次は化学タイムじゃん！金属の色とか意外と覚えやすいぞ〜！',
+            'おっ、いいタイミングで来たな！ちょうど休憩しようと思ってたとこ！'
+          ],
+          night: [
+            'うおっ、もう夜か！集中すると時間ってあっという間だよな〜！',
+            '遅くまでお疲れ！ほら、水分補給ちゃんとして倒れるなよ〜？'
+          ],
+          correct: [
+            'おっ、ナイス〜！さすがじゃん！',
+            'いい感じ〜！ハイタッチしよっ！いえーい！',
+            '完璧だぞ！その調子なら本番も楽勝だな！'
+          ],
+          streak: [
+            'うおぉーっ！{n}連続正解じゃん！ゾーン入ってるなぁ、カッコいいぞ！',
+            '{n}連続とかマジかよ！もうお前、金属イオンの達人だな！'
+          ],
+          wrong: [
+            'ドンマイドンマイ！一回ミスした方が本番で絶対忘れなくなるって！',
+            'おっと、惜しいな〜！次こそバッチリ決めようじゃん！'
+          ],
+          giftFav: 'うわっ、マジで！？これめっちゃ欲しかったんだよ！サンキューな、最高〜！',
+          giftOther: 'おおっ、くれるのか？ありがとな！大事にするぞ〜！'
+        }
+      },
+      rin: {
+        id: 'rin',
+        name: '氷室 凛',
+        tag: '有機化学（芳香族・天然有機・高分子）',
+        themeColor: '#6366f1',
+        sheets: {
+          base: 'rin_base.png',
+          extra: 'rin_extra.png'
+        },
+        favoriteGifts: ['tea', 'choco'],
+        dialogues: {
+          morning: [
+            'おはよう。……朝からぼーっとしてないで、しゃんとしなさいよ。',
+            '早起きね。見直したわ。……べ、別に待ってたわけじゃないから。'
+          ],
+          afterschool: [
+            '生徒会の仕事が終わったから、特別に見てあげてもいいわよ。……感謝しなさいよね？',
+            '芳香族は構造が命よ。丁寧に確認すれば、きっと解けるはずでしょう？'
+          ],
+          night: [
+            '……こんな時間まで頑張っているのね。無理をして体調を崩したら、私が困るじゃない。',
+            '紅茶を淹れたの。余っただけだから、飲んでいきなさいよ。'
+          ],
+          correct: [
+            'ふふん、まあ当然ね。……よくできました。',
+            '正解よ。……ちょっとだけ、見直してあげてもいいわ。',
+            '悪くないじゃない。その調子で進めなさいよね？'
+          ],
+          streak: [
+            '{n}連続正解……？べ、別に驚いてなんかないわよ！……でも、すごいかも。',
+            'もう{n}問連続じゃない。……その、少しは頼りになるわね。'
+          ],
+          wrong: [
+            'ちがうわよ。……でも、ここで間違えたなら本番は大丈夫ね。',
+            'もう、ケアレスミスじゃない。次はしっかり確認しなさいよね。'
+          ],
+          giftFav: 'えっ……これを私に？べ、別に嬉しくなんかないけど……ありがとう。大事にするわ。',
+          giftOther: '……ありがとう。気が利くじゃない、もらっておくわね。'
+        }
+      }
+    };
+
+    const BG_SCENES = [
+      { id: 'classroom-sunset', label: '放課後の教室（夕日）', row: '上段・左', cssClass: 'bg-classroom-sunset' },
+      { id: 'classroom-day',    label: '昼の教室',             row: '上段・中央', cssClass: 'bg-classroom-day' },
+      { id: 'library',          label: '学校の図書室・図書館', row: '上段・右', cssClass: 'bg-library' },
+      { id: 'park',             label: '遊園地（夕方）',       row: '中段・左', cssClass: 'bg-park' },
+      { id: 'aquarium',         label: '水族館',               row: '中段・中央', cssClass: 'bg-aquarium' },
+      { id: 'cafe',             label: 'カフェ',               row: '中段・右', cssClass: 'bg-cafe' },
+      { id: 'festival',         label: '花火大会',             row: '下段・1列目', cssClass: 'bg-festival' },
+      { id: 'beach',            label: '夏の海・ビーチ',       row: '下段・2列目', cssClass: 'bg-beach' },
+      { id: 'pool',             label: '屋外プール',           row: '下段・3列目', cssClass: 'bg-pool' },
+      { id: 'winter',           label: '冬の街イルミ',         row: '下段・4列目', cssClass: 'bg-winter' }
+    ];
+
+    const DATE_SPOTS = [
+      { id: 'park', name: '遊園地', icon: '🎡', outfit: 'casual', sceneClass: 'bg-park', reqAff: 0, desc: '観覧車やジェットコースター！デート私服でお出かけ' },
+      { id: 'aquarium', name: '水族館', icon: '🐬', outfit: 'casual', sceneClass: 'bg-aquarium', reqAff: 0, desc: '青い水槽を二人で眺めるデート私服イベント' },
+      { id: 'cafe', name: 'カフェ', icon: '☕', outfit: 'casual', sceneClass: 'bg-cafe', reqAff: 0, desc: '甘いスイーツと化学トーク。デート私服でリラックス' },
+      { id: 'library', name: '市立図書館', icon: '📚', outfit: 'casual', sceneClass: 'bg-library', reqAff: 0, desc: '静かに勉強＆休憩。私服姿がいつもと違う雰囲気' },
+      { id: 'festival', name: '花火大会・夏祭り', icon: '🎆', outfit: 'yukata', sceneClass: 'bg-festival', reqAff: 20, desc: '【浴衣】炎色反応の花火を見上げる特別デート！' },
+      { id: 'beach', name: '夏の海・ビーチ', icon: '🏖️', outfit: 'swimsuit', sceneClass: 'bg-beach', reqAff: 40, desc: '【水着】親密度40以上で解放される夏のビーチイベント！' },
+      { id: 'pool', name: '屋外プール', icon: '🏊', outfit: 'swimsuit', sceneClass: 'bg-pool', reqAff: 40, desc: '【水着】親密度40以上で解放される屋外プールイベント！' },
+      { id: 'winter', name: '冬の街イルミネーション', icon: '❄️', outfit: 'winter', sceneClass: 'bg-winter', reqAff: 25, desc: '【冬服】コートとマフラー姿で寄り添う冬デート！' }
+    ];
+
+    const SHOP_ITEMS = [
+      { id: 'bookmark', name: '押し花のしおり', price: 800, icon: '🔖', desc: '本好きにはたまらない上品なしおり' },
+      { id: 'herbtea', name: 'ハーブティーセット', price: 1200, icon: '🍵', desc: 'リラックスできる優しい香りのお茶' },
+      { id: 'macaron', name: '特製マカロン', price: 1000, icon: '🧁', desc: 'カラフルで甘〜い人気のスイーツ' },
+      { id: 'plushie', name: 'うさぎのぬいぐるみ', price: 1800, icon: '🐰', desc: 'ふわふわで抱き心地バツグン' },
+      { id: 'energy', name: 'エナジーバー詰合せ', price: 700, icon: '⚡', desc: '部活後の栄養補給にぴったり' },
+      { id: 'hairtie', name: 'スポーツヘアゴム', price: 900, icon: '🎀', desc: '走ってもズレない可愛いヘアゴム' },
+      { id: 'tea', name: '高級ダージリン紅茶', price: 1500, icon: '☕', desc: '上品な香りのファーストフラッシュ' },
+      { id: 'choco', name: 'ビターチョコレート', price: 1100, icon: '🍫', desc: 'カカオ72%の大人の味わい' }
+    ];
+
+    const QUESTION_BANK = [
+      // 白川 栞
+      {
+        id: 's1', heroine: 'shiori', topic: '無機化学・気体',
+        intro: '図書室で気体の捕集法の資料を見ていたんですが、これ、覚えてますか？',
+        q: '実験室で「アンモニア」を発生させて捕集するとき、最も適切な方法はどれでしょう？',
+        options: ['水上置換法', '下方置換法', '上方置換法', 'どの方法でもよい'],
+        answer: 2,
+        exp: 'アンモニア（NH₃）は水に非常に溶けやすく空気より軽いため、「上方置換法」で捕集します。'
+      },
+      {
+        id: 's2', heroine: 'shiori', topic: '無機化学・非金属',
+        intro: '塩素を水に溶かしたときのお話です。プールの消毒液の匂いですね。',
+        q: '塩素（Cl₂）を水に溶かしたときに生じ、漂白・殺菌作用を示す物質はどれでしょう？',
+        options: ['次亜塩素酸（HClO）', '塩化水素（HCl）', '塩素酸（HClO₃）', '過塩素酸（HClO₄）'],
+        answer: 0,
+        exp: 'Cl₂ + H₂O ⇄ HCl + HClO の反応で生じる「次亜塩素酸（HClO）」には強い酸化作用があります。'
+      },
+      {
+        id: 's3', heroine: 'shiori', topic: '無機化学・酸塩基',
+        intro: 'ハロゲン化水素の酸の強さについて、確認してみましょうか。',
+        q: '次の酸のうち、水溶液中で「弱酸」に分類されるものはどれでしょう？',
+        options: ['塩酸（HCl）', '硝酸（HNO₃）', '硫酸（H₂SO₄）', 'フッ化水素酸（HF）'],
+        answer: 3,
+        exp: 'HCl・HBr・HIは強酸ですが、フッ化水素（HF）だけは水素結合などの影響で「弱酸」です。'
+      },
+      // 桃瀬 みるく
+      {
+        id: 'm1', heroine: 'milk', topic: '有機化学・官能基',
+        intro: 'あま〜いフルーツの匂いがする物質があるの、知ってる？',
+        q: '酢酸とエタノールを濃硫酸とともに加熱したときに生じる、果実臭をもつ化合物はどれ？',
+        options: ['ジエチルエーテル', '酢酸エチル', 'アセトン', 'アセトアルデヒド'],
+        answer: 1,
+        exp: 'エステル化により生じる「酢酸エチル」は果実のような芳香をもちます。'
+      },
+      {
+        id: 'm2', heroine: 'milk', topic: '有機化学・脂肪族',
+        intro: 'これ、みるくが大好きな試験なんだ〜。銀色にピカピカ光るの！',
+        q: 'アンモニア性硝酸銀水溶液を加えて温めると「銀鏡反応」を示すものはどれ？',
+        options: ['エタノール', 'アセトン', 'ホルムアルデヒド', '酢酸'],
+        answer: 2,
+        exp: '銀鏡反応はアルデヒド基（-CHO）をもつ還元性物質が示します。'
+      },
+      {
+        id: 'm3', heroine: 'milk', topic: '有機化学・異性体',
+        intro: '同じ分子式なのに、性格がぜんぜん違うって面白いよね〜！',
+        q: '分子式 C₂H₆O で表される「エタノール」の構造異性体はどれ？',
+        options: ['ジメチルエーテル', 'アセトアルデヒド', 'ギ酸メチル', 'プロパノール'],
+        answer: 0,
+        exp: 'エタノール（CH₃CH₂OH）とジメチルエーテル（CH₃OCH₃）は官能基異性体です。'
+      },
+      // 赤城 陽菜
+      {
+        id: 'h1', heroine: 'hina', topic: '無機化学・炎色反応',
+        intro: '炎色反応って花火みたいでテンション上がるじゃん！これわかるか？',
+        q: '「カリウム（K）」の化合物を炎の中に入れたとき、何色の炎になるでしょうか？',
+        options: ['黄色', '赤紫色', '緑色', '赤色'],
+        answer: 1,
+        exp: 'カリウム（K）は赤紫色（淡紫色）、ナトリウム（Na）は黄色、銅（Cu）は青緑色です。'
+      },
+      {
+        id: 'h2', heroine: 'hina', topic: '無機化学・沈殿',
+        intro: '金属イオンの分離って、色が変わるのがカッコいいよな！',
+        q: 'Cu²⁺を含む水溶液に過剰のアンモニア水を加えると何色の溶液になる？',
+        options: ['深青色', '白色', '赤褐色', '黄色'],
+        answer: 0,
+        exp: 'テトラアンミン銅(II)イオン [Cu(NH₃)₄]²⁺ が生じ、「深青色」の溶液になります。'
+      },
+      {
+        id: 'h3', heroine: 'hina', topic: '無機化学・両性金属',
+        intro: '酸にも塩基にも負けないタフな金属、知ってるか〜？',
+        q: '強酸にも強塩基にも溶けて水素を発生する「両性元素」の組み合わせはどれ？',
+        options: ['Fe と Cu', 'Al と Zn', 'Na と K', 'Ag と Pt'],
+        answer: 1,
+        exp: '両性元素は「Al（アルミニウム）・Zn（亜鉛）・Sn（スズ）・Pb（鉛）」の4つです。'
+      },
+      // 氷室 凛
+      {
+        id: 'r1', heroine: 'rin', topic: '有機化学・芳香族',
+        intro: '芳香族の基本中の基本よ。……間違えたら承知しないんだから。',
+        q: 'ベンゼン（C₆H₆）の炭素原子間の結合について、正しい記述はどれでしょう？',
+        options: [
+          '単結合と二重結合が交互に固定されている',
+          'すべて三重結合である',
+          '単結合と二重結合の中間の性質で、6つとも同じ長さ',
+          '立体的にいす型の構造をとっている'
+        ],
+        answer: 2,
+        exp: 'ベンゼンは正六角形の平面構造で、6つの炭素間結合はすべて同じ長さです。'
+      },
+      {
+        id: 'r2', heroine: 'rin', topic: '有機化学・芳香族',
+        intro: 'フェノール類の検出反応、ちゃんと覚えているかしら？',
+        q: 'フェノールの水溶液に「塩化鉄(III)水溶液」を加えると、何色に呈色する？',
+        options: ['青紫色〜赤紫色', '黄色', '深青色', '黒褐色'],
+        answer: 0,
+        exp: 'フェノール性ヒドロキシ基をもつ化合物は塩化鉄(III)水溶液で青紫色〜赤紫色に呈色します。'
+      },
+      {
+        id: 'r3', heroine: 'rin', topic: '有機化学・天然有機',
+        intro: '最後は生体に関わる天然有機化合物よ。集中して解きなさい。',
+        q: 'アミノ酸がペプチド結合で多数つながるときに脱離する分子は？',
+        options: ['二酸化炭素（CO₂）', '水素（H₂）', '水（H₂O）', 'アンモニア（NH₃）'],
+        answer: 2,
+        exp: 'カルボキシ基とアミノ基から水（H₂O）が1分子とれる縮合重合でペプチド結合ができます。'
+      },
+      // デート共通問題
+      {
+        id: 'd1', heroine: 'date', topic: 'デート特別・花火と化学',
+        intro: '今日は一緒に出かけられて嬉しいです……あ、ちょうど花火が上がりましたよ！',
+        q: '花火の美しい「青緑色〜緑色」の光を出すために主に使われている元素はどれ？',
+        options: ['ナトリウム（Na）', '銅（Cu）やバリウム（Ba）', 'リチウム（Li）', 'カルシウム（Ca）'],
+        answer: 1,
+        exp: '青緑色は銅（Cu）、黄緑色はバリウム（Ba）の炎色反応を利用しています。'
+      }
+    ];
+
+    const state = {
+      money: 1500,
+      timeIndex: 1,
+      selectedHeroine: 'shiori',
+      affection: { shiori: 15, milk: 15, hina: 15, rin: 15 },
+      streak: 0,
+      wrongIds: [],
+      mode: 'heroine',
+      currentOutfit: 'uniform',
+      currentSceneClass: '',
+      currentQuestion: null,
+      quizAnswered: false,
+      lastReactionType: 'normal',
+      galleryHeroine: 'shiori',
+      galleryOutfit: 'uniform'
+    };
+
+    /*************************************************************************
+     * 2. スプライト描画ヘルパー（background-size / background-position計算）
+     *************************************************************************/
+    function getRank(val) {
+      if (val >= 80) return '恋人';
+      if (val >= 50) return '気になる人';
+      if (val >= 25) return '友達';
+      return '知り合い';
+    }
+
+    function pickRandom(arr) {
+      return arr[Math.floor(Math.random() * arr.length)];
+    }
+
+    /**
+     * スプライトシートから指定キャラ・衣装・表情の1マスを切り抜くHTMLを生成
+     */
+    function renderSpriteHTML(heroineId, outfitKey = 'uniform', expressionKey = 'normal', small = false) {
+      const h = HEROINES[heroineId];
+      const outfit = OUTFIT_MAP[outfitKey] || OUTFIT_MAP.uniform;
+      const expr = EXPRESSION_MAP[expressionKey] || EXPRESSION_MAP.normal;
+      const imgUrl = h.sheets[outfit.sheet];
+
+      const bgSize = `400% ${outfit.rows * 100}%`;
+      const xPos = (expr.col / 3) * 100; // 0%, 33.333%, 66.666%, 100%
+      const yPos = outfit.rows > 1 ? (outfit.row / (outfit.rows - 1)) * 100 : 0; // 2行:0/100, 3行:0/50/100
+
+      const cls = small ? 'sprite-viewport-sm' : 'sprite-viewport';
+      return `<div class="${cls}" style="background-image:url('${imgUrl}'); background-size:${bgSize}; background-position:${xPos.toFixed(3)}% ${yPos}%;"></div>`;
+    }
+
+    function spawnHearts(containerId) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      for (let i = 0; i < 4; i++) {
+        const el = document.createElement('span');
+        el.className = 'heart-particle';
+        el.textContent = pickRandom(['💖', '💕', '✨', '♥']);
+        el.style.left = `${38 + Math.random() * 24}%`;
+        el.style.bottom = `${35 + Math.random() * 25}%`;
+        el.style.animationDelay = `${i * 0.12}s`;
+        container.appendChild(el);
+        setTimeout(() => el.remove(), 1400);
+      }
+    }
+
+    /*************************************************************************
+     * 3. 画面切替 & ステータス更新
+     *************************************************************************/
+    function showScreen(screenId) {
+      ['screen-home', 'screen-quiz', 'screen-date', 'screen-shop', 'screen-review', 'screen-gallery'].forEach(id => {
+        document.getElementById(id).classList.add('hidden');
+      });
+      document.getElementById(screenId).classList.remove('hidden');
+    }
+
+    function updateHeaderAndHome() {
+      const t = TIMES[state.timeIndex];
+      document.body.className = `${t.bgClass} text-slate-800`;
+      document.getElementById('time-icon').textContent = t.icon;
+      document.getElementById('time-label').textContent = t.label;
+      document.getElementById('status-money').textContent = `¥${state.money.toLocaleString()}`;
+
+      const h = HEROINES[state.selectedHeroine];
+      const aff = state.affection[h.id];
+      const rank = getRank(aff);
+
+      document.getElementById('status-heroine').textContent = h.name;
+      document.getElementById('status-rank').textContent = rank;
+      document.getElementById('home-heroine-tag').textContent = `担当：${h.tag}`;
+      document.getElementById('home-affection-num').textContent = aff;
+      document.getElementById('home-affection-bar').style.width = `${Math.min(100, aff)}%`;
+      document.getElementById('home-dialogue-name').textContent = h.name;
+      document.getElementById('home-dialogue-name').style.backgroundColor = h.themeColor;
+      document.getElementById('review-count').textContent = state.wrongIds.length;
+
+      // ヒロイン切替ボタン
+      const sel = document.getElementById('heroine-selector');
+      sel.innerHTML = Object.values(HEROINES).map(item => {
+        const active = item.id === state.selectedHeroine;
+        return `
+          <button onclick="selectHeroine('${item.id}')" class="btn-game rounded-2xl p-2.5 text-left border-2 transition ${active ? 'bg-white border-pink-400 shadow' : 'bg-white/60 border-transparent hover:bg-white/90'}">
+            <div class="flex items-center justify-between">
+              <span class="font-black text-xs sm:text-sm text-slate-800">${item.name}</span>
+              <span class="text-[11px] font-black text-rose-500">♥${state.affection[item.id]}</span>
+            </div>
+            <div class="text-[10px] text-slate-500 truncate mt-0.5">${item.tag.split('（')[0]}</div>
+          </button>
+        `;
+      }).join('');
+
+      document.getElementById('home-char-stage').innerHTML = renderSpriteHTML(h.id, 'uniform', state.lastReactionType);
+
+      // ホーム画面の背景シーンを時間帯＆キャラに合わせて自動切替
+      const homeCard = document.getElementById('home-scene-card');
+      let homeBgClass = 'bg-classroom-sunset';
+      if (t.id === 'morning') {
+        homeBgClass = 'bg-classroom-day';
+      } else if (h.id === 'shiori' && t.id === 'afterschool') {
+        homeBgClass = 'bg-library';
+      } else if (t.id === 'night') {
+        homeBgClass = 'bg-library';
+      }
+      homeCard.className = `glass bg-scene-layer ${homeBgClass} rounded-3xl p-4 sm:p-5 flex flex-col justify-between relative overflow-hidden min-h-[450px] lg:col-span-7`;
+    }
+
+    function refreshHomeDialogue() {
+      const h = HEROINES[state.selectedHeroine];
+      const timeKey = TIMES[state.timeIndex].id;
+      document.getElementById('home-dialogue-text').textContent = pickRandom(h.dialogues[timeKey]);
+    }
+
+    function cycleTime() {
+      state.timeIndex = (state.timeIndex + 1) % TIMES.length;
+      updateHeaderAndHome();
+      refreshHomeDialogue();
+    }
+
+    function selectHeroine(id) {
+      state.selectedHeroine = id;
+      state.lastReactionType = 'normal';
+      updateHeaderAndHome();
+      refreshHomeDialogue();
+    }
+
+    function goHome() {
+      state.lastReactionType = 'normal';
+      state.currentOutfit = 'uniform';
+      showScreen('screen-home');
+      updateHeaderAndHome();
+      refreshHomeDialogue();
+    }
+
+    /*************************************************************************
+     * 4. 会話クイズ / 家庭教師バイト / デート
+     *************************************************************************/
+    function openDateSelector() {
+      const h = HEROINES[state.selectedHeroine];
+      const aff = state.affection[h.id];
+      document.getElementById('date-target-name').textContent = h.name;
+
+      const grid = document.getElementById('date-spots-grid');
+      grid.innerHTML = DATE_SPOTS.map(spot => {
+        const unlocked = aff >= spot.reqAff;
+        const outfitLabel = OUTFIT_MAP[spot.outfit].label;
+        return `
+          <button onclick="startDateSpot('${spot.id}')" ${unlocked ? '' : 'disabled'} class="btn-game rounded-2xl p-4 text-left border-2 ${unlocked ? 'bg-white/90 border-fuchsia-200 hover:border-fuchsia-400 shadow-sm' : 'bg-slate-100/80 border-slate-200'}">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-2xl">${spot.icon}</span>
+              <span class="text-[10px] font-black px-2 py-0.5 rounded-full ${unlocked ? 'bg-fuchsia-100 text-fuchsia-700' : 'bg-slate-200 text-slate-500'}">
+                ${unlocked ? `衣装: ${outfitLabel}` : `好感度${spot.reqAff}で解放`}
+              </span>
+            </div>
+            <div class="font-black text-sm text-slate-800">${spot.name}</div>
+            <div class="text-[11px] text-slate-500 mt-1">${spot.desc}</div>
+          </button>
+        `;
+      }).join('');
+
+      showScreen('screen-date');
+    }
+
+    function startDateSpot(spotId) {
+      const spot = DATE_SPOTS.find(s => s.id === spotId);
+      if (!spot) return;
+      state.currentOutfit = spot.outfit;
+      state.currentSceneClass = spot.sceneClass;
+      startQuizMode('date', 'd1', spot);
+    }
+
+    function startQuizMode(mode = 'heroine', specificQuestionId = null, dateSpot = null) {
+      state.mode = mode;
+      state.quizAnswered = false;
+
+      let qObj = null;
+      if (specificQuestionId) {
+        qObj = QUESTION_BANK.find(q => q.id === specificQuestionId);
+      } else if (mode === 'tutor') {
+        qObj = pickRandom(QUESTION_BANK.filter(q => q.heroine !== 'date'));
+      } else {
+        const pool = QUESTION_BANK.filter(q => q.heroine === state.selectedHeroine);
+        qObj = pickRandom(pool);
+      }
+      state.currentQuestion = qObj;
+
+      const h = HEROINES[state.selectedHeroine];
+      const sceneCard = document.getElementById('quiz-scene-card');
+      const speaker = document.getElementById('quiz-speaker-name');
+      const streakBadge = document.getElementById('quiz-streak-badge');
+      const badge = document.getElementById('quiz-mode-badge');
+      const outfitBadge = document.getElementById('quiz-outfit-badge');
+
+      sceneCard.className = 'glass bg-scene-layer rounded-3xl p-4 sm:p-5 flex-1 flex flex-col justify-between relative overflow-hidden transition-all duration-500';
+
+      if (mode === 'date' && dateSpot) {
+        state.currentOutfit = dateSpot.outfit;
+        sceneCard.classList.add(dateSpot.sceneClass);
+        badge.textContent = `${dateSpot.icon} ${dateSpot.name}デート`;
+        badge.className = 'bg-fuchsia-500 text-white text-xs font-black px-3 py-1 rounded-full shadow-sm';
+        speaker.textContent = h.name;
+        speaker.style.backgroundColor = h.themeColor;
+        document.getElementById('quiz-char-stage').innerHTML = renderSpriteHTML(h.id, state.currentOutfit, 'shy');
+        document.getElementById('quiz-intro').textContent = `【${dateSpot.name}】${h.name}「今日は二人きりで出かけてくれて嬉しい……ちょっと照れちゃうね♪」`;
+      } else {
+        state.currentOutfit = 'uniform';
+        if (mode === 'tutor') {
+          sceneCard.classList.add('bg-classroom-day');
+          badge.textContent = '💼 家庭教師バイト';
+          badge.className = 'bg-amber-500 text-white text-xs font-black px-3 py-1 rounded-full shadow-sm';
+          speaker.textContent = '友達（生徒）';
+          speaker.style.backgroundColor = '#f59e0b';
+          document.getElementById('quiz-intro').textContent = '「ねえ、ここテストに出そうなんだけど、教えてくれない？」';
+        } else if (mode === 'review') {
+          sceneCard.classList.add('bg-library');
+          badge.textContent = '📝 復習ノート挑戦';
+          badge.className = 'bg-indigo-500 text-white text-xs font-black px-3 py-1 rounded-full shadow-sm';
+          speaker.textContent = h.name;
+          speaker.style.backgroundColor = h.themeColor;
+          document.getElementById('quiz-intro').textContent = '前に間違えた問題ですね。今度こそ一緒にクリアしましょう！';
+        } else {
+          const studyBg = state.selectedHeroine === 'shiori' ? 'bg-library' : (TIMES[state.timeIndex].id === 'morning' ? 'bg-classroom-day' : 'bg-classroom-sunset');
+          sceneCard.classList.add(studyBg);
+          badge.textContent = '📖 会話クイズ';
+          badge.className = 'bg-pink-500 text-white text-xs font-black px-3 py-1 rounded-full shadow-sm';
+          speaker.textContent = h.name;
+          speaker.style.backgroundColor = h.themeColor;
+          document.getElementById('quiz-intro').textContent = qObj.intro;
+        }
+        document.getElementById('quiz-char-stage').innerHTML = renderSpriteHTML(h.id, 'uniform', 'normal');
+      }
+
+      outfitBadge.textContent = `衣装: ${OUTFIT_MAP[state.currentOutfit].label}`;
+
+      if (state.streak > 1) {
+        streakBadge.textContent = `🔥 ${state.streak}連続正解`;
+        streakBadge.classList.remove('hidden');
+      } else {
+        streakBadge.classList.add('hidden');
+      }
+
+      document.getElementById('quiz-topic-tag').textContent = qObj.topic;
+      document.getElementById('quiz-question').textContent = qObj.q;
+      document.getElementById('quiz-result-box').classList.add('hidden');
+
+      const optsEl = document.getElementById('quiz-options');
+      optsEl.innerHTML = qObj.options.map((opt, idx) => `
+        <button onclick="answerQuiz(${idx})" class="btn-game text-left p-3 rounded-xl bg-slate-50 hover:bg-pink-50 border-2 border-slate-200 hover:border-pink-300 text-sm font-bold text-slate-700 transition">
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white border border-slate-300 text-xs font-black mr-2">${idx + 1}</span>
+          ${opt}
+        </button>
+      `).join('');
+
+      showScreen('screen-quiz');
+    }
+
+    function startTutorMode() {
+      startQuizMode('tutor');
+    }
+
+    function answerQuiz(idx) {
+      if (state.quizAnswered) return;
+      state.quizAnswered = true;
+
+      const q = state.currentQuestion;
+      const isCorrect = idx === q.answer;
+      const h = HEROINES[state.selectedHeroine];
+
+      const buttons = document.getElementById('quiz-options').querySelectorAll('button');
+      buttons.forEach((btn, i) => {
+        btn.disabled = true;
+        if (i === q.answer) {
+          btn.className = 'p-3 rounded-xl bg-emerald-100 border-2 border-emerald-500 text-sm font-black text-emerald-800 text-left';
+        } else if (i === idx && !isCorrect) {
+          btn.className = 'p-3 rounded-xl bg-rose-100 border-2 border-rose-400 text-sm font-bold text-rose-700 text-left';
+        }
+      });
+
+      const resultBox = document.getElementById('quiz-result-box');
+      const resultTitle = document.getElementById('quiz-result-title');
+      const rewardText = document.getElementById('quiz-reward-text');
+      const reactionText = document.getElementById('quiz-reaction');
+
+      if (isCorrect) {
+        state.streak += 1;
+        // デート中・連続正解時は照れ(shy)、通常正解時は笑顔(happy)
+        const expr = (state.mode === 'date' || state.streak >= 3) ? 'shy' : 'happy';
+        state.lastReactionType = expr;
+        document.getElementById('quiz-char-stage').innerHTML = renderSpriteHTML(h.id, state.currentOutfit, expr);
+        spawnHearts('quiz-char-stage');
+
+        if (state.wrongIds.includes(q.id)) {
+          state.wrongIds = state.wrongIds.filter(id => id !== q.id);
+        }
+
+        resultBox.className = 'mt-4 p-3.5 rounded-xl border-2 border-emerald-300 bg-emerald-50 pop-in';
+        resultTitle.textContent = '🎉 正解！素晴らしい！';
+        resultTitle.className = 'font-black text-sm text-emerald-700';
+
+        if (state.mode === 'tutor') {
+          const pay = 1000 + Math.floor(Math.random() * 11) * 100;
+          state.money += pay;
+          rewardText.textContent = `+¥${pay.toLocaleString()}`;
+          rewardText.className = 'text-xs font-black px-2 py-0.5 rounded-full bg-amber-200 text-amber-900';
+          reactionText.textContent = `「おおーっ、めっちゃ分かりやすい！はいバイト代（¥${pay.toLocaleString()}）ね！」`;
+        } else {
+          const gain = state.mode === 'date' ? 15 : (state.streak >= 2 ? 10 : 8);
+          state.affection[h.id] = Math.min(100, state.affection[h.id] + gain);
+          rewardText.textContent = `好感度 +${gain}`;
+          rewardText.className = 'text-xs font-black px-2 py-0.5 rounded-full bg-pink-200 text-pink-800';
+          reactionText.textContent = state.streak >= 2
+            ? pickRandom(h.dialogues.streak).replace('{n}', state.streak)
+            : pickRandom(h.dialogues.correct);
+        }
+      } else {
+        state.streak = 0;
+        state.lastReactionType = 'sad';
+        document.getElementById('quiz-char-stage').innerHTML = renderSpriteHTML(h.id, state.currentOutfit, 'sad');
+
+        if (!state.wrongIds.includes(q.id) && q.id !== 'd1') {
+          state.wrongIds.push(q.id);
+        }
+
+        resultBox.className = 'mt-4 p-3.5 rounded-xl border-2 border-rose-300 bg-rose-50 pop-in';
+        resultTitle.textContent = '💦 惜しい！不正解…（復習ノートに記録しました）';
+        resultTitle.className = 'font-black text-sm text-rose-700';
+        rewardText.textContent = state.mode === 'tutor' ? '報酬なし' : 'もう一回挑戦しよう';
+        rewardText.className = 'text-xs font-black px-2 py-0.5 rounded-full bg-slate-200 text-slate-700';
+        reactionText.textContent = pickRandom(h.dialogues.wrong);
+      }
+
+      document.getElementById('quiz-explanation').textContent = q.exp;
+      document.getElementById('btn-quiz-next').textContent =
+        (state.mode === 'date' || state.mode === 'review') ? 'ホームに戻る' : '次の問題へ →';
+      resultBox.classList.remove('hidden');
+
+      updateHeaderAndHome();
+    }
+
+    function nextQuizQuestion() {
+      if (state.mode === 'date' || state.mode === 'review') {
+        goHome();
+      } else {
+        startQuizMode(state.mode);
+      }
+    }
+
+    /*************************************************************************
+     * 5. ショップ＆プレゼント
+     *************************************************************************/
+    function openShop() {
+      const h = HEROINES[state.selectedHeroine];
+      document.getElementById('shop-target-name').textContent = h.name;
+      document.getElementById('shop-feedback').classList.add('hidden');
+
+      const container = document.getElementById('shop-items');
+      container.innerHTML = SHOP_ITEMS.map(item => {
+        const isFav = h.favoriteGifts.includes(item.id);
+        const canBuy = state.money >= item.price;
+        return `
+          <div class="bg-white/90 rounded-2xl p-3.5 border-2 ${isFav ? 'border-pink-300' : 'border-slate-100'} flex flex-col justify-between shadow-sm">
+            <div>
+              <div class="flex items-start justify-between">
+                <span class="text-3xl">${item.icon}</span>
+                ${isFav ? '<span class="text-[10px] font-black bg-pink-500 text-white px-2 py-0.5 rounded-full">好みドンピシャ!</span>' : ''}
+              </div>
+              <h3 class="font-black text-sm text-slate-800 mt-2">${item.name}</h3>
+              <p class="text-[11px] text-slate-500 mt-0.5">${item.desc}</p>
+            </div>
+            <button onclick="buyGift('${item.id}')" ${canBuy ? '' : 'disabled'} class="btn-game mt-3 w-full py-2 rounded-xl text-xs font-black ${canBuy ? 'bg-emerald-500 hover:bg-emerald-600 text-white' : 'bg-slate-200 text-slate-400'}">
+              ¥${item.price.toLocaleString()} で贈る
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      showScreen('screen-shop');
+    }
+
+    function buyGift(itemId) {
+      const item = SHOP_ITEMS.find(i => i.id === itemId);
+      if (!item || state.money < item.price) return;
+
+      const h = HEROINES[state.selectedHeroine];
+      const isFav = h.favoriteGifts.includes(item.id);
+      const gain = isFav ? 18 : 6;
+
+      state.money -= item.price;
+      state.affection[h.id] = Math.min(100, state.affection[h.id] + gain);
+
+      openShop();
+      document.getElementById('shop-feedback').classList.remove('hidden');
+      document.getElementById('shop-feedback-sprite').innerHTML = renderSpriteHTML(h.id, 'uniform', isFav ? 'shy' : 'happy', true);
+      document.getElementById('shop-feedback-title').textContent = `${item.name} をプレゼント！（好感度 +${gain}）`;
+      document.getElementById('shop-feedback-text').textContent = `${h.name}「${isFav ? h.dialogues.giftFav : h.dialogues.giftOther}」`;
+
+      updateHeaderAndHome();
+    }
+
+    /*************************************************************************
+     * 6. 復習ノート
+     *************************************************************************/
+    function openReviewNotebook() {
+      const list = document.getElementById('review-list');
+      if (state.wrongIds.length === 0) {
+        list.innerHTML = `
+          <div class="bg-white/80 rounded-2xl p-8 text-center border-2 border-dashed border-slate-200">
+            <div class="text-4xl mb-2">✨</div>
+            <p class="font-black text-slate-700">現在、復習ノートは空です！</p>
+            <p class="text-xs text-slate-500 mt-1">クイズで間違えた問題があると、自動でここに追加されます。</p>
+          </div>
+        `;
+      } else {
+        list.innerHTML = state.wrongIds.map(id => {
+          const q = QUESTION_BANK.find(item => item.id === id);
+          if (!q) return '';
+          return `
+            <div class="bg-white/90 rounded-2xl p-4 border border-indigo-100 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <span class="inline-block text-[10px] font-black bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-full mb-1">${q.topic}</span>
+                <p class="text-sm font-bold text-slate-800">${q.q}</p>
+              </div>
+              <button onclick="startQuizMode('review', '${q.id}')" class="btn-game shrink-0 bg-indigo-500 hover:bg-indigo-600 text-white text-xs font-black px-4 py-2 rounded-xl shadow">
+                解き直す →
+              </button>
+            </div>
+          `;
+        }).join('');
+      }
+      showScreen('screen-review');
+    }
+
+    /*************************************************************************
+     * 7. ギャラリー / 立ち絵ビューア（全キャラ×全衣装×全4表情）
+     *************************************************************************/
+    function openGallery() {
+      renderGallery();
+      showScreen('screen-gallery');
+    }
+
+    function setGalleryHeroine(id) {
+      state.galleryHeroine = id;
+      renderGallery();
+    }
+
+    function setGalleryOutfit(outfitKey) {
+      state.galleryOutfit = outfitKey;
+      renderGallery();
+    }
+
+    function renderGallery() {
+      const hTabs = document.getElementById('gallery-heroine-tabs');
+      hTabs.innerHTML = Object.values(HEROINES).map(h => `
+        <button onclick="setGalleryHeroine('${h.id}')" class="btn-game px-3 py-1.5 rounded-full text-xs font-black ${state.galleryHeroine === h.id ? 'bg-pink-500 text-white shadow' : 'bg-white/80 text-slate-700 hover:bg-white'}">
+          ${h.name}
+        </button>
+      `).join('');
+
+      const oTabs = document.getElementById('gallery-outfit-tabs');
+      oTabs.innerHTML = Object.entries(OUTFIT_MAP).map(([key, info]) => `
+        <button onclick="setGalleryOutfit('${key}')" class="btn-game px-3 py-1.5 rounded-full text-xs font-bold ${state.galleryOutfit === key ? 'bg-indigo-500 text-white shadow' : 'bg-white/80 text-slate-600 hover:bg-white'}">
+          ${info.label}
+        </button>
+      `).join('');
+
+      const grid = document.getElementById('gallery-grid');
+      grid.innerHTML = Object.entries(EXPRESSION_MAP).map(([exprKey, info]) => `
+        <div class="bg-white/85 rounded-2xl p-3 border border-white shadow-sm flex flex-col items-center justify-between">
+          <div class="w-full flex items-center justify-between mb-1">
+            <span class="text-[11px] font-black text-slate-700">${info.label}</span>
+            <span class="text-[10px] font-bold text-slate-400">col=${info.col}</span>
+          </div>
+          <div class="flex items-end justify-center overflow-hidden">
+            ${renderSpriteHTML(state.galleryHeroine, state.galleryOutfit, exprKey, true)}
+          </div>
+        </div>
+      `).join('');
+
+      const bgGrid = document.getElementById('gallery-bg-grid');
+      if (bgGrid) {
+        bgGrid.innerHTML = BG_SCENES.map(bg => `
+          <div class="bg-white/90 rounded-2xl p-2 border border-white shadow-sm flex flex-col gap-1.5">
+            <div class="w-full h-24 rounded-xl bg-scene-layer ${bg.cssClass} border border-slate-200"></div>
+            <div class="px-0.5">
+              <div class="text-[11px] font-black text-slate-700 truncate">${bg.label}</div>
+              <div class="text-[10px] font-bold text-slate-400">${bg.row}</div>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      updateHeaderAndHome();
+      refreshHomeDialogue();
+    });
+  </script>
+</body>
+</html>
