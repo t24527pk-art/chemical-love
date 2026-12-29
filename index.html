@@ -6201,7 +6201,7 @@ const QUESTION_BANK = [
 
       const h = HEROINES[state.selectedHeroine];
       const aff = state.affection[h.id];
-      const rank = getRank(aff);
+      const rank = getAffectionRankLabel(aff);
 
       document.getElementById('status-heroine').textContent = h.name;
       document.getElementById('status-rank').textContent = rank;
