@@ -650,121 +650,5474 @@
     ];
 
     const QUESTION_BANK = [
-      // 白川 栞
-      {
-        id: 's1', heroine: 'shiori', topic: '無機化学・気体',
-        intro: '図書室で気体の捕集法の資料を見ていたんですが、これ、覚えてますか？',
-        q: '実験室で「アンモニア」を発生させて捕集するとき、最も適切な方法はどれでしょう？',
-        options: ['水上置換法', '下方置換法', '上方置換法', 'どの方法でもよい'],
-        answer: 2,
-        exp: 'アンモニア（NH₃）は水に非常に溶けやすく空気より軽いため、「上方置換法」で捕集します。'
-      },
-      {
-        id: 's2', heroine: 'shiori', topic: '無機化学・非金属',
-        intro: '塩素を水に溶かしたときのお話です。プールの消毒液の匂いですね。',
-        q: '塩素（Cl₂）を水に溶かしたときに生じ、漂白・殺菌作用を示す物質はどれでしょう？',
-        options: ['次亜塩素酸（HClO）', '塩化水素（HCl）', '塩素酸（HClO₃）', '過塩素酸（HClO₄）'],
-        answer: 0,
-        exp: 'Cl₂ + H₂O ⇄ HCl + HClO の反応で生じる「次亜塩素酸（HClO）」には強い酸化作用があります。'
-      },
-      {
-        id: 's3', heroine: 'shiori', topic: '無機化学・酸塩基',
-        intro: 'ハロゲン化水素の酸の強さについて、確認してみましょうか。',
-        q: '次の酸のうち、水溶液中で「弱酸」に分類されるものはどれでしょう？',
-        options: ['塩酸（HCl）', '硝酸（HNO₃）', '硫酸（H₂SO₄）', 'フッ化水素酸（HF）'],
-        answer: 3,
-        exp: 'HCl・HBr・HIは強酸ですが、フッ化水素（HF）だけは水素結合などの影響で「弱酸」です。'
-      },
-      // 桃瀬 みるく
-      {
-        id: 'm1', heroine: 'milk', topic: '有機化学・官能基',
-        intro: 'あま〜いフルーツの匂いがする物質があるの、知ってる？',
-        q: '酢酸とエタノールを濃硫酸とともに加熱したときに生じる、果実臭をもつ化合物はどれ？',
-        options: ['ジエチルエーテル', '酢酸エチル', 'アセトン', 'アセトアルデヒド'],
-        answer: 1,
-        exp: 'エステル化により生じる「酢酸エチル」は果実のような芳香をもちます。'
-      },
-      {
-        id: 'm2', heroine: 'milk', topic: '有機化学・脂肪族',
-        intro: 'これ、みるくが大好きな試験なんだ〜。銀色にピカピカ光るの！',
-        q: 'アンモニア性硝酸銀水溶液を加えて温めると「銀鏡反応」を示すものはどれ？',
-        options: ['エタノール', 'アセトン', 'ホルムアルデヒド', '酢酸'],
-        answer: 2,
-        exp: '銀鏡反応はアルデヒド基（-CHO）をもつ還元性物質が示します。'
-      },
-      {
-        id: 'm3', heroine: 'milk', topic: '有機化学・異性体',
-        intro: '同じ分子式なのに、性格がぜんぜん違うって面白いよね〜！',
-        q: '分子式 C₂H₆O で表される「エタノール」の構造異性体はどれ？',
-        options: ['ジメチルエーテル', 'アセトアルデヒド', 'ギ酸メチル', 'プロパノール'],
-        answer: 0,
-        exp: 'エタノール（CH₃CH₂OH）とジメチルエーテル（CH₃OCH₃）は官能基異性体です。'
-      },
-      // 赤城 陽菜
-      {
-        id: 'h1', heroine: 'hina', topic: '無機化学・炎色反応',
-        intro: '炎色反応って花火みたいでテンション上がるじゃん！これわかるか？',
-        q: '「カリウム（K）」の化合物を炎の中に入れたとき、何色の炎になるでしょうか？',
-        options: ['黄色', '赤紫色', '緑色', '赤色'],
-        answer: 1,
-        exp: 'カリウム（K）は赤紫色（淡紫色）、ナトリウム（Na）は黄色、銅（Cu）は青緑色です。'
-      },
-      {
-        id: 'h2', heroine: 'hina', topic: '無機化学・沈殿',
-        intro: '金属イオンの分離って、色が変わるのがカッコいいよな！',
-        q: 'Cu²⁺を含む水溶液に過剰のアンモニア水を加えると何色の溶液になる？',
-        options: ['深青色', '白色', '赤褐色', '黄色'],
-        answer: 0,
-        exp: 'テトラアンミン銅(II)イオン [Cu(NH₃)₄]²⁺ が生じ、「深青色」の溶液になります。'
-      },
-      {
-        id: 'h3', heroine: 'hina', topic: '無機化学・両性金属',
-        intro: '酸にも塩基にも負けないタフな金属、知ってるか〜？',
-        q: '強酸にも強塩基にも溶けて水素を発生する「両性元素」の組み合わせはどれ？',
-        options: ['Fe と Cu', 'Al と Zn', 'Na と K', 'Ag と Pt'],
-        answer: 1,
-        exp: '両性元素は「Al（アルミニウム）・Zn（亜鉛）・Sn（スズ）・Pb（鉛）」の4つです。'
-      },
-      // 氷室 凛
-      {
-        id: 'r1', heroine: 'rin', topic: '有機化学・芳香族',
-        intro: '芳香族の基本中の基本よ。……間違えたら承知しないんだから。',
-        q: 'ベンゼン（C₆H₆）の炭素原子間の結合について、正しい記述はどれでしょう？',
-        options: [
-          '単結合と二重結合が交互に固定されている',
-          'すべて三重結合である',
-          '単結合と二重結合の中間の性質で、6つとも同じ長さ',
-          '立体的にいす型の構造をとっている'
-        ],
-        answer: 2,
-        exp: 'ベンゼンは正六角形の平面構造で、6つの炭素間結合はすべて同じ長さです。'
-      },
-      {
-        id: 'r2', heroine: 'rin', topic: '有機化学・芳香族',
-        intro: 'フェノール類の検出反応、ちゃんと覚えているかしら？',
-        q: 'フェノールの水溶液に「塩化鉄(III)水溶液」を加えると、何色に呈色する？',
-        options: ['青紫色〜赤紫色', '黄色', '深青色', '黒褐色'],
-        answer: 0,
-        exp: 'フェノール性ヒドロキシ基をもつ化合物は塩化鉄(III)水溶液で青紫色〜赤紫色に呈色します。'
-      },
-      {
-        id: 'r3', heroine: 'rin', topic: '有機化学・天然有機',
-        intro: '最後は生体に関わる天然有機化合物よ。集中して解きなさい。',
-        q: 'アミノ酸がペプチド結合で多数つながるときに脱離する分子は？',
-        options: ['二酸化炭素（CO₂）', '水素（H₂）', '水（H₂O）', 'アンモニア（NH₃）'],
-        answer: 2,
-        exp: 'カルボキシ基とアミノ基から水（H₂O）が1分子とれる縮合重合でペプチド結合ができます。'
-      },
-      // デート共通問題
-      {
-        id: 'd1', heroine: 'date', topic: 'デート特別・花火と化学',
-        intro: '今日は一緒に出かけられて嬉しいです……あ、ちょうど花火が上がりましたよ！',
-        q: '花火の美しい「青緑色〜緑色」の光を出すために主に使われている元素はどれ？',
-        options: ['ナトリウム（Na）', '銅（Cu）やバリウム（Ba）', 'リチウム（Li）', 'カルシウム（Ca）'],
-        answer: 1,
-        exp: '青緑色は銅（Cu）、黄緑色はバリウム（Ba）の炎色反応を利用しています。'
-      }
-    ];
+   // ケミカル・ラブ！ 全340問（通常300問 + 図表ver1.pptx特訓40問・インラインSVG図解付き）
+const QUESTION_BANK = [
+  {
+    "id": "s1",
+    "heroine": "shiori",
+    "topic": "無機化学・気体",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "実験室で「アンモニア」を発生させて捕集するとき、最も適切な方法はどれでしょう？",
+    "options": [
+      "水上置換法",
+      "下方置換法",
+      "上方置換法",
+      "どの方法でもよい"
+    ],
+    "answer": 2,
+    "exp": "アンモニア（NH₃）は水に非常に溶けやすく空気より軽いため、上方置換法で捕集します。",
+    "svg": "<svg viewBox=\"0 0 320 115\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"105\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"106\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#475569\">アンモニア (NH3)</text><line x1=\"160\" y1=\"95\" x2=\"160\" y2=\"35\" stroke=\"#3b82f6\" stroke-width=\"3\"/><polygon points=\"154,40 166,40 160,30\" fill=\"#3b82f6\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">上方置換法（空気より軽い）</text></svg>"
+  },
+  {
+    "id": "s2",
+    "heroine": "shiori",
+    "topic": "無機化学・非金属",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "塩素（Cl₂）を水に溶かしたときに生じ、漂白・殺菌作用を示す物質はどれでしょう？",
+    "options": [
+      "次亜塩素酸（HClO）",
+      "塩化水素（HCl）",
+      "塩素酸（HClO₃）",
+      "過塩素酸（HClO₄）"
+    ],
+    "answer": 0,
+    "exp": "Cl₂ + H₂O ⇄ HCl + HClO の反応で生じる次亜塩素酸（HClO）に強い酸化作用があります。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#0ea5e9\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Cl2 + H2O</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#0ea5e9\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0ea5e9\">不均化</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#0ea5e9\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">HCl + HClO</text></svg>"
+  },
+  {
+    "id": "s3",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "次の酸のうち、水溶液中で「弱酸」に分類されるものはどれでしょう？",
+    "options": [
+      "塩酸（HCl）",
+      "硝酸（HNO₃）",
+      "硫酸（H₂SO₄）",
+      "フッ化水素酸（HF）"
+    ],
+    "answer": 3,
+    "exp": "HCl・HBr・HIは強酸ですが、フッ化水素（HF）だけは水素結合などの影響で弱酸です。",
+    "svg": null
+  },
+  {
+    "id": "s4",
+    "heroine": "shiori",
+    "topic": "無機化学・気体",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "アンモニア（NH₃）の乾燥剤として適しているものはどれでしょう？",
+    "options": [
+      "濃硫酸",
+      "塩化カルシウム",
+      "ソーダ石灰",
+      "十酸化四リン"
+    ],
+    "answer": 2,
+    "exp": "NH₃は塩基性気体なので、塩基性のソーダ石灰（NaOH+CaO）を用います。濃硫酸とは反応します。",
+    "svg": null
+  },
+  {
+    "id": "s5",
+    "heroine": "shiori",
+    "topic": "無機化学・気体",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "実験室で「塩化水素（HCl）」を捕集する最も適切な方法は？",
+    "options": [
+      "水上置換法",
+      "上方置換法",
+      "下方置換法",
+      "どの方法でもよい"
+    ],
+    "answer": 2,
+    "exp": "HClは水に非常に溶けやすく、空気（平均分子量約28.8）より重い（36.5）ため下方置換法です。",
+    "svg": "<svg viewBox=\"0 0 320 115\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"105\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"106\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#475569\">塩化水素 (HCl)</text><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"95\" stroke=\"#ef4444\" stroke-width=\"3\"/><polygon points=\"154,90 166,90 160,100\" fill=\"#ef4444\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">下方置換法（空気より重い）</text></svg>"
+  },
+  {
+    "id": "s6",
+    "heroine": "shiori",
+    "topic": "無機化学・気体",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "「二酸化硫黄（SO₂）」を亜硫酸ナトリウムに希硫酸を加えて発生させるとき、捕集法は？",
+    "options": [
+      "水上置換法",
+      "上方置換法",
+      "下方置換法",
+      "加熱捕集法"
+    ],
+    "answer": 2,
+    "exp": "SO₂は水に溶けやすく空気より重いため、下方置換法で捕集します。",
+    "svg": "<svg viewBox=\"0 0 320 115\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"105\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"106\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#475569\">二酸化硫黄 (SO2)</text><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"95\" stroke=\"#ef4444\" stroke-width=\"3\"/><polygon points=\"154,90 166,90 160,100\" fill=\"#ef4444\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">下方置換法（空気より重い）</text></svg>"
+  },
+  {
+    "id": "s7",
+    "heroine": "shiori",
+    "topic": "無機化学・気体",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "「水素（H₂）」の捕集法として最も一般的なものはどれ？",
+    "options": [
+      "水上置換法",
+      "上方置換法",
+      "下方置換法",
+      "冷却捕集法"
+    ],
+    "answer": 0,
+    "exp": "水素は水にほとんど溶けないため、水上置換法で捕集します。",
+    "svg": "<svg viewBox=\"0 0 320 115\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"105\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"106\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#475569\">水素 (H2)</text><rect x=\"110\" y=\"65\" width=\"100\" height=\"35\" fill=\"#bae6fd\" opacity=\"0.7\"/><text x=\"160\" y=\"88\" font-size=\"10\" text-anchor=\"middle\" fill=\"#0369a1\">水</text><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">水上置換法（水に溶けにくい）</text></svg>"
+  },
+  {
+    "id": "s8",
+    "heroine": "shiori",
+    "topic": "無機化学・気体",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "「酸素（O₂）」を実験室で発生させるとき、過酸化水素水に加える触媒は？",
+    "options": [
+      "二酸化マンガン（MnO₂）",
+      "酸化銅(II)（CuO）",
+      "鉄（Fe）",
+      "水酸化ナトリウム（NaOH）"
+    ],
+    "answer": 0,
+    "exp": "2H₂O₂ → 2H₂O + O₂ の分解反応では MnO₂ を触媒として使います。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">2H2O2</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#3b82f6\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#3b82f6\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#3b82f6\">MnO2</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">2H2O + O2</text></svg>"
+  },
+  {
+    "id": "s9",
+    "heroine": "shiori",
+    "topic": "無機化学・気体",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "「硫化水素（H₂S）」を発生させる代表的な組み合わせはどれ？",
+    "options": [
+      "FeS + 希硫酸",
+      "Cu + 濃硫酸",
+      "Na₂SO₃ + 希硫酸",
+      "CaCO₃ + 希塩酸"
+    ],
+    "answer": 0,
+    "exp": "硫化鉄(II)に希硫酸や希塩酸を加える弱酸遊離反応で H₂S が発生します。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#eab308\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">FeS + H2SO4</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#eab308\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#eab308\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#eab308\">弱酸遊離</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#eab308\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">FeSO4 + H2S↑</text></svg>"
+  },
+  {
+    "id": "s10",
+    "heroine": "shiori",
+    "topic": "無機化学・気体",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "酸性気体の乾燥剤として**使えない**ものはどれ？",
+    "options": [
+      "濃硫酸",
+      "十酸化四リン",
+      "ソーダ石灰",
+      "塩化カルシウム"
+    ],
+    "answer": 2,
+    "exp": "ソーダ石灰は塩基性なので、CO₂やSO₂などの酸性気体と反応してしまいます。",
+    "svg": null
+  },
+  {
+    "id": "s11",
+    "heroine": "shiori",
+    "topic": "無機化学・ハロゲン",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "室温で「赤褐色の液体」であるハロゲン単体はどれ？",
+    "options": [
+      "F₂",
+      "Cl₂",
+      "Br₂",
+      "I₂"
+    ],
+    "answer": 2,
+    "exp": "F₂は淡黄色の気体、Cl₂は黄緑色の気体、Br₂は赤褐色の液体、I₂は黒紫色の固体です。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"55.0\" cy=\"48\" r=\"22\" fill=\"#fef9c3\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"55.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">F2 淡黄</text><circle cx=\"125.0\" cy=\"48\" r=\"22\" fill=\"#bbf7d0\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"125.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Cl2 黄緑</text><circle cx=\"195.0\" cy=\"48\" r=\"22\" fill=\"#b45309\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"195.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Br2 赤褐</text><circle cx=\"265.0\" cy=\"48\" r=\"22\" fill=\"#581c87\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"265.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">I2 黒紫</text></svg>"
+  },
+  {
+    "id": "s12",
+    "heroine": "shiori",
+    "topic": "無機化学・ハロゲン",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "ハロゲンの単体のうち、酸化力が最も強いものはどれ？",
+    "options": [
+      "F₂",
+      "Cl₂",
+      "Br₂",
+      "I₂"
+    ],
+    "answer": 0,
+    "exp": "原子番号が小さいほど電子を引きつけやすく、酸化力は F₂ > Cl₂ > Br₂ > I₂ の順です。",
+    "svg": null
+  },
+  {
+    "id": "s13",
+    "heroine": "shiori",
+    "topic": "無機化学・ハロゲン",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "ガラスを溶かす性質があるため、ポリエチレン容器に保存する酸は？",
+    "options": [
+      "塩酸",
+      "フッ化水素酸",
+      "臭化水素酸",
+      "ヨウ化水素酸"
+    ],
+    "answer": 1,
+    "exp": "HFはガラスの主成分 SiO₂ と反応して SiF₄ や H₂SiF₆ を生じます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#0ea5e9\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">SiO2 + 4HF</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#0ea5e9\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#0ea5e9\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0ea5e9\">ガラス溶解</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#0ea5e9\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">SiF4↑ + 2H2O</text></svg>"
+  },
+  {
+    "id": "s14",
+    "heroine": "shiori",
+    "topic": "無機化学・ハロゲン",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "塩化銀（AgCl）の沈殿の色は何色？",
+    "options": [
+      "白色",
+      "淡黄色",
+      "黄色",
+      "黒褐色"
+    ],
+    "answer": 0,
+    "exp": "AgFは水に溶けますが、AgClは白色、AgBrは淡黄色、AgIは黄色の沈殿です。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#f1f5f9\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">AgCl 白色沈殿</text></svg>"
+  },
+  {
+    "id": "s15",
+    "heroine": "shiori",
+    "topic": "無機化学・ハロゲン",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "ヨウ素（I₂）が水に溶けにくいとき、溶けやすくするために加える物質は？",
+    "options": [
+      "KI水溶液",
+      "NaCl水溶液",
+      "希硫酸",
+      "エタノールのみ"
+    ],
+    "answer": 0,
+    "exp": "KIを加えると三ヨウ化物イオン I₃⁻ を形成して褐色溶液として溶けます。",
+    "svg": null
+  },
+  {
+    "id": "s16",
+    "heroine": "shiori",
+    "topic": "無機化学・硫黄",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "硫酸の工業的製法の名前はどれ？",
+    "options": [
+      "接触法",
+      "オストワルト法",
+      "ハーバー・ボッシュ法",
+      "ソルベー法"
+    ],
+    "answer": 0,
+    "exp": "接触法では V₂O₅ を触媒として SO₂ を SO₃ に酸化し、濃硫酸に吸収させて発煙硫酸を作ります。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">SO2 + 1/2O2</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#f59e0b\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#f59e0b\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#f59e0b\">V2O5</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">SO3</text></svg>"
+  },
+  {
+    "id": "s17",
+    "heroine": "shiori",
+    "topic": "無機化学・硫黄",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "濃硫酸の性質として**誤っている**ものはどれ？",
+    "options": [
+      "不揮発性",
+      "吸湿性・脱水性",
+      "熱濃硫酸は酸化力をもつ",
+      "希硫酸より電離度が大きい"
+    ],
+    "answer": 3,
+    "exp": "濃硫酸は水分が少なくほとんど電離していない分子状態のため、弱酸のように振る舞う部分もあります。",
+    "svg": null
+  },
+  {
+    "id": "s18",
+    "heroine": "shiori",
+    "topic": "無機化学・硫黄",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "砂糖（スクロース）に濃硫酸を加えると黒く炭化する反応は、濃硫酸の何という性質？",
+    "options": [
+      "脱水作用",
+      "不揮発性",
+      "酸化作用",
+      "中和作用"
+    ],
+    "answer": 0,
+    "exp": "糖から H と O を 2:1 の割合（水）で奪う強い脱水作用によるものです。",
+    "svg": null
+  },
+  {
+    "id": "s19",
+    "heroine": "shiori",
+    "topic": "無機化学・硫黄",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "硫黄の同素体のうち、常温で最も安定なものはどれ？",
+    "options": [
+      "斜方硫黄",
+      "単斜硫黄",
+      "ゴム状硫黄",
+      "無定形硫黄"
+    ],
+    "answer": 0,
+    "exp": "斜方硫黄は常温で最も安定な黄色結晶です。",
+    "svg": null
+  },
+  {
+    "id": "s20",
+    "heroine": "shiori",
+    "topic": "無機化学・硫黄",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "二酸化硫黄（SO₂）を硫化水素（H₂S）と反応させると何が生じる？",
+    "options": [
+      "硫黄（S）と水",
+      "硫酸（H₂SO₄）",
+      "酸素（O₂）",
+      "水素（H₂）"
+    ],
+    "answer": 0,
+    "exp": "SO₂ + 2H₂S → 3S + 2H₂O。SO₂は酸化剤、H₂Sは還元剤として働きます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#eab308\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">SO2 + 2H2S</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#eab308\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#eab308\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#eab308\">酸化還元</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#eab308\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">3S↓ + 2H2O</text></svg>"
+  },
+  {
+    "id": "s21",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・アンモニア",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "アンモニアの工業的製法は何法？",
+    "options": [
+      "ハーバー・ボッシュ法",
+      "接触法",
+      "オストワルト法",
+      "電解法"
+    ],
+    "answer": 0,
+    "exp": "N₂ + 3H₂ ⇄ 2NH₃。鉄を主成分とする触媒で高温・高圧下で行います。",
+    "svg": null
+  },
+  {
+    "id": "s22",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・硝酸",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "硝酸の工業的製法は何法？",
+    "options": [
+      "オストワルト法",
+      "接触法",
+      "ソルベー法",
+      "バイヤー法"
+    ],
+    "answer": 0,
+    "exp": "NH₃を白金（Pt）触媒で酸化してNOにし、NO₂を経てHNO₃を作ります。",
+    "svg": null
+  },
+  {
+    "id": "s23",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・酸化物",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "一酸化窒素（NO）を空気に触れさせると、何色の気体になる？",
+    "options": [
+      "赤褐色（NO₂）",
+      "無色",
+      "黄緑色",
+      "紫色"
+    ],
+    "answer": 0,
+    "exp": "2NO + O₂ → 2NO₂ となり、赤褐色の刺激臭気体に変わります。",
+    "svg": null
+  },
+  {
+    "id": "s24",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・硝酸",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "銅（Cu）に「希硝酸」を加えたときに発生する気体は？",
+    "options": [
+      "NO",
+      "NO₂",
+      "H₂",
+      "N₂O"
+    ],
+    "answer": 0,
+    "exp": "希硝酸との反応では無色のNOが発生し、濃硝酸では赤褐色のNO₂が発生します。",
+    "svg": null
+  },
+  {
+    "id": "s25",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・硝酸",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "濃硝酸と反応して「不動態」を作る金属の組み合わせは？",
+    "options": [
+      "Fe, Al, Ni",
+      "Cu, Ag, Hg",
+      "Na, K, Ca",
+      "Zn, Pb, Sn"
+    ],
+    "answer": 0,
+    "exp": "Fe, Al, Ni, Co, Crなどは表面に緻密な酸化被膜（不動態）を作って反応が止まります。",
+    "svg": null
+  },
+  {
+    "id": "s26",
+    "heroine": "shiori",
+    "topic": "無機化学・リン",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "自然発火しやすく、水中で保存するリンの同素体は？",
+    "options": [
+      "黄リン（P₄）",
+      "赤リン",
+      "黒リン",
+      "白リン以外"
+    ],
+    "answer": 0,
+    "exp": "黄リンは毒性が強く発火点が低いため、水中に保存します。",
+    "svg": null
+  },
+  {
+    "id": "s27",
+    "heroine": "shiori",
+    "topic": "無機化学・リン",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "マッチの側薬に使われる、毒性が低く比較的安定なリンの同素体は？",
+    "options": [
+      "赤リン",
+      "黄リン",
+      "黒リン",
+      "紫リン"
+    ],
+    "answer": 0,
+    "exp": "赤リンは網目状高分子で黄リンより安定です。",
+    "svg": null
+  },
+  {
+    "id": "s28",
+    "heroine": "shiori",
+    "topic": "無機化学・リン",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "五酸化二リン（P₄O₁₀）が水と反応して生じる酸は？",
+    "options": [
+      "リン酸（H₃PO₄）",
+      "亜リン酸",
+      "硝酸",
+      "硫酸"
+    ],
+    "answer": 0,
+    "exp": "P₄O₁₀は強力な酸性乾燥剤でもあり、水と激しく反応してリン酸になります。",
+    "svg": null
+  },
+  {
+    "id": "s29",
+    "heroine": "shiori",
+    "topic": "無機化学・炭素",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "ダイヤモンドと黒鉛のように、同じ元素からなる単体で性質が異なるものを何という？",
+    "options": [
+      "同素体",
+      "同位体",
+      "異性体",
+      "共重合体"
+    ],
+    "answer": 0,
+    "exp": "同素体（Allotrope）の代表例はS, C, O, P（スコップ）です。",
+    "svg": null
+  },
+  {
+    "id": "s30",
+    "heroine": "shiori",
+    "topic": "無機化学・炭素",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "炭素の同素体のうち、電気伝導性があるものは？",
+    "options": [
+      "黒鉛",
+      "ダイヤモンド",
+      "両方ない",
+      "どちらも絶縁体"
+    ],
+    "answer": 0,
+    "exp": "黒鉛は平面層間に自由電子のように動ける電子があるため電気を通します。",
+    "svg": null
+  },
+  {
+    "id": "s31",
+    "heroine": "shiori",
+    "topic": "無機化学・炭素",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "一酸化炭素（CO）の捕集法として適切なのは？",
+    "options": [
+      "水上置換法",
+      "上方置換法",
+      "下方置換法",
+      "反応捕集法"
+    ],
+    "answer": 0,
+    "exp": "COは水に溶けにくく毒性があるため、水上置換法で捕集します。",
+    "svg": null
+  },
+  {
+    "id": "s32",
+    "heroine": "shiori",
+    "topic": "無機化学・ケイ素",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "地殻中に酸素に次いで2番目に多く含まれる元素は？",
+    "options": [
+      "ケイ素（Si）",
+      "アルミニウム（Al）",
+      "鉄（Fe）",
+      "炭素（C）"
+    ],
+    "answer": 0,
+    "exp": "クラーク数は O > Si > Al > Fe の順です。",
+    "svg": null
+  },
+  {
+    "id": "s33",
+    "heroine": "shiori",
+    "topic": "無機化学・ケイ素",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "二酸化ケイ素（SiO₂）に水酸化ナトリウムを加えて加熱融解すると何ができる？",
+    "options": [
+      "ケイ酸ナトリウム（Na₂SiO₃）",
+      "ケイ酸",
+      "塩化ケイ素",
+      "炭化ケイ素"
+    ],
+    "answer": 0,
+    "exp": "Na₂SiO₃を水に溶かした粘稠な液体を水ガラスといいます。",
+    "svg": null
+  },
+  {
+    "id": "s34",
+    "heroine": "shiori",
+    "topic": "無機化学・ケイ素",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "水ガラスに塩酸などの強酸を加えて得られるゲル状の物質は？",
+    "options": [
+      "ケイ酸（H₂SiO₃）",
+      "シリカゲル",
+      "ガラス",
+      "セラミックス"
+    ],
+    "answer": 0,
+    "exp": "ケイ酸を加熱・乾燥させると乾燥剤のシリカゲルになります。",
+    "svg": null
+  },
+  {
+    "id": "s35",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "強酸と弱塩基からなる塩の水溶液は何性を示す？",
+    "options": [
+      "酸性",
+      "塩基性",
+      "中性",
+      "両性"
+    ],
+    "answer": 0,
+    "exp": "例：NH₄Cl は強酸HClと弱塩基NH₃の塩なので弱酸性を示します。",
+    "svg": null
+  },
+  {
+    "id": "s36",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "弱酸と強塩基からなる塩の水溶液は何性を示す？",
+    "options": [
+      "塩基性",
+      "酸性",
+      "中性",
+      "強酸性"
+    ],
+    "answer": 0,
+    "exp": "例：CH₃COONa や Na₂CO₃ の水溶液は弱塩基性を示します。",
+    "svg": null
+  },
+  {
+    "id": "s37",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "炭酸水素ナトリウム（NaHCO₃）水溶液は何性？",
+    "options": [
+      "弱塩基性",
+      "弱酸性",
+      "強塩基性",
+      "中性"
+    ],
+    "answer": 0,
+    "exp": "加水分解により OH⁻ を生じるため弱塩基性を示します。",
+    "svg": null
+  },
+  {
+    "id": "s38",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "中和滴定で「強酸＋弱塩基」のとき適した指示薬は？",
+    "options": [
+      "メチルオレンジ",
+      "フェノールフタレイン",
+      "BTBのみ",
+      "どの指示薬でも不可"
+    ],
+    "answer": 0,
+    "exp": "中和点が酸性側にあるため、変色域が酸性側のメチルオレンジを使います。",
+    "svg": null
+  },
+  {
+    "id": "s39",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "中和滴定で「弱酸＋強塩基」のとき適した指示薬は？",
+    "options": [
+      "フェノールフタレイン",
+      "メチルオレンジ",
+      "メチルレッド",
+      "ヨウ素液"
+    ],
+    "answer": 0,
+    "exp": "中和点が塩基性側にあるため、変色域が塩基性側のフェノールフタレインを使います。",
+    "svg": null
+  },
+  {
+    "id": "s40",
+    "heroine": "shiori",
+    "topic": "無機化学・非金属・希ガス",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "空気中に最も多く含まれる希ガス（貴ガス）は？",
+    "options": [
+      "アルゴン（Ar）",
+      "ヘリウム（He）",
+      "ネオン（Ne）",
+      "クリプトン（Kr）"
+    ],
+    "answer": 0,
+    "exp": "空気の約0.93%がアルゴン（Ar）です。",
+    "svg": null
+  },
+  {
+    "id": "s41",
+    "heroine": "shiori",
+    "topic": "無機化学・非金属・酸素",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "酸素の同素体であり、特異臭をもつ青白色の気体は？",
+    "options": [
+      "オゾン（O₃）",
+      "過酸化水素",
+      "一酸化炭素",
+      "窒素"
+    ],
+    "answer": 0,
+    "exp": "オゾンは強い酸化作用があり、殺菌・脱臭や紫外線吸収に役立ちます。",
+    "svg": null
+  },
+  {
+    "id": "s42",
+    "heroine": "shiori",
+    "topic": "無機化学・非金属・水",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "水が他の同族の水素化物に比べて沸点が異常に高い理由は？",
+    "options": [
+      "水素結合",
+      "イオン結合",
+      "共有結合",
+      "金属結合"
+    ],
+    "answer": 0,
+    "exp": "電気陰性度の大きいO原子とH原子の間に強い水素結合が働くためです。",
+    "svg": null
+  },
+  {
+    "id": "s43",
+    "heroine": "shiori",
+    "topic": "無機化学・気体・法則",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "一定温度で、一定量の気体の体積は圧力に反比例する法則は？",
+    "options": [
+      "ボイルの法則",
+      "シャルルの法則",
+      "アボガドロの法則",
+      "ヘンリーの法則"
+    ],
+    "answer": 0,
+    "exp": "PV = 一定 がボイルの法則です。",
+    "svg": null
+  },
+  {
+    "id": "s44",
+    "heroine": "shiori",
+    "topic": "無機化学・気体・法則",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "一定圧力で、気体の体積は絶対温度に比例する法則は？",
+    "options": [
+      "シャルルの法則",
+      "ボイルの法則",
+      "ドルトンの分圧則",
+      "ヘスの法則"
+    ],
+    "answer": 0,
+    "exp": "V / T = 一定 がシャルルの法則です。",
+    "svg": null
+  },
+  {
+    "id": "s45",
+    "heroine": "shiori",
+    "topic": "無機化学・気体・溶解",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "水に溶けにくい気体の溶解量は、その気体の圧力に比例する法則は？",
+    "options": [
+      "ヘンリーの法則",
+      "ファラデーの法則",
+      "ラウールの法則",
+      "ボイルの法則"
+    ],
+    "answer": 0,
+    "exp": "炭酸飲料を開栓すると泡が出るのは、圧力が下がってCO₂の溶解量が減るためです。",
+    "svg": null
+  },
+  {
+    "id": "s46",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・アンモニア（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】アンモニアの工業的製法は何法？",
+    "options": [
+      "ハーバー・ボッシュ法",
+      "接触法",
+      "オストワルト法",
+      "電解法"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）N₂ + 3H₂ ⇄ 2NH₃。鉄を主成分とする触媒で高温・高圧下で行います。",
+    "svg": null
+  },
+  {
+    "id": "s47",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・硝酸（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】硝酸の工業的製法は何法？",
+    "options": [
+      "オストワルト法",
+      "接触法",
+      "ソルベー法",
+      "バイヤー法"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）NH₃を白金（Pt）触媒で酸化してNOにし、NO₂を経てHNO₃を作ります。",
+    "svg": null
+  },
+  {
+    "id": "s48",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・酸化物（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】一酸化窒素（NO）を空気に触れさせると、何色の気体になる？",
+    "options": [
+      "赤褐色（NO₂）",
+      "無色",
+      "黄緑色",
+      "紫色"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）2NO + O₂ → 2NO₂ となり、赤褐色の刺激臭気体に変わります。",
+    "svg": null
+  },
+  {
+    "id": "s49",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・硝酸（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】銅（Cu）に「希硝酸」を加えたときに発生する気体は？",
+    "options": [
+      "NO",
+      "NO₂",
+      "H₂",
+      "N₂O"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）希硝酸との反応では無色のNOが発生し、濃硝酸では赤褐色のNO₂が発生します。",
+    "svg": null
+  },
+  {
+    "id": "s50",
+    "heroine": "shiori",
+    "topic": "無機化学・窒素・硝酸（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】濃硝酸と反応して「不動態」を作る金属の組み合わせは？",
+    "options": [
+      "Fe, Al, Ni",
+      "Cu, Ag, Hg",
+      "Na, K, Ca",
+      "Zn, Pb, Sn"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）Fe, Al, Ni, Co, Crなどは表面に緻密な酸化被膜（不動態）を作って反応が止まります。",
+    "svg": null
+  },
+  {
+    "id": "s51",
+    "heroine": "shiori",
+    "topic": "無機化学・リン（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】自然発火しやすく、水中で保存するリンの同素体は？",
+    "options": [
+      "黄リン（P₄）",
+      "赤リン",
+      "黒リン",
+      "白リン以外"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）黄リンは毒性が強く発火点が低いため、水中に保存します。",
+    "svg": null
+  },
+  {
+    "id": "s52",
+    "heroine": "shiori",
+    "topic": "無機化学・リン（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】マッチの側薬に使われる、毒性が低く比較的安定なリンの同素体は？",
+    "options": [
+      "赤リン",
+      "黄リン",
+      "黒リン",
+      "紫リン"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）赤リンは網目状高分子で黄リンより安定です。",
+    "svg": null
+  },
+  {
+    "id": "s53",
+    "heroine": "shiori",
+    "topic": "無機化学・リン（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】五酸化二リン（P₄O₁₀）が水と反応して生じる酸は？",
+    "options": [
+      "リン酸（H₃PO₄）",
+      "亜リン酸",
+      "硝酸",
+      "硫酸"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）P₄O₁₀は強力な酸性乾燥剤でもあり、水と激しく反応してリン酸になります。",
+    "svg": null
+  },
+  {
+    "id": "s54",
+    "heroine": "shiori",
+    "topic": "無機化学・炭素（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】ダイヤモンドと黒鉛のように、同じ元素からなる単体で性質が異なるものを何という？",
+    "options": [
+      "同素体",
+      "同位体",
+      "異性体",
+      "共重合体"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）同素体（Allotrope）の代表例はS, C, O, P（スコップ）です。",
+    "svg": null
+  },
+  {
+    "id": "s55",
+    "heroine": "shiori",
+    "topic": "無機化学・炭素（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】炭素の同素体のうち、電気伝導性があるものは？",
+    "options": [
+      "黒鉛",
+      "ダイヤモンド",
+      "両方ない",
+      "どちらも絶縁体"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）黒鉛は平面層間に自由電子のように動ける電子があるため電気を通します。",
+    "svg": null
+  },
+  {
+    "id": "s56",
+    "heroine": "shiori",
+    "topic": "無機化学・炭素（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】一酸化炭素（CO）の捕集法として適切なのは？",
+    "options": [
+      "水上置換法",
+      "上方置換法",
+      "下方置換法",
+      "反応捕集法"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）COは水に溶けにくく毒性があるため、水上置換法で捕集します。",
+    "svg": null
+  },
+  {
+    "id": "s57",
+    "heroine": "shiori",
+    "topic": "無機化学・ケイ素（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】地殻中に酸素に次いで2番目に多く含まれる元素は？",
+    "options": [
+      "ケイ素（Si）",
+      "アルミニウム（Al）",
+      "鉄（Fe）",
+      "炭素（C）"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）クラーク数は O > Si > Al > Fe の順です。",
+    "svg": null
+  },
+  {
+    "id": "s58",
+    "heroine": "shiori",
+    "topic": "無機化学・ケイ素（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】二酸化ケイ素（SiO₂）に水酸化ナトリウムを加えて加熱融解すると何ができる？",
+    "options": [
+      "ケイ酸ナトリウム（Na₂SiO₃）",
+      "ケイ酸",
+      "塩化ケイ素",
+      "炭化ケイ素"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）Na₂SiO₃を水に溶かした粘稠な液体を水ガラスといいます。",
+    "svg": null
+  },
+  {
+    "id": "s59",
+    "heroine": "shiori",
+    "topic": "無機化学・ケイ素（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】水ガラスに塩酸などの強酸を加えて得られるゲル状の物質は？",
+    "options": [
+      "ケイ酸（H₂SiO₃）",
+      "シリカゲル",
+      "ガラス",
+      "セラミックス"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）ケイ酸を加熱・乾燥させると乾燥剤のシリカゲルになります。",
+    "svg": null
+  },
+  {
+    "id": "s60",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】強酸と弱塩基からなる塩の水溶液は何性を示す？",
+    "options": [
+      "酸性",
+      "塩基性",
+      "中性",
+      "両性"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）例：NH₄Cl は強酸HClと弱塩基NH₃の塩なので弱酸性を示します。",
+    "svg": null
+  },
+  {
+    "id": "s61",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】弱酸と強塩基からなる塩の水溶液は何性を示す？",
+    "options": [
+      "塩基性",
+      "酸性",
+      "中性",
+      "強酸性"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）例：CH₃COONa や Na₂CO₃ の水溶液は弱塩基性を示します。",
+    "svg": null
+  },
+  {
+    "id": "s62",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】炭酸水素ナトリウム（NaHCO₃）水溶液は何性？",
+    "options": [
+      "弱塩基性",
+      "弱酸性",
+      "強塩基性",
+      "中性"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）加水分解により OH⁻ を生じるため弱塩基性を示します。",
+    "svg": null
+  },
+  {
+    "id": "s63",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】中和滴定で「強酸＋弱塩基」のとき適した指示薬は？",
+    "options": [
+      "メチルオレンジ",
+      "フェノールフタレイン",
+      "BTBのみ",
+      "どの指示薬でも不可"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）中和点が酸性側にあるため、変色域が酸性側のメチルオレンジを使います。",
+    "svg": null
+  },
+  {
+    "id": "s64",
+    "heroine": "shiori",
+    "topic": "無機化学・酸塩基（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】中和滴定で「弱酸＋強塩基」のとき適した指示薬は？",
+    "options": [
+      "フェノールフタレイン",
+      "メチルオレンジ",
+      "メチルレッド",
+      "ヨウ素液"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）中和点が塩基性側にあるため、変色域が塩基性側のフェノールフタレインを使います。",
+    "svg": null
+  },
+  {
+    "id": "s65",
+    "heroine": "shiori",
+    "topic": "無機化学・非金属・希ガス（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】空気中に最も多く含まれる希ガス（貴ガス）は？",
+    "options": [
+      "アルゴン（Ar）",
+      "ヘリウム（He）",
+      "ネオン（Ne）",
+      "クリプトン（Kr）"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）空気の約0.93%がアルゴン（Ar）です。",
+    "svg": null
+  },
+  {
+    "id": "s66",
+    "heroine": "shiori",
+    "topic": "無機化学・非金属・酸素（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】酸素の同素体であり、特異臭をもつ青白色の気体は？",
+    "options": [
+      "オゾン（O₃）",
+      "過酸化水素",
+      "一酸化炭素",
+      "窒素"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）オゾンは強い酸化作用があり、殺菌・脱臭や紫外線吸収に役立ちます。",
+    "svg": null
+  },
+  {
+    "id": "s67",
+    "heroine": "shiori",
+    "topic": "無機化学・非金属・水（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】水が他の同族の水素化物に比べて沸点が異常に高い理由は？",
+    "options": [
+      "水素結合",
+      "イオン結合",
+      "共有結合",
+      "金属結合"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）電気陰性度の大きいO原子とH原子の間に強い水素結合が働くためです。",
+    "svg": null
+  },
+  {
+    "id": "s68",
+    "heroine": "shiori",
+    "topic": "無機化学・気体・法則（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】一定温度で、一定量の気体の体積は圧力に反比例する法則は？",
+    "options": [
+      "ボイルの法則",
+      "シャルルの法則",
+      "アボガドロの法則",
+      "ヘンリーの法則"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）PV = 一定 がボイルの法則です。",
+    "svg": null
+  },
+  {
+    "id": "s69",
+    "heroine": "shiori",
+    "topic": "無機化学・気体・法則（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】一定圧力で、気体の体積は絶対温度に比例する法則は？",
+    "options": [
+      "シャルルの法則",
+      "ボイルの法則",
+      "ドルトンの分圧則",
+      "ヘスの法則"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）V / T = 一定 がシャルルの法則です。",
+    "svg": null
+  },
+  {
+    "id": "s70",
+    "heroine": "shiori",
+    "topic": "無機化学・気体・溶解（応用）",
+    "intro": "一緒にこの問題、確認してみましょうか。",
+    "q": "【確認】水に溶けにくい気体の溶解量は、その気体の圧力に比例する法則は？",
+    "options": [
+      "ヘンリーの法則",
+      "ファラデーの法則",
+      "ラウールの法則",
+      "ボイルの法則"
+    ],
+    "answer": 0,
+    "exp": "（復習ポイント）炭酸飲料を開栓すると泡が出るのは、圧力が下がってCO₂の溶解量が減るためです。",
+    "svg": null
+  },
+  {
+    "id": "m1",
+    "heroine": "milk",
+    "topic": "有機化学・官能基",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "酢酸とエタノールを濃硫酸とともに加熱したときに生じる、果実臭をもつ化合物は？",
+    "options": [
+      "ジエチルエーテル",
+      "酢酸エチル",
+      "アセトン",
+      "アセトアルデヒド"
+    ],
+    "answer": 1,
+    "exp": "エステル化により生じる酢酸エチルは果実のような芳香をもちます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">酢酸 + エタノール</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#ec4899\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#ec4899\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ec4899\">濃硫酸・加熱</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">酢酸エチル + H2O</text></svg>"
+  },
+  {
+    "id": "m2",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "アンモニア性硝酸銀水溶液を加えて温めると「銀鏡反応」を示すものは？",
+    "options": [
+      "エタノール",
+      "アセトン",
+      "ホルムアルデヒド",
+      "酢酸"
+    ],
+    "answer": 2,
+    "exp": "銀鏡反応はアルデヒド基（-CHO）をもつ還元性物質が示します。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#cbd5e1\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">銀鏡反応（Ag析出）</text></svg>"
+  },
+  {
+    "id": "m3",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "分子式 C₂H₆O で表される「エタノール」の構造異性体は？",
+    "options": [
+      "ジメチルエーテル",
+      "アセトアルデヒド",
+      "ギ酸メチル",
+      "プロパノール"
+    ],
+    "answer": 0,
+    "exp": "エタノール（CH₃CH₂OH）とジメチルエーテル（CH₃OCH₃）は官能基異性体です。",
+    "svg": null
+  },
+  {
+    "id": "m4",
+    "heroine": "milk",
+    "topic": "有機化学・アルカン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "メタン（CH₄）の立体構造として正しいものは？",
+    "options": [
+      "正四面体形",
+      "平面三角形",
+      "直線形",
+      "正八面体形"
+    ],
+    "answer": 0,
+    "exp": "炭素の4つの単結合は正四面体の頂点方向（結合角約109.5°）を向いています。",
+    "svg": null
+  },
+  {
+    "id": "m5",
+    "heroine": "milk",
+    "topic": "有機化学・アルケン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "エチレン（C₂H₄）に臭素水を加えると、臭素の赤褐色はどうなる？",
+    "options": [
+      "脱色される",
+      "青紫色になる",
+      "黄色沈殿が出る",
+      "変化しない"
+    ],
+    "answer": 0,
+    "exp": "二重結合への臭素の付加反応により、1,2-ジブロモエタンが生じて脱色されます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">C2H4 + Br2</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#b45309\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#b45309\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#b45309\">付加反応</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">C2H4Br2（無色）</text></svg>"
+  },
+  {
+    "id": "m6",
+    "heroine": "milk",
+    "topic": "有機化学・アルキン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "アセチレン（C₂H₂）の立体構造は？",
+    "options": [
+      "直線形",
+      "折れ線形",
+      "平面三角形",
+      "正四面体形"
+    ],
+    "answer": 0,
+    "exp": "三重結合をもつアセチレンは直線形の分子です。",
+    "svg": null
+  },
+  {
+    "id": "m7",
+    "heroine": "milk",
+    "topic": "有機化学・アルキン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "炭化カルシウム（カーバイド）に水を加えると発生する気体は？",
+    "options": [
+      "アセチレン",
+      "エチレン",
+      "メタン",
+      "エタン"
+    ],
+    "answer": 0,
+    "exp": "CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂ の反応です。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">CaC2 + 2H2O</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#ec4899\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#ec4899\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ec4899\">加水分解</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">C2H2↑ + Ca(OH)2</text></svg>"
+  },
+  {
+    "id": "m8",
+    "heroine": "milk",
+    "topic": "有機化学・アルコール",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "第一級アルコールを酸化すると、順に何ができる？",
+    "options": [
+      "アルデヒド→カルボン酸",
+      "ケトン→カルボン酸",
+      "エステル→エーテル",
+      "アルカン→アルケン"
+    ],
+    "answer": 0,
+    "exp": "例：エタノール → アセトアルデヒド → 酢酸 の順に酸化されます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">1級アルコール</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#ec4899\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#ec4899\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ec4899\">酸化</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">アルデヒド→カルボン酸</text></svg>"
+  },
+  {
+    "id": "m9",
+    "heroine": "milk",
+    "topic": "有機化学・アルコール",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "第二級アルコールを酸化すると生じる化合物は？",
+    "options": [
+      "ケトン",
+      "アルデヒド",
+      "カルボン酸",
+      "エステル"
+    ],
+    "answer": 0,
+    "exp": "例：2-プロパノールを酸化するとアセトン（ケトン）ができます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">2-プロパノール</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#ec4899\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#ec4899\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ec4899\">酸化</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">アセトン</text></svg>"
+  },
+  {
+    "id": "m10",
+    "heroine": "milk",
+    "topic": "有機化学・アルコール",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "第三級アルコール（2-メチル-2-プロパノール等）を酸化するとどうなる？",
+    "options": [
+      "酸化されにくい",
+      "すぐカルボン酸になる",
+      "すぐアルデヒドになる",
+      "激しく爆発する"
+    ],
+    "answer": 0,
+    "exp": "OHがついた炭素にHが結合していないため、通常は酸化されません。",
+    "svg": null
+  },
+  {
+    "id": "m11",
+    "heroine": "milk",
+    "topic": "有機化学・検出",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "ヨードホルム反応で生じる黄色沈殿の化学式は？",
+    "options": [
+      "CHI₃",
+      "CHCl₃",
+      "CHBr₃",
+      "CH₄"
+    ],
+    "answer": 0,
+    "exp": "ヨードホルム（CHI₃）は特異臭のある黄色結晶です。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#fde047\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">CHI3 黄色沈殿</text></svg>"
+  },
+  {
+    "id": "m12",
+    "heroine": "milk",
+    "topic": "有機化学・検出",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "次のうち、ヨードホルム反応を示す構造は？",
+    "options": [
+      "CH₃-CO- または CH₃-CH(OH)-",
+      "-COOH",
+      "-NH₂",
+      "-NO₂"
+    ],
+    "answer": 0,
+    "exp": "エタノールやアセトン、アセトアルデヒド、2-プロパノールなどが陽性です。",
+    "svg": null
+  },
+  {
+    "id": "m13",
+    "heroine": "milk",
+    "topic": "有機化学・検出",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "フェーリング液を加えて加熱したとき、還元性があると生じる沈殿は？",
+    "options": [
+      "赤褐色（Cu₂O）",
+      "白色（AgCl）",
+      "黄色（CHI₃）",
+      "青色（Cu(OH)₂）"
+    ],
+    "answer": 0,
+    "exp": "酸化銅(I)（Cu₂O）の赤褐色沈殿が生じます。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#c2410c\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Cu2O 赤褐色沈殿</text></svg>"
+  },
+  {
+    "id": "m14",
+    "heroine": "milk",
+    "topic": "有機化学・カルボン酸",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "カルボン酸の中で、還元性（銀鏡反応陽性）を示す唯一の物質は？",
+    "options": [
+      "ギ酸（HCOOH）",
+      "酢酸",
+      "シュウ酸",
+      "プロピオン酸"
+    ],
+    "answer": 0,
+    "exp": "ギ酸は分子内にアルデヒド基（-CHO）の構造をもっているため還元性を示します。",
+    "svg": null
+  },
+  {
+    "id": "m15",
+    "heroine": "milk",
+    "topic": "有機化学・エステル",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "エステルを強塩基（NaOH等）で加水分解する反応を何という？",
+    "options": [
+      "けん化",
+      "エステル化",
+      "付加重合",
+      "縮合"
+    ],
+    "answer": 0,
+    "exp": "油脂のけん化によりグリセリンとセッケン（高級脂肪酸ナトリウム）が得られます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#f43f5e\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">油脂 + 3NaOH</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#f43f5e\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#f43f5e\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#f43f5e\">けん化</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#f43f5e\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">グリセリン + 3セッケン</text></svg>"
+  },
+  {
+    "id": "m16",
+    "heroine": "milk",
+    "topic": "有機化学・アルカン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "アルカンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₊₁OH"
+    ],
+    "answer": 0,
+    "exp": "単結合のみの鎖状飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m17",
+    "heroine": "milk",
+    "topic": "有機化学・アルケン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "アルケンの一般式は？",
+    "options": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙO"
+    ],
+    "answer": 0,
+    "exp": "二重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m18",
+    "heroine": "milk",
+    "topic": "有機化学・アルキン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "アルキンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙO₂"
+    ],
+    "answer": 0,
+    "exp": "三重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m19",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "二重結合のまわりの回転が制限されることで生じる異性体は？",
+    "options": [
+      "シス・トランス異性体（幾何異性体）",
+      "光学異性体",
+      "構造異性体",
+      "位置異性体"
+    ],
+    "answer": 0,
+    "exp": "2-ブテンなどにシス形とトランス形があります。",
+    "svg": null
+  },
+  {
+    "id": "m20",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "不斉炭素原子をもち、鏡像の関係で重なり合わない異性体は？",
+    "options": [
+      "光学異性体（鏡像異性体）",
+      "幾何異性体",
+      "官能基異性体",
+      "炭素骨格異性体"
+    ],
+    "answer": 0,
+    "exp": "乳酸（CH₃CH(OH)COOH）などが代表例です。",
+    "svg": null
+  },
+  {
+    "id": "m21",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "エタノールの分子内脱水（170℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "エチレン",
+      "ジエチルエーテル",
+      "アセチレン",
+      "酢酸"
+    ],
+    "answer": 0,
+    "exp": "170℃では分子内脱水でエチレン、130〜140℃では分子間脱水でジエチルエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m22",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "エタノールの分子間脱水（130〜140℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "ジエチルエーテル",
+      "エチレン",
+      "酢酸エチル",
+      "アセトアルデヒド"
+    ],
+    "answer": 0,
+    "exp": "2分子のアルコールから水1分子がとれてエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m23",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "油脂の構成成分である3価のアルコールは？",
+    "options": [
+      "グリセリン",
+      "エチレングリコール",
+      "メタノール",
+      "フェノール"
+    ],
+    "answer": 0,
+    "exp": "油脂はグリセリンと3分子の高級脂肪酸のトリエステルです。",
+    "svg": null
+  },
+  {
+    "id": "m24",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "液体の油脂に水素を付加させて固体の油脂にする反応は？",
+    "options": [
+      "硬化",
+      "けん化",
+      "乾性",
+      "縮合"
+    ],
+    "answer": 0,
+    "exp": "マーガリンなどの製造に利用されます。",
+    "svg": null
+  },
+  {
+    "id": "m25",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "セッケン水中で界面活性剤が集まって作る球状の集合体は？",
+    "options": [
+      "ミセル",
+      "コロイド結晶",
+      "ゲル",
+      "ゾル"
+    ],
+    "answer": 0,
+    "exp": "親水基を外側に、疎水基を内側に向けて油汚れを包み込みます。",
+    "svg": null
+  },
+  {
+    "id": "m26",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "合成洗剤が硬水中でも洗浄力を失いにくい理由は？",
+    "options": [
+      "Ca²⁺やMg²⁺と沈殿を作りにくい",
+      "酸性だから",
+      "疎水基がないから",
+      "揮発性だから"
+    ],
+    "answer": 0,
+    "exp": "セッケンは硬水中で金属セッケンの沈殿を作って洗浄力が落ちます。",
+    "svg": null
+  },
+  {
+    "id": "m27",
+    "heroine": "milk",
+    "topic": "有機化学・アルカン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】アルカンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₊₁OH"
+    ],
+    "answer": 0,
+    "exp": "単結合のみの鎖状飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m28",
+    "heroine": "milk",
+    "topic": "有機化学・アルケン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】アルケンの一般式は？",
+    "options": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙO"
+    ],
+    "answer": 0,
+    "exp": "二重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m29",
+    "heroine": "milk",
+    "topic": "有機化学・アルキン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】アルキンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙO₂"
+    ],
+    "answer": 0,
+    "exp": "三重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m30",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】二重結合のまわりの回転が制限されることで生じる異性体は？",
+    "options": [
+      "シス・トランス異性体（幾何異性体）",
+      "光学異性体",
+      "構造異性体",
+      "位置異性体"
+    ],
+    "answer": 0,
+    "exp": "2-ブテンなどにシス形とトランス形があります。",
+    "svg": null
+  },
+  {
+    "id": "m31",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】不斉炭素原子をもち、鏡像の関係で重なり合わない異性体は？",
+    "options": [
+      "光学異性体（鏡像異性体）",
+      "幾何異性体",
+      "官能基異性体",
+      "炭素骨格異性体"
+    ],
+    "answer": 0,
+    "exp": "乳酸（CH₃CH(OH)COOH）などが代表例です。",
+    "svg": null
+  },
+  {
+    "id": "m32",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】エタノールの分子内脱水（170℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "エチレン",
+      "ジエチルエーテル",
+      "アセチレン",
+      "酢酸"
+    ],
+    "answer": 0,
+    "exp": "170℃では分子内脱水でエチレン、130〜140℃では分子間脱水でジエチルエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m33",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】エタノールの分子間脱水（130〜140℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "ジエチルエーテル",
+      "エチレン",
+      "酢酸エチル",
+      "アセトアルデヒド"
+    ],
+    "answer": 0,
+    "exp": "2分子のアルコールから水1分子がとれてエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m34",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】油脂の構成成分である3価のアルコールは？",
+    "options": [
+      "グリセリン",
+      "エチレングリコール",
+      "メタノール",
+      "フェノール"
+    ],
+    "answer": 0,
+    "exp": "油脂はグリセリンと3分子の高級脂肪酸のトリエステルです。",
+    "svg": null
+  },
+  {
+    "id": "m35",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】液体の油脂に水素を付加させて固体の油脂にする反応は？",
+    "options": [
+      "硬化",
+      "けん化",
+      "乾性",
+      "縮合"
+    ],
+    "answer": 0,
+    "exp": "マーガリンなどの製造に利用されます。",
+    "svg": null
+  },
+  {
+    "id": "m36",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】セッケン水中で界面活性剤が集まって作る球状の集合体は？",
+    "options": [
+      "ミセル",
+      "コロイド結晶",
+      "ゲル",
+      "ゾル"
+    ],
+    "answer": 0,
+    "exp": "親水基を外側に、疎水基を内側に向けて油汚れを包み込みます。",
+    "svg": null
+  },
+  {
+    "id": "m37",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展1】合成洗剤が硬水中でも洗浄力を失いにくい理由は？",
+    "options": [
+      "Ca²⁺やMg²⁺と沈殿を作りにくい",
+      "酸性だから",
+      "疎水基がないから",
+      "揮発性だから"
+    ],
+    "answer": 0,
+    "exp": "セッケンは硬水中で金属セッケンの沈殿を作って洗浄力が落ちます。",
+    "svg": null
+  },
+  {
+    "id": "m38",
+    "heroine": "milk",
+    "topic": "有機化学・アルカン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】アルカンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₊₁OH"
+    ],
+    "answer": 0,
+    "exp": "単結合のみの鎖状飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m39",
+    "heroine": "milk",
+    "topic": "有機化学・アルケン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】アルケンの一般式は？",
+    "options": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙO"
+    ],
+    "answer": 0,
+    "exp": "二重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m40",
+    "heroine": "milk",
+    "topic": "有機化学・アルキン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】アルキンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙO₂"
+    ],
+    "answer": 0,
+    "exp": "三重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m41",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】二重結合のまわりの回転が制限されることで生じる異性体は？",
+    "options": [
+      "シス・トランス異性体（幾何異性体）",
+      "光学異性体",
+      "構造異性体",
+      "位置異性体"
+    ],
+    "answer": 0,
+    "exp": "2-ブテンなどにシス形とトランス形があります。",
+    "svg": null
+  },
+  {
+    "id": "m42",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】不斉炭素原子をもち、鏡像の関係で重なり合わない異性体は？",
+    "options": [
+      "光学異性体（鏡像異性体）",
+      "幾何異性体",
+      "官能基異性体",
+      "炭素骨格異性体"
+    ],
+    "answer": 0,
+    "exp": "乳酸（CH₃CH(OH)COOH）などが代表例です。",
+    "svg": null
+  },
+  {
+    "id": "m43",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】エタノールの分子内脱水（170℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "エチレン",
+      "ジエチルエーテル",
+      "アセチレン",
+      "酢酸"
+    ],
+    "answer": 0,
+    "exp": "170℃では分子内脱水でエチレン、130〜140℃では分子間脱水でジエチルエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m44",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】エタノールの分子間脱水（130〜140℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "ジエチルエーテル",
+      "エチレン",
+      "酢酸エチル",
+      "アセトアルデヒド"
+    ],
+    "answer": 0,
+    "exp": "2分子のアルコールから水1分子がとれてエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m45",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】油脂の構成成分である3価のアルコールは？",
+    "options": [
+      "グリセリン",
+      "エチレングリコール",
+      "メタノール",
+      "フェノール"
+    ],
+    "answer": 0,
+    "exp": "油脂はグリセリンと3分子の高級脂肪酸のトリエステルです。",
+    "svg": null
+  },
+  {
+    "id": "m46",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】液体の油脂に水素を付加させて固体の油脂にする反応は？",
+    "options": [
+      "硬化",
+      "けん化",
+      "乾性",
+      "縮合"
+    ],
+    "answer": 0,
+    "exp": "マーガリンなどの製造に利用されます。",
+    "svg": null
+  },
+  {
+    "id": "m47",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】セッケン水中で界面活性剤が集まって作る球状の集合体は？",
+    "options": [
+      "ミセル",
+      "コロイド結晶",
+      "ゲル",
+      "ゾル"
+    ],
+    "answer": 0,
+    "exp": "親水基を外側に、疎水基を内側に向けて油汚れを包み込みます。",
+    "svg": null
+  },
+  {
+    "id": "m48",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展2】合成洗剤が硬水中でも洗浄力を失いにくい理由は？",
+    "options": [
+      "Ca²⁺やMg²⁺と沈殿を作りにくい",
+      "酸性だから",
+      "疎水基がないから",
+      "揮発性だから"
+    ],
+    "answer": 0,
+    "exp": "セッケンは硬水中で金属セッケンの沈殿を作って洗浄力が落ちます。",
+    "svg": null
+  },
+  {
+    "id": "m49",
+    "heroine": "milk",
+    "topic": "有機化学・アルカン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】アルカンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₊₁OH"
+    ],
+    "answer": 0,
+    "exp": "単結合のみの鎖状飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m50",
+    "heroine": "milk",
+    "topic": "有機化学・アルケン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】アルケンの一般式は？",
+    "options": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙO"
+    ],
+    "answer": 0,
+    "exp": "二重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m51",
+    "heroine": "milk",
+    "topic": "有機化学・アルキン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】アルキンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙO₂"
+    ],
+    "answer": 0,
+    "exp": "三重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m52",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】二重結合のまわりの回転が制限されることで生じる異性体は？",
+    "options": [
+      "シス・トランス異性体（幾何異性体）",
+      "光学異性体",
+      "構造異性体",
+      "位置異性体"
+    ],
+    "answer": 0,
+    "exp": "2-ブテンなどにシス形とトランス形があります。",
+    "svg": null
+  },
+  {
+    "id": "m53",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】不斉炭素原子をもち、鏡像の関係で重なり合わない異性体は？",
+    "options": [
+      "光学異性体（鏡像異性体）",
+      "幾何異性体",
+      "官能基異性体",
+      "炭素骨格異性体"
+    ],
+    "answer": 0,
+    "exp": "乳酸（CH₃CH(OH)COOH）などが代表例です。",
+    "svg": null
+  },
+  {
+    "id": "m54",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】エタノールの分子内脱水（170℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "エチレン",
+      "ジエチルエーテル",
+      "アセチレン",
+      "酢酸"
+    ],
+    "answer": 0,
+    "exp": "170℃では分子内脱水でエチレン、130〜140℃では分子間脱水でジエチルエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m55",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】エタノールの分子間脱水（130〜140℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "ジエチルエーテル",
+      "エチレン",
+      "酢酸エチル",
+      "アセトアルデヒド"
+    ],
+    "answer": 0,
+    "exp": "2分子のアルコールから水1分子がとれてエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m56",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】油脂の構成成分である3価のアルコールは？",
+    "options": [
+      "グリセリン",
+      "エチレングリコール",
+      "メタノール",
+      "フェノール"
+    ],
+    "answer": 0,
+    "exp": "油脂はグリセリンと3分子の高級脂肪酸のトリエステルです。",
+    "svg": null
+  },
+  {
+    "id": "m57",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】液体の油脂に水素を付加させて固体の油脂にする反応は？",
+    "options": [
+      "硬化",
+      "けん化",
+      "乾性",
+      "縮合"
+    ],
+    "answer": 0,
+    "exp": "マーガリンなどの製造に利用されます。",
+    "svg": null
+  },
+  {
+    "id": "m58",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】セッケン水中で界面活性剤が集まって作る球状の集合体は？",
+    "options": [
+      "ミセル",
+      "コロイド結晶",
+      "ゲル",
+      "ゾル"
+    ],
+    "answer": 0,
+    "exp": "親水基を外側に、疎水基を内側に向けて油汚れを包み込みます。",
+    "svg": null
+  },
+  {
+    "id": "m59",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展3】合成洗剤が硬水中でも洗浄力を失いにくい理由は？",
+    "options": [
+      "Ca²⁺やMg²⁺と沈殿を作りにくい",
+      "酸性だから",
+      "疎水基がないから",
+      "揮発性だから"
+    ],
+    "answer": 0,
+    "exp": "セッケンは硬水中で金属セッケンの沈殿を作って洗浄力が落ちます。",
+    "svg": null
+  },
+  {
+    "id": "m60",
+    "heroine": "milk",
+    "topic": "有機化学・アルカン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】アルカンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ₊₁OH"
+    ],
+    "answer": 0,
+    "exp": "単結合のみの鎖状飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m61",
+    "heroine": "milk",
+    "topic": "有機化学・アルケン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】アルケンの一般式は？",
+    "options": [
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙO"
+    ],
+    "answer": 0,
+    "exp": "二重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m62",
+    "heroine": "milk",
+    "topic": "有機化学・アルキン",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】アルキンの一般式は？",
+    "options": [
+      "CₙH₂ₙ₋₂",
+      "CₙH₂ₙ",
+      "CₙH₂ₙ₊₂",
+      "CₙH₂ₙO₂"
+    ],
+    "answer": 0,
+    "exp": "三重結合を1つもつ不飽和炭化水素です。",
+    "svg": null
+  },
+  {
+    "id": "m63",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】二重結合のまわりの回転が制限されることで生じる異性体は？",
+    "options": [
+      "シス・トランス異性体（幾何異性体）",
+      "光学異性体",
+      "構造異性体",
+      "位置異性体"
+    ],
+    "answer": 0,
+    "exp": "2-ブテンなどにシス形とトランス形があります。",
+    "svg": null
+  },
+  {
+    "id": "m64",
+    "heroine": "milk",
+    "topic": "有機化学・異性体",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】不斉炭素原子をもち、鏡像の関係で重なり合わない異性体は？",
+    "options": [
+      "光学異性体（鏡像異性体）",
+      "幾何異性体",
+      "官能基異性体",
+      "炭素骨格異性体"
+    ],
+    "answer": 0,
+    "exp": "乳酸（CH₃CH(OH)COOH）などが代表例です。",
+    "svg": null
+  },
+  {
+    "id": "m65",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】エタノールの分子内脱水（170℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "エチレン",
+      "ジエチルエーテル",
+      "アセチレン",
+      "酢酸"
+    ],
+    "answer": 0,
+    "exp": "170℃では分子内脱水でエチレン、130〜140℃では分子間脱水でジエチルエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m66",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】エタノールの分子間脱水（130〜140℃・濃硫酸）で生じる物質は？",
+    "options": [
+      "ジエチルエーテル",
+      "エチレン",
+      "酢酸エチル",
+      "アセトアルデヒド"
+    ],
+    "answer": 0,
+    "exp": "2分子のアルコールから水1分子がとれてエーテルができます。",
+    "svg": null
+  },
+  {
+    "id": "m67",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】油脂の構成成分である3価のアルコールは？",
+    "options": [
+      "グリセリン",
+      "エチレングリコール",
+      "メタノール",
+      "フェノール"
+    ],
+    "answer": 0,
+    "exp": "油脂はグリセリンと3分子の高級脂肪酸のトリエステルです。",
+    "svg": null
+  },
+  {
+    "id": "m68",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】液体の油脂に水素を付加させて固体の油脂にする反応は？",
+    "options": [
+      "硬化",
+      "けん化",
+      "乾性",
+      "縮合"
+    ],
+    "answer": 0,
+    "exp": "マーガリンなどの製造に利用されます。",
+    "svg": null
+  },
+  {
+    "id": "m69",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】セッケン水中で界面活性剤が集まって作る球状の集合体は？",
+    "options": [
+      "ミセル",
+      "コロイド結晶",
+      "ゲル",
+      "ゾル"
+    ],
+    "answer": 0,
+    "exp": "親水基を外側に、疎水基を内側に向けて油汚れを包み込みます。",
+    "svg": null
+  },
+  {
+    "id": "m70",
+    "heroine": "milk",
+    "topic": "有機化学・脂肪族",
+    "intro": "みるくと一緒に解きましょ〜♪",
+    "q": "【発展4】合成洗剤が硬水中でも洗浄力を失いにくい理由は？",
+    "options": [
+      "Ca²⁺やMg²⁺と沈殿を作りにくい",
+      "酸性だから",
+      "疎水基がないから",
+      "揮発性だから"
+    ],
+    "answer": 0,
+    "exp": "セッケンは硬水中で金属セッケンの沈殿を作って洗浄力が落ちます。",
+    "svg": null
+  },
+  {
+    "id": "h1",
+    "heroine": "hina",
+    "topic": "無機化学・炎色反応",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "「カリウム（K）」の化合物を炎の中に入れたとき、何色の炎になる？",
+    "options": [
+      "黄色",
+      "赤紫色",
+      "緑色",
+      "赤色"
+    ],
+    "answer": 1,
+    "exp": "リアカー(Li赤)無き(Na黄)K村(K赤紫)動力(Cu青緑)借りよう(Ca橙赤)とするも(Sr紅)くれ(Ba黄緑)ない。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"55.0\" cy=\"48\" r=\"22\" fill=\"#ef4444\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"55.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Li 赤</text><circle cx=\"125.0\" cy=\"48\" r=\"22\" fill=\"#eab308\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"125.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Na 黄</text><circle cx=\"195.0\" cy=\"48\" r=\"22\" fill=\"#a855f7\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"195.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">K 赤紫</text><circle cx=\"265.0\" cy=\"48\" r=\"22\" fill=\"#06b6d4\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"265.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Cu 青緑</text></svg>"
+  },
+  {
+    "id": "h2",
+    "heroine": "hina",
+    "topic": "無機化学・沈殿",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "Cu²⁺を含む水溶液に過剰のアンモニア水を加えると何色の溶液になる？",
+    "options": [
+      "深青色",
+      "白色",
+      "赤褐色",
+      "黄色"
+    ],
+    "answer": 0,
+    "exp": "テトラアンミン銅(II)イオン [Cu(NH₃)₄]²⁺ が生じ、深青色になります。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#1d4ed8\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">[Cu(NH3)4]2+ 深青色</text></svg>"
+  },
+  {
+    "id": "h3",
+    "heroine": "hina",
+    "topic": "無機化学・両性金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "強酸にも強塩基にも溶けて水素を発生する「両性元素」の組み合わせは？",
+    "options": [
+      "Fe と Cu",
+      "Al と Zn",
+      "Na と K",
+      "Ag と Pt"
+    ],
+    "answer": 1,
+    "exp": "両性元素は「ああ(Al)す(Sn)ん(Zn)なり(Pb)」の4つです。",
+    "svg": null
+  },
+  {
+    "id": "h4",
+    "heroine": "hina",
+    "topic": "無機化学・炎色反応",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "「ナトリウム（Na）」の炎色反応の色は？",
+    "options": [
+      "黄色",
+      "赤色",
+      "青緑色",
+      "赤紫色"
+    ],
+    "answer": 0,
+    "exp": "ナトリウムの炎色反応は鮮やかな黄色です。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"160.0\" cy=\"48\" r=\"22\" fill=\"#facc15\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"160.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Na 黄色</text></svg>"
+  },
+  {
+    "id": "h5",
+    "heroine": "hina",
+    "topic": "無機化学・炎色反応",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "「銅（Cu）」の炎色反応の色は？",
+    "options": [
+      "青緑色",
+      "黄色",
+      "橙赤色",
+      "紅色"
+    ],
+    "answer": 0,
+    "exp": "銅（Cu）は青緑色の炎を出します。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"160.0\" cy=\"48\" r=\"22\" fill=\"#0d9488\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"160.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Cu 青緑色</text></svg>"
+  },
+  {
+    "id": "h6",
+    "heroine": "hina",
+    "topic": "無機化学・炎色反応",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "「リチウム（Li）」の炎色反応の色は？",
+    "options": [
+      "赤色",
+      "黄緑色",
+      "黄色",
+      "青紫色"
+    ],
+    "answer": 0,
+    "exp": "リチウム（Li）は赤色です。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"160.0\" cy=\"48\" r=\"22\" fill=\"#dc2626\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"160.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Li 赤色</text></svg>"
+  },
+  {
+    "id": "h7",
+    "heroine": "hina",
+    "topic": "無機化学・炎色反応",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "「バリウム（Ba）」の炎色反応の色は？",
+    "options": [
+      "黄緑色",
+      "赤色",
+      "黄色",
+      "赤紫色"
+    ],
+    "answer": 0,
+    "exp": "バリウム（Ba）は黄緑色です。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"160.0\" cy=\"48\" r=\"22\" fill=\"#84cc16\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"160.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Ba 黄緑色</text></svg>"
+  },
+  {
+    "id": "h8",
+    "heroine": "hina",
+    "topic": "無機化学・沈殿",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "Fe³⁺水溶液にヘキサシアノ鉄(II)酸カリウムを加えると生じる沈殿の色は？",
+    "options": [
+      "濃青色",
+      "白色",
+      "赤褐色",
+      "黄色"
+    ],
+    "answer": 0,
+    "exp": "ターンブル青やベルリン青と呼ばれる濃青色沈殿を生じます。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#1e3a8a\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">濃青色沈殿</text></svg>"
+  },
+  {
+    "id": "h9",
+    "heroine": "hina",
+    "topic": "無機化学・沈殿",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "Fe³⁺水溶液にKSCN（チオシアン酸カリウム）水溶液を加えると何色になる？",
+    "options": [
+      "血赤色",
+      "深青色",
+      "黄色",
+      "白色"
+    ],
+    "answer": 0,
+    "exp": "Fe³⁺の鋭敏な検出反応で、血赤色の溶液になります。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#b91c1c\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">血赤色溶液</text></svg>"
+  },
+  {
+    "id": "h10",
+    "heroine": "hina",
+    "topic": "無機化学・沈殿",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "Fe³⁺水溶液にNaOH水溶液を加えると生じる沈殿の色は？",
+    "options": [
+      "赤褐色",
+      "緑白色",
+      "青白色",
+      "黒色"
+    ],
+    "answer": 0,
+    "exp": "Fe(OH)₃は赤褐色沈殿、Fe(OH)₂は緑白色沈殿です。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#9a3412\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Fe(OH)3 赤褐色</text></svg>"
+  },
+  {
+    "id": "h11",
+    "heroine": "hina",
+    "topic": "無機化学・系統分離",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "Ag⁺, Pb²⁺, Cu²⁺, Fe³⁺, Al³⁺, Zn²⁺ を含む溶液に希塩酸を加えたとき沈殿するのは？",
+    "options": [
+      "Ag⁺ と Pb²⁺",
+      "Cu²⁺ と Fe³⁺",
+      "Al³⁺ と Zn²⁺",
+      "全部沈殿する"
+    ],
+    "answer": 0,
+    "exp": "AgClとPbCl₂（白色）が沈殿します。PbCl₂は熱水に溶けます。",
+    "svg": null
+  },
+  {
+    "id": "h12",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "銀イオンを含む溶液に過剰のアンモニア水を加えたときにできる錯イオンは？",
+    "options": [
+      "[Ag(NH₃)₂]⁺",
+      "[Ag(NH₃)₄]²⁺",
+      "[Ag(OH)₂]⁻",
+      "[AgCl₂]⁻"
+    ],
+    "answer": 0,
+    "exp": "ジアンミン銀(I)イオンで直線形の構造です。",
+    "svg": null
+  },
+  {
+    "id": "h13",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "亜鉛イオン（Zn²⁺）に過剰のアンモニア水を加えたときの錯イオンの形は？",
+    "options": [
+      "正四面体形",
+      "正方形",
+      "直線形",
+      "正八面体形"
+    ],
+    "answer": 0,
+    "exp": "[Zn(NH₃)₄]²⁺ は正四面体形です。[Cu(NH₃)₄]²⁺ は正方形です。",
+    "svg": null
+  },
+  {
+    "id": "h14",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "炭酸ナトリウム（Na₂CO₃）の工業的製法は何法？",
+    "options": [
+      "ソルベー法（アンモニアソーダ法）",
+      "接触法",
+      "オストワルト法",
+      "ハーバー・ボッシュ法"
+    ],
+    "answer": 0,
+    "exp": "NaCl・NH₃・CO₂・H₂OからNaHCO₃を沈殿させ、熱分解してNa₂CO₃を得ます。",
+    "svg": null
+  },
+  {
+    "id": "h15",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "アルミニウムの工業的製法（融解塩電解）の名前は？",
+    "options": [
+      "ホール・エルー法",
+      "バイヤー法",
+      "接触法",
+      "テルミット法"
+    ],
+    "answer": 0,
+    "exp": "氷晶石（Na₃AlF₆）にアルミナ（Al₂O₃）を溶かして電気分解します。",
+    "svg": null
+  },
+  {
+    "id": "h16",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "アルカリ金属（Li, Na, Kなど）を保存するときに使う液体は？",
+    "options": [
+      "石油",
+      "水",
+      "エタノール",
+      "濃硫酸"
+    ],
+    "answer": 0,
+    "exp": "水や酸素と激しく反応するため、石油中に保存します。",
+    "svg": null
+  },
+  {
+    "id": "h17",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "石灰水（Ca(OH)₂水溶液）にCO₂を通じると白く濁る理由は？",
+    "options": [
+      "CaCO₃の沈殿ができる",
+      "CaOができる",
+      "Ca(HCO₃)₂が沈殿する",
+      "H₂CO₃ができる"
+    ],
+    "answer": 0,
+    "exp": "さらに過剰にCO₂を通じると、水に可溶なCa(HCO₃)₂になって透明に戻ります。",
+    "svg": null
+  },
+  {
+    "id": "h18",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "鉄鉱石（Fe₂O₃）を溶鉱炉で還元して銑鉄を作るときに使う還元剤は？",
+    "options": [
+      "コークス（C）とCO",
+      "水素（H₂）",
+      "アルミニウム（Al）",
+      "アンモニア（NH₃）"
+    ],
+    "answer": 0,
+    "exp": "主に一酸化炭素（CO）によって還元されます。",
+    "svg": null
+  },
+  {
+    "id": "h19",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "銅の電解精錬で、純銅をどの極に使うか？",
+    "options": [
+      "陰極",
+      "陽極",
+      "どちらでもよい",
+      "電解液に入れる"
+    ],
+    "answer": 0,
+    "exp": "陽極に粗銅、陰極に純銅板を置き、陽極泥に金や銀がたまります。",
+    "svg": null
+  },
+  {
+    "id": "h20",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "イオン化傾向が最も小さい（酸化されにくい）金属は？",
+    "options": [
+      "Au（金）",
+      "Ag（銀）",
+      "Cu（銅）",
+      "Fe（鉄）"
+    ],
+    "answer": 0,
+    "exp": "Auは王水（濃塩酸：濃硝酸＝3：1）以外にはほとんど溶けません。",
+    "svg": null
+  },
+  {
+    "id": "h21",
+    "heroine": "hina",
+    "topic": "無機化学・系統分離",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】Ag⁺, Pb²⁺, Cu²⁺, Fe³⁺, Al³⁺, Zn²⁺ を含む溶液に希塩酸を加えたとき沈殿するのは？",
+    "options": [
+      "Ag⁺ と Pb²⁺",
+      "Cu²⁺ と Fe³⁺",
+      "Al³⁺ と Zn²⁺",
+      "全部沈殿する"
+    ],
+    "answer": 0,
+    "exp": "AgClとPbCl₂（白色）が沈殿します。PbCl₂は熱水に溶けます。",
+    "svg": null
+  },
+  {
+    "id": "h22",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】銀イオンを含む溶液に過剰のアンモニア水を加えたときにできる錯イオンは？",
+    "options": [
+      "[Ag(NH₃)₂]⁺",
+      "[Ag(NH₃)₄]²⁺",
+      "[Ag(OH)₂]⁻",
+      "[AgCl₂]⁻"
+    ],
+    "answer": 0,
+    "exp": "ジアンミン銀(I)イオンで直線形の構造です。",
+    "svg": null
+  },
+  {
+    "id": "h23",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】亜鉛イオン（Zn²⁺）に過剰のアンモニア水を加えたときの錯イオンの形は？",
+    "options": [
+      "正四面体形",
+      "正方形",
+      "直線形",
+      "正八面体形"
+    ],
+    "answer": 0,
+    "exp": "[Zn(NH₃)₄]²⁺ は正四面体形です。[Cu(NH₃)₄]²⁺ は正方形です。",
+    "svg": null
+  },
+  {
+    "id": "h24",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】炭酸ナトリウム（Na₂CO₃）の工業的製法は何法？",
+    "options": [
+      "ソルベー法（アンモニアソーダ法）",
+      "接触法",
+      "オストワルト法",
+      "ハーバー・ボッシュ法"
+    ],
+    "answer": 0,
+    "exp": "NaCl・NH₃・CO₂・H₂OからNaHCO₃を沈殿させ、熱分解してNa₂CO₃を得ます。",
+    "svg": null
+  },
+  {
+    "id": "h25",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】アルミニウムの工業的製法（融解塩電解）の名前は？",
+    "options": [
+      "ホール・エルー法",
+      "バイヤー法",
+      "接触法",
+      "テルミット法"
+    ],
+    "answer": 0,
+    "exp": "氷晶石（Na₃AlF₆）にアルミナ（Al₂O₃）を溶かして電気分解します。",
+    "svg": null
+  },
+  {
+    "id": "h26",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】アルカリ金属（Li, Na, Kなど）を保存するときに使う液体は？",
+    "options": [
+      "石油",
+      "水",
+      "エタノール",
+      "濃硫酸"
+    ],
+    "answer": 0,
+    "exp": "水や酸素と激しく反応するため、石油中に保存します。",
+    "svg": null
+  },
+  {
+    "id": "h27",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】石灰水（Ca(OH)₂水溶液）にCO₂を通じると白く濁る理由は？",
+    "options": [
+      "CaCO₃の沈殿ができる",
+      "CaOができる",
+      "Ca(HCO₃)₂が沈殿する",
+      "H₂CO₃ができる"
+    ],
+    "answer": 0,
+    "exp": "さらに過剰にCO₂を通じると、水に可溶なCa(HCO₃)₂になって透明に戻ります。",
+    "svg": null
+  },
+  {
+    "id": "h28",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】鉄鉱石（Fe₂O₃）を溶鉱炉で還元して銑鉄を作るときに使う還元剤は？",
+    "options": [
+      "コークス（C）とCO",
+      "水素（H₂）",
+      "アルミニウム（Al）",
+      "アンモニア（NH₃）"
+    ],
+    "answer": 0,
+    "exp": "主に一酸化炭素（CO）によって還元されます。",
+    "svg": null
+  },
+  {
+    "id": "h29",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】銅の電解精錬で、純銅をどの極に使うか？",
+    "options": [
+      "陰極",
+      "陽極",
+      "どちらでもよい",
+      "電解液に入れる"
+    ],
+    "answer": 0,
+    "exp": "陽極に粗銅、陰極に純銅板を置き、陽極泥に金や銀がたまります。",
+    "svg": null
+  },
+  {
+    "id": "h30",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展1】イオン化傾向が最も小さい（酸化されにくい）金属は？",
+    "options": [
+      "Au（金）",
+      "Ag（銀）",
+      "Cu（銅）",
+      "Fe（鉄）"
+    ],
+    "answer": 0,
+    "exp": "Auは王水（濃塩酸：濃硝酸＝3：1）以外にはほとんど溶けません。",
+    "svg": null
+  },
+  {
+    "id": "h31",
+    "heroine": "hina",
+    "topic": "無機化学・系統分離",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】Ag⁺, Pb²⁺, Cu²⁺, Fe³⁺, Al³⁺, Zn²⁺ を含む溶液に希塩酸を加えたとき沈殿するのは？",
+    "options": [
+      "Ag⁺ と Pb²⁺",
+      "Cu²⁺ と Fe³⁺",
+      "Al³⁺ と Zn²⁺",
+      "全部沈殿する"
+    ],
+    "answer": 0,
+    "exp": "AgClとPbCl₂（白色）が沈殿します。PbCl₂は熱水に溶けます。",
+    "svg": null
+  },
+  {
+    "id": "h32",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】銀イオンを含む溶液に過剰のアンモニア水を加えたときにできる錯イオンは？",
+    "options": [
+      "[Ag(NH₃)₂]⁺",
+      "[Ag(NH₃)₄]²⁺",
+      "[Ag(OH)₂]⁻",
+      "[AgCl₂]⁻"
+    ],
+    "answer": 0,
+    "exp": "ジアンミン銀(I)イオンで直線形の構造です。",
+    "svg": null
+  },
+  {
+    "id": "h33",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】亜鉛イオン（Zn²⁺）に過剰のアンモニア水を加えたときの錯イオンの形は？",
+    "options": [
+      "正四面体形",
+      "正方形",
+      "直線形",
+      "正八面体形"
+    ],
+    "answer": 0,
+    "exp": "[Zn(NH₃)₄]²⁺ は正四面体形です。[Cu(NH₃)₄]²⁺ は正方形です。",
+    "svg": null
+  },
+  {
+    "id": "h34",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】炭酸ナトリウム（Na₂CO₃）の工業的製法は何法？",
+    "options": [
+      "ソルベー法（アンモニアソーダ法）",
+      "接触法",
+      "オストワルト法",
+      "ハーバー・ボッシュ法"
+    ],
+    "answer": 0,
+    "exp": "NaCl・NH₃・CO₂・H₂OからNaHCO₃を沈殿させ、熱分解してNa₂CO₃を得ます。",
+    "svg": null
+  },
+  {
+    "id": "h35",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】アルミニウムの工業的製法（融解塩電解）の名前は？",
+    "options": [
+      "ホール・エルー法",
+      "バイヤー法",
+      "接触法",
+      "テルミット法"
+    ],
+    "answer": 0,
+    "exp": "氷晶石（Na₃AlF₆）にアルミナ（Al₂O₃）を溶かして電気分解します。",
+    "svg": null
+  },
+  {
+    "id": "h36",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】アルカリ金属（Li, Na, Kなど）を保存するときに使う液体は？",
+    "options": [
+      "石油",
+      "水",
+      "エタノール",
+      "濃硫酸"
+    ],
+    "answer": 0,
+    "exp": "水や酸素と激しく反応するため、石油中に保存します。",
+    "svg": null
+  },
+  {
+    "id": "h37",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】石灰水（Ca(OH)₂水溶液）にCO₂を通じると白く濁る理由は？",
+    "options": [
+      "CaCO₃の沈殿ができる",
+      "CaOができる",
+      "Ca(HCO₃)₂が沈殿する",
+      "H₂CO₃ができる"
+    ],
+    "answer": 0,
+    "exp": "さらに過剰にCO₂を通じると、水に可溶なCa(HCO₃)₂になって透明に戻ります。",
+    "svg": null
+  },
+  {
+    "id": "h38",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】鉄鉱石（Fe₂O₃）を溶鉱炉で還元して銑鉄を作るときに使う還元剤は？",
+    "options": [
+      "コークス（C）とCO",
+      "水素（H₂）",
+      "アルミニウム（Al）",
+      "アンモニア（NH₃）"
+    ],
+    "answer": 0,
+    "exp": "主に一酸化炭素（CO）によって還元されます。",
+    "svg": null
+  },
+  {
+    "id": "h39",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】銅の電解精錬で、純銅をどの極に使うか？",
+    "options": [
+      "陰極",
+      "陽極",
+      "どちらでもよい",
+      "電解液に入れる"
+    ],
+    "answer": 0,
+    "exp": "陽極に粗銅、陰極に純銅板を置き、陽極泥に金や銀がたまります。",
+    "svg": null
+  },
+  {
+    "id": "h40",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展2】イオン化傾向が最も小さい（酸化されにくい）金属は？",
+    "options": [
+      "Au（金）",
+      "Ag（銀）",
+      "Cu（銅）",
+      "Fe（鉄）"
+    ],
+    "answer": 0,
+    "exp": "Auは王水（濃塩酸：濃硝酸＝3：1）以外にはほとんど溶けません。",
+    "svg": null
+  },
+  {
+    "id": "h41",
+    "heroine": "hina",
+    "topic": "無機化学・系統分離",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】Ag⁺, Pb²⁺, Cu²⁺, Fe³⁺, Al³⁺, Zn²⁺ を含む溶液に希塩酸を加えたとき沈殿するのは？",
+    "options": [
+      "Ag⁺ と Pb²⁺",
+      "Cu²⁺ と Fe³⁺",
+      "Al³⁺ と Zn²⁺",
+      "全部沈殿する"
+    ],
+    "answer": 0,
+    "exp": "AgClとPbCl₂（白色）が沈殿します。PbCl₂は熱水に溶けます。",
+    "svg": null
+  },
+  {
+    "id": "h42",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】銀イオンを含む溶液に過剰のアンモニア水を加えたときにできる錯イオンは？",
+    "options": [
+      "[Ag(NH₃)₂]⁺",
+      "[Ag(NH₃)₄]²⁺",
+      "[Ag(OH)₂]⁻",
+      "[AgCl₂]⁻"
+    ],
+    "answer": 0,
+    "exp": "ジアンミン銀(I)イオンで直線形の構造です。",
+    "svg": null
+  },
+  {
+    "id": "h43",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】亜鉛イオン（Zn²⁺）に過剰のアンモニア水を加えたときの錯イオンの形は？",
+    "options": [
+      "正四面体形",
+      "正方形",
+      "直線形",
+      "正八面体形"
+    ],
+    "answer": 0,
+    "exp": "[Zn(NH₃)₄]²⁺ は正四面体形です。[Cu(NH₃)₄]²⁺ は正方形です。",
+    "svg": null
+  },
+  {
+    "id": "h44",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】炭酸ナトリウム（Na₂CO₃）の工業的製法は何法？",
+    "options": [
+      "ソルベー法（アンモニアソーダ法）",
+      "接触法",
+      "オストワルト法",
+      "ハーバー・ボッシュ法"
+    ],
+    "answer": 0,
+    "exp": "NaCl・NH₃・CO₂・H₂OからNaHCO₃を沈殿させ、熱分解してNa₂CO₃を得ます。",
+    "svg": null
+  },
+  {
+    "id": "h45",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】アルミニウムの工業的製法（融解塩電解）の名前は？",
+    "options": [
+      "ホール・エルー法",
+      "バイヤー法",
+      "接触法",
+      "テルミット法"
+    ],
+    "answer": 0,
+    "exp": "氷晶石（Na₃AlF₆）にアルミナ（Al₂O₃）を溶かして電気分解します。",
+    "svg": null
+  },
+  {
+    "id": "h46",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】アルカリ金属（Li, Na, Kなど）を保存するときに使う液体は？",
+    "options": [
+      "石油",
+      "水",
+      "エタノール",
+      "濃硫酸"
+    ],
+    "answer": 0,
+    "exp": "水や酸素と激しく反応するため、石油中に保存します。",
+    "svg": null
+  },
+  {
+    "id": "h47",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】石灰水（Ca(OH)₂水溶液）にCO₂を通じると白く濁る理由は？",
+    "options": [
+      "CaCO₃の沈殿ができる",
+      "CaOができる",
+      "Ca(HCO₃)₂が沈殿する",
+      "H₂CO₃ができる"
+    ],
+    "answer": 0,
+    "exp": "さらに過剰にCO₂を通じると、水に可溶なCa(HCO₃)₂になって透明に戻ります。",
+    "svg": null
+  },
+  {
+    "id": "h48",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】鉄鉱石（Fe₂O₃）を溶鉱炉で還元して銑鉄を作るときに使う還元剤は？",
+    "options": [
+      "コークス（C）とCO",
+      "水素（H₂）",
+      "アルミニウム（Al）",
+      "アンモニア（NH₃）"
+    ],
+    "answer": 0,
+    "exp": "主に一酸化炭素（CO）によって還元されます。",
+    "svg": null
+  },
+  {
+    "id": "h49",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】銅の電解精錬で、純銅をどの極に使うか？",
+    "options": [
+      "陰極",
+      "陽極",
+      "どちらでもよい",
+      "電解液に入れる"
+    ],
+    "answer": 0,
+    "exp": "陽極に粗銅、陰極に純銅板を置き、陽極泥に金や銀がたまります。",
+    "svg": null
+  },
+  {
+    "id": "h50",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展3】イオン化傾向が最も小さい（酸化されにくい）金属は？",
+    "options": [
+      "Au（金）",
+      "Ag（銀）",
+      "Cu（銅）",
+      "Fe（鉄）"
+    ],
+    "answer": 0,
+    "exp": "Auは王水（濃塩酸：濃硝酸＝3：1）以外にはほとんど溶けません。",
+    "svg": null
+  },
+  {
+    "id": "h51",
+    "heroine": "hina",
+    "topic": "無機化学・系統分離",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】Ag⁺, Pb²⁺, Cu²⁺, Fe³⁺, Al³⁺, Zn²⁺ を含む溶液に希塩酸を加えたとき沈殿するのは？",
+    "options": [
+      "Ag⁺ と Pb²⁺",
+      "Cu²⁺ と Fe³⁺",
+      "Al³⁺ と Zn²⁺",
+      "全部沈殿する"
+    ],
+    "answer": 0,
+    "exp": "AgClとPbCl₂（白色）が沈殿します。PbCl₂は熱水に溶けます。",
+    "svg": null
+  },
+  {
+    "id": "h52",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】銀イオンを含む溶液に過剰のアンモニア水を加えたときにできる錯イオンは？",
+    "options": [
+      "[Ag(NH₃)₂]⁺",
+      "[Ag(NH₃)₄]²⁺",
+      "[Ag(OH)₂]⁻",
+      "[AgCl₂]⁻"
+    ],
+    "answer": 0,
+    "exp": "ジアンミン銀(I)イオンで直線形の構造です。",
+    "svg": null
+  },
+  {
+    "id": "h53",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】亜鉛イオン（Zn²⁺）に過剰のアンモニア水を加えたときの錯イオンの形は？",
+    "options": [
+      "正四面体形",
+      "正方形",
+      "直線形",
+      "正八面体形"
+    ],
+    "answer": 0,
+    "exp": "[Zn(NH₃)₄]²⁺ は正四面体形です。[Cu(NH₃)₄]²⁺ は正方形です。",
+    "svg": null
+  },
+  {
+    "id": "h54",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】炭酸ナトリウム（Na₂CO₃）の工業的製法は何法？",
+    "options": [
+      "ソルベー法（アンモニアソーダ法）",
+      "接触法",
+      "オストワルト法",
+      "ハーバー・ボッシュ法"
+    ],
+    "answer": 0,
+    "exp": "NaCl・NH₃・CO₂・H₂OからNaHCO₃を沈殿させ、熱分解してNa₂CO₃を得ます。",
+    "svg": null
+  },
+  {
+    "id": "h55",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】アルミニウムの工業的製法（融解塩電解）の名前は？",
+    "options": [
+      "ホール・エルー法",
+      "バイヤー法",
+      "接触法",
+      "テルミット法"
+    ],
+    "answer": 0,
+    "exp": "氷晶石（Na₃AlF₆）にアルミナ（Al₂O₃）を溶かして電気分解します。",
+    "svg": null
+  },
+  {
+    "id": "h56",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】アルカリ金属（Li, Na, Kなど）を保存するときに使う液体は？",
+    "options": [
+      "石油",
+      "水",
+      "エタノール",
+      "濃硫酸"
+    ],
+    "answer": 0,
+    "exp": "水や酸素と激しく反応するため、石油中に保存します。",
+    "svg": null
+  },
+  {
+    "id": "h57",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】石灰水（Ca(OH)₂水溶液）にCO₂を通じると白く濁る理由は？",
+    "options": [
+      "CaCO₃の沈殿ができる",
+      "CaOができる",
+      "Ca(HCO₃)₂が沈殿する",
+      "H₂CO₃ができる"
+    ],
+    "answer": 0,
+    "exp": "さらに過剰にCO₂を通じると、水に可溶なCa(HCO₃)₂になって透明に戻ります。",
+    "svg": null
+  },
+  {
+    "id": "h58",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】鉄鉱石（Fe₂O₃）を溶鉱炉で還元して銑鉄を作るときに使う還元剤は？",
+    "options": [
+      "コークス（C）とCO",
+      "水素（H₂）",
+      "アルミニウム（Al）",
+      "アンモニア（NH₃）"
+    ],
+    "answer": 0,
+    "exp": "主に一酸化炭素（CO）によって還元されます。",
+    "svg": null
+  },
+  {
+    "id": "h59",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】銅の電解精錬で、純銅をどの極に使うか？",
+    "options": [
+      "陰極",
+      "陽極",
+      "どちらでもよい",
+      "電解液に入れる"
+    ],
+    "answer": 0,
+    "exp": "陽極に粗銅、陰極に純銅板を置き、陽極泥に金や銀がたまります。",
+    "svg": null
+  },
+  {
+    "id": "h60",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展4】イオン化傾向が最も小さい（酸化されにくい）金属は？",
+    "options": [
+      "Au（金）",
+      "Ag（銀）",
+      "Cu（銅）",
+      "Fe（鉄）"
+    ],
+    "answer": 0,
+    "exp": "Auは王水（濃塩酸：濃硝酸＝3：1）以外にはほとんど溶けません。",
+    "svg": null
+  },
+  {
+    "id": "h61",
+    "heroine": "hina",
+    "topic": "無機化学・系統分離",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】Ag⁺, Pb²⁺, Cu²⁺, Fe³⁺, Al³⁺, Zn²⁺ を含む溶液に希塩酸を加えたとき沈殿するのは？",
+    "options": [
+      "Ag⁺ と Pb²⁺",
+      "Cu²⁺ と Fe³⁺",
+      "Al³⁺ と Zn²⁺",
+      "全部沈殿する"
+    ],
+    "answer": 0,
+    "exp": "AgClとPbCl₂（白色）が沈殿します。PbCl₂は熱水に溶けます。",
+    "svg": null
+  },
+  {
+    "id": "h62",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】銀イオンを含む溶液に過剰のアンモニア水を加えたときにできる錯イオンは？",
+    "options": [
+      "[Ag(NH₃)₂]⁺",
+      "[Ag(NH₃)₄]²⁺",
+      "[Ag(OH)₂]⁻",
+      "[AgCl₂]⁻"
+    ],
+    "answer": 0,
+    "exp": "ジアンミン銀(I)イオンで直線形の構造です。",
+    "svg": null
+  },
+  {
+    "id": "h63",
+    "heroine": "hina",
+    "topic": "無機化学・錯イオン",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】亜鉛イオン（Zn²⁺）に過剰のアンモニア水を加えたときの錯イオンの形は？",
+    "options": [
+      "正四面体形",
+      "正方形",
+      "直線形",
+      "正八面体形"
+    ],
+    "answer": 0,
+    "exp": "[Zn(NH₃)₄]²⁺ は正四面体形です。[Cu(NH₃)₄]²⁺ は正方形です。",
+    "svg": null
+  },
+  {
+    "id": "h64",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】炭酸ナトリウム（Na₂CO₃）の工業的製法は何法？",
+    "options": [
+      "ソルベー法（アンモニアソーダ法）",
+      "接触法",
+      "オストワルト法",
+      "ハーバー・ボッシュ法"
+    ],
+    "answer": 0,
+    "exp": "NaCl・NH₃・CO₂・H₂OからNaHCO₃を沈殿させ、熱分解してNa₂CO₃を得ます。",
+    "svg": null
+  },
+  {
+    "id": "h65",
+    "heroine": "hina",
+    "topic": "無機化学・工業的製法",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】アルミニウムの工業的製法（融解塩電解）の名前は？",
+    "options": [
+      "ホール・エルー法",
+      "バイヤー法",
+      "接触法",
+      "テルミット法"
+    ],
+    "answer": 0,
+    "exp": "氷晶石（Na₃AlF₆）にアルミナ（Al₂O₃）を溶かして電気分解します。",
+    "svg": null
+  },
+  {
+    "id": "h66",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】アルカリ金属（Li, Na, Kなど）を保存するときに使う液体は？",
+    "options": [
+      "石油",
+      "水",
+      "エタノール",
+      "濃硫酸"
+    ],
+    "answer": 0,
+    "exp": "水や酸素と激しく反応するため、石油中に保存します。",
+    "svg": null
+  },
+  {
+    "id": "h67",
+    "heroine": "hina",
+    "topic": "無機化学・典型金属",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】石灰水（Ca(OH)₂水溶液）にCO₂を通じると白く濁る理由は？",
+    "options": [
+      "CaCO₃の沈殿ができる",
+      "CaOができる",
+      "Ca(HCO₃)₂が沈殿する",
+      "H₂CO₃ができる"
+    ],
+    "answer": 0,
+    "exp": "さらに過剰にCO₂を通じると、水に可溶なCa(HCO₃)₂になって透明に戻ります。",
+    "svg": null
+  },
+  {
+    "id": "h68",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】鉄鉱石（Fe₂O₃）を溶鉱炉で還元して銑鉄を作るときに使う還元剤は？",
+    "options": [
+      "コークス（C）とCO",
+      "水素（H₂）",
+      "アルミニウム（Al）",
+      "アンモニア（NH₃）"
+    ],
+    "answer": 0,
+    "exp": "主に一酸化炭素（CO）によって還元されます。",
+    "svg": null
+  },
+  {
+    "id": "h69",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】銅の電解精錬で、純銅をどの極に使うか？",
+    "options": [
+      "陰極",
+      "陽極",
+      "どちらでもよい",
+      "電解液に入れる"
+    ],
+    "answer": 0,
+    "exp": "陽極に粗銅、陰極に純銅板を置き、陽極泥に金や銀がたまります。",
+    "svg": null
+  },
+  {
+    "id": "h70",
+    "heroine": "hina",
+    "topic": "無機化学・遷移元素",
+    "intro": "よし、この問題バッチリ決めようじゃん！",
+    "q": "【発展5】イオン化傾向が最も小さい（酸化されにくい）金属は？",
+    "options": [
+      "Au（金）",
+      "Ag（銀）",
+      "Cu（銅）",
+      "Fe（鉄）"
+    ],
+    "answer": 0,
+    "exp": "Auは王水（濃塩酸：濃硝酸＝3：1）以外にはほとんど溶けません。",
+    "svg": null
+  },
+  {
+    "id": "r1",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "ベンゼン（C₆H₆）の炭素原子間の結合について、正しい記述は？",
+    "options": [
+      "単結合と二重結合が交互に固定されている",
+      "すべて三重結合である",
+      "単結合と二重結合の中間の性質で、6つとも同じ長さ",
+      "立体的にいす型の構造をとっている"
+    ],
+    "answer": 2,
+    "exp": "ベンゼンは正六角形の平面構造で、6つの炭素間結合はすべて同じ長さです。",
+    "svg": "<svg viewBox=\"0 0 320 115\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"105\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><polygon points=\"160,20 190,37 190,71 160,88 130,71 130,37\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"54\" r=\"18\" fill=\"none\" stroke=\"#6366f1\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/><text x=\"160\" y=\"103\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ベンゼン環（C6H6）</text></svg>"
+  },
+  {
+    "id": "r2",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "フェノールの水溶液に「塩化鉄(III)水溶液」を加えると何色に呈色する？",
+    "options": [
+      "青紫色〜赤紫色",
+      "黄色",
+      "深青色",
+      "黒褐色"
+    ],
+    "answer": 0,
+    "exp": "フェノール性ヒドロキシ基をもつ化合物は塩化鉄(III)水溶液で呈色します。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#7e22ce\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">FeCl3 呈色：青紫色</text></svg>"
+  },
+  {
+    "id": "r3",
+    "heroine": "rin",
+    "topic": "有機化学・天然有機",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "アミノ酸がペプチド結合で多数つながるときに脱離する分子は？",
+    "options": [
+      "二酸化炭素（CO₂）",
+      "水素（H₂）",
+      "水（H₂O）",
+      "アンモニア（NH₃）"
+    ],
+    "answer": 2,
+    "exp": "カルボキシ基とアミノ基から水（H₂O）が1分子とれる縮合重合です。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">-COOH + H2N-</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#6366f1\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#6366f1\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#6366f1\">縮合</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">-CONH- + H2O</text></svg>"
+  },
+  {
+    "id": "r4",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "ベンゼンに濃硝酸と濃硫酸の混酸を加えて加熱するとできる物質は？",
+    "options": [
+      "ニトロベンゼン",
+      "アニリン",
+      "トルエン",
+      "フェノール"
+    ],
+    "answer": 0,
+    "exp": "ニトロ化により淡黄色油状のニトロベンゼンが生成します。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ベンゼン</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#6366f1\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#6366f1\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#6366f1\">濃HNO3+濃H2SO4</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ニトロベンゼン</text></svg>"
+  },
+  {
+    "id": "r5",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "ニトロベンゼンをスズ（Sn）と濃塩酸で還元した後に強塩基を加えるとできる物質は？",
+    "options": [
+      "アニリン",
+      "フェノール",
+      "ベンズアルデヒド",
+      "安息香酸"
+    ],
+    "answer": 0,
+    "exp": "アニリン（C₆H₅NH₂）は弱塩基性の液体です。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ニトロベンゼン</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#6366f1\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#6366f1\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#6366f1\">Sn+HCl → NaOH</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">アニリン</text></svg>"
+  },
+  {
+    "id": "r6",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "アニリンにさらし粉水溶液を加えたときの色は？",
+    "options": [
+      "赤紫色",
+      "黄色",
+      "緑色",
+      "無色"
+    ],
+    "answer": 0,
+    "exp": "アニリンの代表的な検出反応です。",
+    "svg": "<svg viewBox=\"0 0 320 100\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"90\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"138\" y=\"15\" width=\"44\" height=\"62\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"140\" y=\"50\" width=\"40\" height=\"25\" rx=\"6\" fill=\"#9333ea\"/><text x=\"160\" y=\"89\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">さらし粉：赤紫色</text></svg>"
+  },
+  {
+    "id": "r7",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "サリチル酸に無水酢酸を反応させて得られる解熱鎮痛薬は？",
+    "options": [
+      "アセチルサリチル酸（アスピリン）",
+      "サリチル酸メチル",
+      "フェナセチン",
+      "ヨードホルム"
+    ],
+    "answer": 0,
+    "exp": "ヒドロキシ基がアセチル化されます。サリチル酸メチルは湿布薬です。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">サリチル酸</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#6366f1\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#6366f1\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#6366f1\">無水酢酸</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">アスピリン</text></svg>"
+  },
+  {
+    "id": "r8",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "サリチル酸とメタノールを濃硫酸触媒で反応させてできる物質は？",
+    "options": [
+      "サリチル酸メチル",
+      "アスピリン",
+      "ニトロベンゼン",
+      "安息香酸"
+    ],
+    "answer": 0,
+    "exp": "外用消炎鎮痛剤（湿布薬）として使われます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"80\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><rect x=\"15\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"60\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">サリチル酸</text><line x1=\"110\" y1=\"45\" x2=\"205\" y2=\"45\" stroke=\"#6366f1\" stroke-width=\"2\"/><polygon points=\"200,40 210,45 200,50\" fill=\"#6366f1\"/><text x=\"157\" y=\"36\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#6366f1\">CH3OH/H2SO4</text><rect x=\"215\" y=\"25\" width=\"90\" height=\"40\" rx=\"6\" fill=\"#fff\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"260\" y=\"49\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">サリチル酸メチル</text></svg>"
+  },
+  {
+    "id": "r9",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "クメン法でフェノールと一緒に副生する重要な物質は？",
+    "options": [
+      "アセトン",
+      "エタノール",
+      "メタノール",
+      "ベンゼン"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン＋プロペン→クメン→クメンヒドロペルオキシド→フェノール＋アセトン。",
+    "svg": null
+  },
+  {
+    "id": "r10",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "フェノールの酸性の強さについて正しい順序は？",
+    "options": [
+      "HCl > 炭酸 > フェノール",
+      "フェノール > 炭酸 > HCl",
+      "炭酸 > HCl > フェノール",
+      "すべて同じ"
+    ],
+    "answer": 0,
+    "exp": "フェノールは炭酸より弱いため、ナトリウムフェノキシドにCO₂を通じるとフェノールが遊離します。",
+    "svg": null
+  },
+  {
+    "id": "r11",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "デンプン水溶液にヨウ素液を加えると何色になる？",
+    "options": [
+      "青紫色",
+      "赤褐色",
+      "黄色",
+      "緑色"
+    ],
+    "answer": 0,
+    "exp": "アミロースのらせん構造内部にヨウ素分子が入り込んで青紫色になります。",
+    "svg": null
+  },
+  {
+    "id": "r12",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "スクロース（ショ糖）を構成する2つの単糖は？",
+    "options": [
+      "グルコースとフルクトース",
+      "グルコース2分子",
+      "グルコースとガラクトース",
+      "フルクトース2分子"
+    ],
+    "answer": 0,
+    "exp": "スクロースは還元性を示さない二糖類です。",
+    "svg": null
+  },
+  {
+    "id": "r13",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "次の二糖類のうち、**還元性を示さない**ものは？",
+    "options": [
+      "スクロース",
+      "マルトース",
+      "セロビオース",
+      "ラクトース"
+    ],
+    "answer": 0,
+    "exp": "スクロースはグリコシド結合で両方のヘミアセタール構造がふさがれています。",
+    "svg": null
+  },
+  {
+    "id": "r14",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "タンパク質の検出反応で、濃硝酸を加えて加熱すると黄色になる反応は？",
+    "options": [
+      "キサントプロテイン反応",
+      "ビウレット反応",
+      "ニンヒドリン反応",
+      "銀鏡反応"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン環をもつ芳香族アミノ酸（チロシン等）が含まれると陽性です。",
+    "svg": null
+  },
+  {
+    "id": "r15",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "ペプチド結合を2つ以上もつ化合物が塩基性で赤紫色になる反応は？",
+    "options": [
+      "ビウレット反応",
+      "キサントプロテイン反応",
+      "ニンヒドリン反応",
+      "ヨードホルム反応"
+    ],
+    "answer": 0,
+    "exp": "CuSO₄水溶液とNaOH水溶液を用いて検出します。",
+    "svg": null
+  },
+  {
+    "id": "r16",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "α-アミノ酸の水溶液にニンヒドリン溶液を加えて温めると何色になる？",
+    "options": [
+      "青紫色",
+      "黄色",
+      "赤褐色",
+      "白色"
+    ],
+    "answer": 0,
+    "exp": "アミノ基の存在を検出する反応です。",
+    "svg": null
+  },
+  {
+    "id": "r17",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "ヘキサメチレンジアミンとアジピン酸の縮合重合でできる合成繊維は？",
+    "options": [
+      "6,6-ナイロン",
+      "ビニロン",
+      "アクリル繊維",
+      "ポリエチレン"
+    ],
+    "answer": 0,
+    "exp": "アミド結合をもつポリアミド系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r18",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "テレフタル酸とエチレングリコールの縮合重合でできる合成繊維は？",
+    "options": [
+      "ポリエチレンテレフタラート（PET）",
+      "ナイロン",
+      "ポリプロピレン",
+      "レーヨン"
+    ],
+    "answer": 0,
+    "exp": "エステル結合をもつポリエステル系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r19",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "フェノールとホルムアルデヒドから作られる熱硬化性樹脂は？",
+    "options": [
+      "フェノール樹脂（ベークライト）",
+      "ポリエチレン",
+      "ポリ塩化ビニル",
+      "ポリスチレン"
+    ],
+    "answer": 0,
+    "exp": "世界初の合成樹脂の一つで、加熱しても軟化しない熱硬化性樹脂です。",
+    "svg": null
+  },
+  {
+    "id": "r20",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】クメン法でフェノールと一緒に副生する重要な物質は？",
+    "options": [
+      "アセトン",
+      "エタノール",
+      "メタノール",
+      "ベンゼン"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン＋プロペン→クメン→クメンヒドロペルオキシド→フェノール＋アセトン。",
+    "svg": null
+  },
+  {
+    "id": "r21",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】フェノールの酸性の強さについて正しい順序は？",
+    "options": [
+      "HCl > 炭酸 > フェノール",
+      "フェノール > 炭酸 > HCl",
+      "炭酸 > HCl > フェノール",
+      "すべて同じ"
+    ],
+    "answer": 0,
+    "exp": "フェノールは炭酸より弱いため、ナトリウムフェノキシドにCO₂を通じるとフェノールが遊離します。",
+    "svg": null
+  },
+  {
+    "id": "r22",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】デンプン水溶液にヨウ素液を加えると何色になる？",
+    "options": [
+      "青紫色",
+      "赤褐色",
+      "黄色",
+      "緑色"
+    ],
+    "answer": 0,
+    "exp": "アミロースのらせん構造内部にヨウ素分子が入り込んで青紫色になります。",
+    "svg": null
+  },
+  {
+    "id": "r23",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】スクロース（ショ糖）を構成する2つの単糖は？",
+    "options": [
+      "グルコースとフルクトース",
+      "グルコース2分子",
+      "グルコースとガラクトース",
+      "フルクトース2分子"
+    ],
+    "answer": 0,
+    "exp": "スクロースは還元性を示さない二糖類です。",
+    "svg": null
+  },
+  {
+    "id": "r24",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】次の二糖類のうち、**還元性を示さない**ものは？",
+    "options": [
+      "スクロース",
+      "マルトース",
+      "セロビオース",
+      "ラクトース"
+    ],
+    "answer": 0,
+    "exp": "スクロースはグリコシド結合で両方のヘミアセタール構造がふさがれています。",
+    "svg": null
+  },
+  {
+    "id": "r25",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】タンパク質の検出反応で、濃硝酸を加えて加熱すると黄色になる反応は？",
+    "options": [
+      "キサントプロテイン反応",
+      "ビウレット反応",
+      "ニンヒドリン反応",
+      "銀鏡反応"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン環をもつ芳香族アミノ酸（チロシン等）が含まれると陽性です。",
+    "svg": null
+  },
+  {
+    "id": "r26",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】ペプチド結合を2つ以上もつ化合物が塩基性で赤紫色になる反応は？",
+    "options": [
+      "ビウレット反応",
+      "キサントプロテイン反応",
+      "ニンヒドリン反応",
+      "ヨードホルム反応"
+    ],
+    "answer": 0,
+    "exp": "CuSO₄水溶液とNaOH水溶液を用いて検出します。",
+    "svg": null
+  },
+  {
+    "id": "r27",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】α-アミノ酸の水溶液にニンヒドリン溶液を加えて温めると何色になる？",
+    "options": [
+      "青紫色",
+      "黄色",
+      "赤褐色",
+      "白色"
+    ],
+    "answer": 0,
+    "exp": "アミノ基の存在を検出する反応です。",
+    "svg": null
+  },
+  {
+    "id": "r28",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】ヘキサメチレンジアミンとアジピン酸の縮合重合でできる合成繊維は？",
+    "options": [
+      "6,6-ナイロン",
+      "ビニロン",
+      "アクリル繊維",
+      "ポリエチレン"
+    ],
+    "answer": 0,
+    "exp": "アミド結合をもつポリアミド系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r29",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】テレフタル酸とエチレングリコールの縮合重合でできる合成繊維は？",
+    "options": [
+      "ポリエチレンテレフタラート（PET）",
+      "ナイロン",
+      "ポリプロピレン",
+      "レーヨン"
+    ],
+    "answer": 0,
+    "exp": "エステル結合をもつポリエステル系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r30",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展1】フェノールとホルムアルデヒドから作られる熱硬化性樹脂は？",
+    "options": [
+      "フェノール樹脂（ベークライト）",
+      "ポリエチレン",
+      "ポリ塩化ビニル",
+      "ポリスチレン"
+    ],
+    "answer": 0,
+    "exp": "世界初の合成樹脂の一つで、加熱しても軟化しない熱硬化性樹脂です。",
+    "svg": null
+  },
+  {
+    "id": "r31",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】クメン法でフェノールと一緒に副生する重要な物質は？",
+    "options": [
+      "アセトン",
+      "エタノール",
+      "メタノール",
+      "ベンゼン"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン＋プロペン→クメン→クメンヒドロペルオキシド→フェノール＋アセトン。",
+    "svg": null
+  },
+  {
+    "id": "r32",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】フェノールの酸性の強さについて正しい順序は？",
+    "options": [
+      "HCl > 炭酸 > フェノール",
+      "フェノール > 炭酸 > HCl",
+      "炭酸 > HCl > フェノール",
+      "すべて同じ"
+    ],
+    "answer": 0,
+    "exp": "フェノールは炭酸より弱いため、ナトリウムフェノキシドにCO₂を通じるとフェノールが遊離します。",
+    "svg": null
+  },
+  {
+    "id": "r33",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】デンプン水溶液にヨウ素液を加えると何色になる？",
+    "options": [
+      "青紫色",
+      "赤褐色",
+      "黄色",
+      "緑色"
+    ],
+    "answer": 0,
+    "exp": "アミロースのらせん構造内部にヨウ素分子が入り込んで青紫色になります。",
+    "svg": null
+  },
+  {
+    "id": "r34",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】スクロース（ショ糖）を構成する2つの単糖は？",
+    "options": [
+      "グルコースとフルクトース",
+      "グルコース2分子",
+      "グルコースとガラクトース",
+      "フルクトース2分子"
+    ],
+    "answer": 0,
+    "exp": "スクロースは還元性を示さない二糖類です。",
+    "svg": null
+  },
+  {
+    "id": "r35",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】次の二糖類のうち、**還元性を示さない**ものは？",
+    "options": [
+      "スクロース",
+      "マルトース",
+      "セロビオース",
+      "ラクトース"
+    ],
+    "answer": 0,
+    "exp": "スクロースはグリコシド結合で両方のヘミアセタール構造がふさがれています。",
+    "svg": null
+  },
+  {
+    "id": "r36",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】タンパク質の検出反応で、濃硝酸を加えて加熱すると黄色になる反応は？",
+    "options": [
+      "キサントプロテイン反応",
+      "ビウレット反応",
+      "ニンヒドリン反応",
+      "銀鏡反応"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン環をもつ芳香族アミノ酸（チロシン等）が含まれると陽性です。",
+    "svg": null
+  },
+  {
+    "id": "r37",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】ペプチド結合を2つ以上もつ化合物が塩基性で赤紫色になる反応は？",
+    "options": [
+      "ビウレット反応",
+      "キサントプロテイン反応",
+      "ニンヒドリン反応",
+      "ヨードホルム反応"
+    ],
+    "answer": 0,
+    "exp": "CuSO₄水溶液とNaOH水溶液を用いて検出します。",
+    "svg": null
+  },
+  {
+    "id": "r38",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】α-アミノ酸の水溶液にニンヒドリン溶液を加えて温めると何色になる？",
+    "options": [
+      "青紫色",
+      "黄色",
+      "赤褐色",
+      "白色"
+    ],
+    "answer": 0,
+    "exp": "アミノ基の存在を検出する反応です。",
+    "svg": null
+  },
+  {
+    "id": "r39",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】ヘキサメチレンジアミンとアジピン酸の縮合重合でできる合成繊維は？",
+    "options": [
+      "6,6-ナイロン",
+      "ビニロン",
+      "アクリル繊維",
+      "ポリエチレン"
+    ],
+    "answer": 0,
+    "exp": "アミド結合をもつポリアミド系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r40",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】テレフタル酸とエチレングリコールの縮合重合でできる合成繊維は？",
+    "options": [
+      "ポリエチレンテレフタラート（PET）",
+      "ナイロン",
+      "ポリプロピレン",
+      "レーヨン"
+    ],
+    "answer": 0,
+    "exp": "エステル結合をもつポリエステル系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r41",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展2】フェノールとホルムアルデヒドから作られる熱硬化性樹脂は？",
+    "options": [
+      "フェノール樹脂（ベークライト）",
+      "ポリエチレン",
+      "ポリ塩化ビニル",
+      "ポリスチレン"
+    ],
+    "answer": 0,
+    "exp": "世界初の合成樹脂の一つで、加熱しても軟化しない熱硬化性樹脂です。",
+    "svg": null
+  },
+  {
+    "id": "r42",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】クメン法でフェノールと一緒に副生する重要な物質は？",
+    "options": [
+      "アセトン",
+      "エタノール",
+      "メタノール",
+      "ベンゼン"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン＋プロペン→クメン→クメンヒドロペルオキシド→フェノール＋アセトン。",
+    "svg": null
+  },
+  {
+    "id": "r43",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】フェノールの酸性の強さについて正しい順序は？",
+    "options": [
+      "HCl > 炭酸 > フェノール",
+      "フェノール > 炭酸 > HCl",
+      "炭酸 > HCl > フェノール",
+      "すべて同じ"
+    ],
+    "answer": 0,
+    "exp": "フェノールは炭酸より弱いため、ナトリウムフェノキシドにCO₂を通じるとフェノールが遊離します。",
+    "svg": null
+  },
+  {
+    "id": "r44",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】デンプン水溶液にヨウ素液を加えると何色になる？",
+    "options": [
+      "青紫色",
+      "赤褐色",
+      "黄色",
+      "緑色"
+    ],
+    "answer": 0,
+    "exp": "アミロースのらせん構造内部にヨウ素分子が入り込んで青紫色になります。",
+    "svg": null
+  },
+  {
+    "id": "r45",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】スクロース（ショ糖）を構成する2つの単糖は？",
+    "options": [
+      "グルコースとフルクトース",
+      "グルコース2分子",
+      "グルコースとガラクトース",
+      "フルクトース2分子"
+    ],
+    "answer": 0,
+    "exp": "スクロースは還元性を示さない二糖類です。",
+    "svg": null
+  },
+  {
+    "id": "r46",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】次の二糖類のうち、**還元性を示さない**ものは？",
+    "options": [
+      "スクロース",
+      "マルトース",
+      "セロビオース",
+      "ラクトース"
+    ],
+    "answer": 0,
+    "exp": "スクロースはグリコシド結合で両方のヘミアセタール構造がふさがれています。",
+    "svg": null
+  },
+  {
+    "id": "r47",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】タンパク質の検出反応で、濃硝酸を加えて加熱すると黄色になる反応は？",
+    "options": [
+      "キサントプロテイン反応",
+      "ビウレット反応",
+      "ニンヒドリン反応",
+      "銀鏡反応"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン環をもつ芳香族アミノ酸（チロシン等）が含まれると陽性です。",
+    "svg": null
+  },
+  {
+    "id": "r48",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】ペプチド結合を2つ以上もつ化合物が塩基性で赤紫色になる反応は？",
+    "options": [
+      "ビウレット反応",
+      "キサントプロテイン反応",
+      "ニンヒドリン反応",
+      "ヨードホルム反応"
+    ],
+    "answer": 0,
+    "exp": "CuSO₄水溶液とNaOH水溶液を用いて検出します。",
+    "svg": null
+  },
+  {
+    "id": "r49",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】α-アミノ酸の水溶液にニンヒドリン溶液を加えて温めると何色になる？",
+    "options": [
+      "青紫色",
+      "黄色",
+      "赤褐色",
+      "白色"
+    ],
+    "answer": 0,
+    "exp": "アミノ基の存在を検出する反応です。",
+    "svg": null
+  },
+  {
+    "id": "r50",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】ヘキサメチレンジアミンとアジピン酸の縮合重合でできる合成繊維は？",
+    "options": [
+      "6,6-ナイロン",
+      "ビニロン",
+      "アクリル繊維",
+      "ポリエチレン"
+    ],
+    "answer": 0,
+    "exp": "アミド結合をもつポリアミド系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r51",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】テレフタル酸とエチレングリコールの縮合重合でできる合成繊維は？",
+    "options": [
+      "ポリエチレンテレフタラート（PET）",
+      "ナイロン",
+      "ポリプロピレン",
+      "レーヨン"
+    ],
+    "answer": 0,
+    "exp": "エステル結合をもつポリエステル系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r52",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展3】フェノールとホルムアルデヒドから作られる熱硬化性樹脂は？",
+    "options": [
+      "フェノール樹脂（ベークライト）",
+      "ポリエチレン",
+      "ポリ塩化ビニル",
+      "ポリスチレン"
+    ],
+    "answer": 0,
+    "exp": "世界初の合成樹脂の一つで、加熱しても軟化しない熱硬化性樹脂です。",
+    "svg": null
+  },
+  {
+    "id": "r53",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】クメン法でフェノールと一緒に副生する重要な物質は？",
+    "options": [
+      "アセトン",
+      "エタノール",
+      "メタノール",
+      "ベンゼン"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン＋プロペン→クメン→クメンヒドロペルオキシド→フェノール＋アセトン。",
+    "svg": null
+  },
+  {
+    "id": "r54",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】フェノールの酸性の強さについて正しい順序は？",
+    "options": [
+      "HCl > 炭酸 > フェノール",
+      "フェノール > 炭酸 > HCl",
+      "炭酸 > HCl > フェノール",
+      "すべて同じ"
+    ],
+    "answer": 0,
+    "exp": "フェノールは炭酸より弱いため、ナトリウムフェノキシドにCO₂を通じるとフェノールが遊離します。",
+    "svg": null
+  },
+  {
+    "id": "r55",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】デンプン水溶液にヨウ素液を加えると何色になる？",
+    "options": [
+      "青紫色",
+      "赤褐色",
+      "黄色",
+      "緑色"
+    ],
+    "answer": 0,
+    "exp": "アミロースのらせん構造内部にヨウ素分子が入り込んで青紫色になります。",
+    "svg": null
+  },
+  {
+    "id": "r56",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】スクロース（ショ糖）を構成する2つの単糖は？",
+    "options": [
+      "グルコースとフルクトース",
+      "グルコース2分子",
+      "グルコースとガラクトース",
+      "フルクトース2分子"
+    ],
+    "answer": 0,
+    "exp": "スクロースは還元性を示さない二糖類です。",
+    "svg": null
+  },
+  {
+    "id": "r57",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】次の二糖類のうち、**還元性を示さない**ものは？",
+    "options": [
+      "スクロース",
+      "マルトース",
+      "セロビオース",
+      "ラクトース"
+    ],
+    "answer": 0,
+    "exp": "スクロースはグリコシド結合で両方のヘミアセタール構造がふさがれています。",
+    "svg": null
+  },
+  {
+    "id": "r58",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】タンパク質の検出反応で、濃硝酸を加えて加熱すると黄色になる反応は？",
+    "options": [
+      "キサントプロテイン反応",
+      "ビウレット反応",
+      "ニンヒドリン反応",
+      "銀鏡反応"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン環をもつ芳香族アミノ酸（チロシン等）が含まれると陽性です。",
+    "svg": null
+  },
+  {
+    "id": "r59",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】ペプチド結合を2つ以上もつ化合物が塩基性で赤紫色になる反応は？",
+    "options": [
+      "ビウレット反応",
+      "キサントプロテイン反応",
+      "ニンヒドリン反応",
+      "ヨードホルム反応"
+    ],
+    "answer": 0,
+    "exp": "CuSO₄水溶液とNaOH水溶液を用いて検出します。",
+    "svg": null
+  },
+  {
+    "id": "r60",
+    "heroine": "rin",
+    "topic": "有機化学・タンパク質",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】α-アミノ酸の水溶液にニンヒドリン溶液を加えて温めると何色になる？",
+    "options": [
+      "青紫色",
+      "黄色",
+      "赤褐色",
+      "白色"
+    ],
+    "answer": 0,
+    "exp": "アミノ基の存在を検出する反応です。",
+    "svg": null
+  },
+  {
+    "id": "r61",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】ヘキサメチレンジアミンとアジピン酸の縮合重合でできる合成繊維は？",
+    "options": [
+      "6,6-ナイロン",
+      "ビニロン",
+      "アクリル繊維",
+      "ポリエチレン"
+    ],
+    "answer": 0,
+    "exp": "アミド結合をもつポリアミド系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r62",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】テレフタル酸とエチレングリコールの縮合重合でできる合成繊維は？",
+    "options": [
+      "ポリエチレンテレフタラート（PET）",
+      "ナイロン",
+      "ポリプロピレン",
+      "レーヨン"
+    ],
+    "answer": 0,
+    "exp": "エステル結合をもつポリエステル系合成繊維です。",
+    "svg": null
+  },
+  {
+    "id": "r63",
+    "heroine": "rin",
+    "topic": "有機化学・高分子",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展4】フェノールとホルムアルデヒドから作られる熱硬化性樹脂は？",
+    "options": [
+      "フェノール樹脂（ベークライト）",
+      "ポリエチレン",
+      "ポリ塩化ビニル",
+      "ポリスチレン"
+    ],
+    "answer": 0,
+    "exp": "世界初の合成樹脂の一つで、加熱しても軟化しない熱硬化性樹脂です。",
+    "svg": null
+  },
+  {
+    "id": "r64",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展5】クメン法でフェノールと一緒に副生する重要な物質は？",
+    "options": [
+      "アセトン",
+      "エタノール",
+      "メタノール",
+      "ベンゼン"
+    ],
+    "answer": 0,
+    "exp": "ベンゼン＋プロペン→クメン→クメンヒドロペルオキシド→フェノール＋アセトン。",
+    "svg": null
+  },
+  {
+    "id": "r65",
+    "heroine": "rin",
+    "topic": "有機化学・芳香族",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展5】フェノールの酸性の強さについて正しい順序は？",
+    "options": [
+      "HCl > 炭酸 > フェノール",
+      "フェノール > 炭酸 > HCl",
+      "炭酸 > HCl > フェノール",
+      "すべて同じ"
+    ],
+    "answer": 0,
+    "exp": "フェノールは炭酸より弱いため、ナトリウムフェノキシドにCO₂を通じるとフェノールが遊離します。",
+    "svg": null
+  },
+  {
+    "id": "r66",
+    "heroine": "rin",
+    "topic": "有機化学・糖類",
+    "intro": "ちゃんと復習しているなら、これくらい解けるはずよね？",
+    "q": "【発展5】デンプン水溶液にヨウ素液を加えると何色になる？",
+    "options": [
+      "青紫色",
+      "赤褐色",
+      "黄色",
+      "緑色"
+    ],
+    "answer": 0,
+    "exp": "アミロースのらせん構造内部にヨウ素分子が入り込んで青紫色になります。",
+    "svg": null
+  },
+  {
+    "id": "d1",
+    "heroine": "date",
+    "spot": "park",
+    "topic": "デート特別・遊園地・風船",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "ヘリウム風船が浮かぶ理由は、ヘリウムが空気よりどうだから？",
+    "options": [
+      "密度が小さく軽いから",
+      "燃えやすいから",
+      "水に溶けやすいから",
+      "反応性が高いから"
+    ],
+    "answer": 0,
+    "exp": "Heの分子量は4で、空気の平均分子量約28.8よりはるかに軽いため浮きます。",
+    "svg": "<svg viewBox=\"0 0 320 115\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"5\" width=\"300\" height=\"105\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"106\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#475569\">ヘリウム (He)</text><line x1=\"160\" y1=\"95\" x2=\"160\" y2=\"35\" stroke=\"#3b82f6\" stroke-width=\"3\"/><polygon points=\"154,40 166,40 160,30\" fill=\"#3b82f6\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">上方置換法（空気より軽い）</text></svg>"
+  },
+  {
+    "id": "d2",
+    "heroine": "date",
+    "spot": "park",
+    "topic": "デート特別・遊園地・乗り物",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "ジェットコースターの車体に軽くて強いアルミニウム合金が使われる理由の一つは？",
+    "options": [
+      "密度が鉄より小さく軽いから",
+      "錆びずに金と同じだから",
+      "室温で液体だから",
+      "電気を通さないから"
+    ],
+    "answer": 0,
+    "exp": "Alは密度が約2.7g/cm³と鉄（約7.9）の約3分の1で軽量化に適しています。",
+    "svg": null
+  },
+  {
+    "id": "d3",
+    "heroine": "date",
+    "spot": "park",
+    "topic": "デート特別・遊園地・おやつ",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "綿菓子ができるのは、砂糖（スクロース）にどんな変化が起きるから？",
+    "options": [
+      "融解したあと急速に冷えて繊維状に固まる",
+      "昇華して気体になる",
+      "加水分解して全部水になる",
+      "けん化される"
+    ],
+    "answer": 0,
+    "exp": "溶融した砂糖が遠心力で細い糸状に引き伸ばされて固まります。",
+    "svg": null
+  },
+  {
+    "id": "d4",
+    "heroine": "date",
+    "spot": "aquarium",
+    "topic": "デート特別・水族館・海水",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "海水に最も多く含まれる陽イオンはどれ？",
+    "options": [
+      "Na⁺（ナトリウムイオン）",
+      "Ca²⁺",
+      "K⁺",
+      "Fe³⁺"
+    ],
+    "answer": 0,
+    "exp": "海水の約3.5%は塩類で、その大半がNa⁺とCl⁻です。",
+    "svg": null
+  },
+  {
+    "id": "d5",
+    "heroine": "date",
+    "spot": "aquarium",
+    "topic": "デート特別・水族館・浸透圧",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "海水魚を淡水に入れると弱ってしまう主な現象は？",
+    "options": [
+      "浸透圧により体内に水が流入する",
+      "体内の塩が一瞬で蒸発する",
+      "水温が0℃になる",
+      "pHが0になる"
+    ],
+    "answer": 0,
+    "exp": "濃度の低い淡水から体液側へ水が移動して細胞が膨らみます。",
+    "svg": null
+  },
+  {
+    "id": "d6",
+    "heroine": "date",
+    "spot": "aquarium",
+    "topic": "デート特別・水族館・酸素",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "水槽で魚が呼吸できるよう溶かす酸素（O₂）は、水温が低いほど溶解度がどうなる？",
+    "options": [
+      "大きくなる",
+      "小さくなる",
+      "変化しない",
+      "ゼロになる"
+    ],
+    "answer": 0,
+    "exp": "気体の溶解度は一般に低温・高圧ほど大きくなります。",
+    "svg": null
+  },
+  {
+    "id": "d7",
+    "heroine": "date",
+    "spot": "cafe",
+    "topic": "デート特別・カフェ・香り",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "カフェの焼き菓子やコーヒーの甘い香り成分にも含まれる官能基は？",
+    "options": [
+      "エステル基（-COO-）",
+      "ニトロ基",
+      "スルホ基",
+      "アミノ基"
+    ],
+    "answer": 0,
+    "exp": "多くの果実臭やスイーツの芳香成分はエステル類です。",
+    "svg": null
+  },
+  {
+    "id": "d8",
+    "heroine": "date",
+    "spot": "cafe",
+    "topic": "デート特別・カフェ・糖類",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "アイスコーヒーに入れるガムシロップの主成分は？",
+    "options": [
+      "果糖ブドウ糖液糖（単糖）など",
+      "デンプン",
+      "セルロース",
+      "グリコーゲン"
+    ],
+    "answer": 0,
+    "exp": "単糖は水に溶けやすく、冷たい飲み物でも甘みを感じやすいです。",
+    "svg": null
+  },
+  {
+    "id": "d9",
+    "heroine": "date",
+    "spot": "cafe",
+    "topic": "デート特別・カフェ・炭酸",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "レモンスカッシュを開けたときシュワッと泡が出るのは何の気体？",
+    "options": [
+      "二酸化炭素（CO₂）",
+      "酸素（O₂）",
+      "水素（H₂）",
+      "窒素（N₂）"
+    ],
+    "answer": 0,
+    "exp": "圧力を下げるとヘンリーの法則によりCO₂の溶解度が下がり気泡が出ます。",
+    "svg": null
+  },
+  {
+    "id": "d10",
+    "heroine": "date",
+    "spot": "library",
+    "topic": "デート特別・図書館・紙",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "本やノートの紙の主成分である天然高分子は？",
+    "options": [
+      "セルロース",
+      "アミロース",
+      "グリコーゲン",
+      "ポリエチレン"
+    ],
+    "answer": 0,
+    "exp": "植物の細胞壁を構成するβ-グルコースの縮合重合体です。",
+    "svg": null
+  },
+  {
+    "id": "d11",
+    "heroine": "date",
+    "spot": "library",
+    "topic": "デート特別・図書館・インク",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "昔の鉄インクや黒色変化に関わる、タンニンと反応する金属イオンは？",
+    "options": [
+      "Fe²⁺ / Fe³⁺",
+      "Na⁺",
+      "K⁺",
+      "Mg²⁺"
+    ],
+    "answer": 0,
+    "exp": "鉄イオンはポリフェノール類と錯体を形成して黒紫色になります。",
+    "svg": null
+  },
+  {
+    "id": "d12",
+    "heroine": "date",
+    "spot": "library",
+    "topic": "デート特別・図書館・除湿",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "古い本を湿気から守るために置かれる「シリカゲル」の主成分は？",
+    "options": [
+      "二酸化ケイ素（SiO₂）",
+      "炭酸カルシウム",
+      "塩化ナトリウム",
+      "水酸化ナトリウム"
+    ],
+    "answer": 0,
+    "exp": "多孔質なSiO₂が水分子を物理吸着して除湿します。",
+    "svg": null
+  },
+  {
+    "id": "d13",
+    "heroine": "date",
+    "spot": "festival",
+    "topic": "デート特別・花火・炎色反応",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "花火の美しい「青緑色〜緑色」の光を出すために主に使われる元素は？",
+    "options": [
+      "ナトリウム（Na）",
+      "銅（Cu）やバリウム（Ba）",
+      "リチウム（Li）",
+      "カルシウム（Ca）"
+    ],
+    "answer": 1,
+    "exp": "青緑色はCu、黄緑色はBaの炎色反応を利用しています。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"90.0\" cy=\"48\" r=\"22\" fill=\"#06b6d4\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Cu 青緑</text><circle cx=\"230.0\" cy=\"48\" r=\"22\" fill=\"#84cc16\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"230.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Ba 黄緑</text></svg>"
+  },
+  {
+    "id": "d14",
+    "heroine": "date",
+    "spot": "festival",
+    "topic": "デート特別・花火・炎色反応",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "花火の「黄色」を出すのに使われる元素は？",
+    "options": [
+      "ナトリウム（Na）",
+      "カリウム（K）",
+      "銅（Cu）",
+      "ストロンチウム（Sr）"
+    ],
+    "answer": 0,
+    "exp": "Naの炎色反応は鮮やかな黄色です。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"160.0\" cy=\"48\" r=\"22\" fill=\"#facc15\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"160.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Na 黄</text></svg>"
+  },
+  {
+    "id": "d15",
+    "heroine": "date",
+    "spot": "festival",
+    "topic": "デート特別・花火・炎色反応",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "花火の「深紅色〜赤色」を出すのに使われる元素は？",
+    "options": [
+      "ストロンチウム（Sr）やリチウム（Li）",
+      "ナトリウム（Na）",
+      "バリウム（Ba）",
+      "銅（Cu）"
+    ],
+    "answer": 0,
+    "exp": "Srは紅色、Liは赤色の炎色反応です。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"90.0\" cy=\"48\" r=\"22\" fill=\"#e11d48\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"90.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Sr 紅</text><circle cx=\"230.0\" cy=\"48\" r=\"22\" fill=\"#ef4444\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"230.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Li 赤</text></svg>"
+  },
+  {
+    "id": "d16",
+    "heroine": "date",
+    "spot": "beach",
+    "topic": "デート特別・海・電気分解",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "食塩水（海水）を電気分解したときに陽極から発生する気体は？",
+    "options": [
+      "塩素（Cl₂）",
+      "水素（H₂）",
+      "酸素（O₂）",
+      "窒素（N₂）"
+    ],
+    "answer": 0,
+    "exp": "2Cl⁻ → Cl₂ + 2e⁻ の酸化反応が起こります。",
+    "svg": null
+  },
+  {
+    "id": "d17",
+    "heroine": "date",
+    "spot": "beach",
+    "topic": "デート特別・海・砂",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "砂浜の白い砂の主成分として最も多い化合物は？",
+    "options": [
+      "二酸化ケイ素（SiO₂）",
+      "塩化ナトリウム（NaCl）",
+      "炭酸ナトリウム",
+      "硫酸銅"
+    ],
+    "answer": 0,
+    "exp": "石英（SiO₂）が砕けて砂になったものが多く含まれます。",
+    "svg": null
+  },
+  {
+    "id": "d18",
+    "heroine": "date",
+    "spot": "beach",
+    "topic": "デート特別・海・日焼け止め",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "日焼け止めクリームの「紫外線散乱剤」によく使われる白色の酸化物は？",
+    "options": [
+      "酸化チタン(IV)（TiO₂）や酸化亜鉛（ZnO）",
+      "酸化鉄(III)",
+      "酸化銅(II)",
+      "二酸化マンガン"
+    ],
+    "answer": 0,
+    "exp": "TiO₂やZnOは紫外線を反射・散乱して肌を守ります。",
+    "svg": null
+  },
+  {
+    "id": "d19",
+    "heroine": "date",
+    "spot": "pool",
+    "topic": "デート特別・プール・消毒",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "プールの消毒で独特の匂いがする原因物質（殺菌成分）は？",
+    "options": [
+      "次亜塩素酸（HClO）",
+      "アンモニア",
+      "酢酸",
+      "エタノール"
+    ],
+    "answer": 0,
+    "exp": "塩素系消毒剤が水に溶けて生じるHClOが強い酸化作用を示します。",
+    "svg": null
+  },
+  {
+    "id": "d20",
+    "heroine": "date",
+    "spot": "pool",
+    "topic": "デート特別・プール・pH",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "プールの水は目や肌に刺激が少ないよう、どのくらいのpHに管理される？",
+    "options": [
+      "中性付近（pH 5.8〜8.6）",
+      "強酸性（pH 1）",
+      "強塩基性（pH 13）",
+      "pH 0"
+    ],
+    "answer": 0,
+    "exp": "水質基準で中性付近（理想は7.0〜7.5程度）に保たれています。",
+    "svg": null
+  },
+  {
+    "id": "d21",
+    "heroine": "date",
+    "spot": "pool",
+    "topic": "デート特別・プール・蒸発",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "プールから上がったあと肌がヒヤッとするのは、水のどんな変化による？",
+    "options": [
+      "蒸発熱（気化熱）を奪うから",
+      "凝固熱を出すから",
+      "中和熱が出るから",
+      "燃焼熱が出るから"
+    ],
+    "answer": 0,
+    "exp": "水が液体から気体に変わるとき、周囲（皮膚）から熱を奪います。",
+    "svg": null
+  },
+  {
+    "id": "d22",
+    "heroine": "date",
+    "spot": "winter",
+    "topic": "デート特別・イルミ・発光",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "赤いネオンサインのガラス管の中に封入されている希ガスは？",
+    "options": [
+      "ネオン（Ne）",
+      "ヘリウム（He）",
+      "アルゴン（Ar）",
+      "キセノン（Xe）"
+    ],
+    "answer": 0,
+    "exp": "ネオンに高電圧をかけると鮮やかな赤橙色に発光します。",
+    "svg": "<svg viewBox=\"0 0 320 105\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"95\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><circle cx=\"160.0\" cy=\"48\" r=\"22\" fill=\"#f97316\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"160.0\" y=\"86\" font-size=\"10\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Ne 赤橙</text></svg>"
+  },
+  {
+    "id": "d23",
+    "heroine": "date",
+    "spot": "winter",
+    "topic": "デート特別・イルミ・カイロ",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "冬の定番「使い捨てカイロ」が温かくなるのは、主にどの反応熱？",
+    "options": [
+      "鉄（Fe）の酸化反応熱",
+      "中和反応熱",
+      "水の融解熱",
+      "ドライアイスの昇華熱"
+    ],
+    "answer": 0,
+    "exp": "4Fe + 3O₂ → 2Fe₂O₃ の穏やかな酸化反応による発熱を利用しています。",
+    "svg": null
+  },
+  {
+    "id": "d24",
+    "heroine": "date",
+    "spot": "winter",
+    "topic": "デート特別・イルミ・凍結防止",
+    "intro": "今日は一緒に出かけられて嬉しいです♪ ふと気になったんだけど…",
+    "q": "冬の路面凍結を防ぐため融雪剤としてまかれる代表的な物質は？",
+    "options": [
+      "塩化カルシウム（CaCl₂）",
+      "砂糖",
+      "二酸化ケイ素",
+      "炭酸カルシウム"
+    ],
+    "answer": 0,
+    "exp": "凝固点降下により、水が凍る温度を下げます。",
+    "svg": null
+  },
+  {
+    "id": "s71",
+    "heroine": "shiori",
+    "topic": "図表特訓・気体発生",
+    "intro": "スライドの図表から確認しましょうね。キップの装置の条件、覚えていますか？",
+    "q": "キップの装置が使える気体発生反応の条件として正しいものは？",
+    "options": [
+      "固体＋液体→気体で、加熱が不要なもの",
+      "固体どうしを混ぜて加熱するもの",
+      "液体どうしを加熱するもの",
+      "気体どうしを反応させるもの"
+    ],
+    "answer": 0,
+    "exp": "キップの装置は固体と液体から常温で気体が発生する反応に使い、コックを閉じるだけで反応を止められます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"6\" width=\"304\" height=\"78\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#3b82f6\">キップの装置の条件</text><text x=\"160\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">固体 ＋ 液体 → 気体（加熱不要）</text><text x=\"160\" y=\"60\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">コックの開閉で反応を止められる</text></svg>"
+  },
+  {
+    "id": "s72",
+    "heroine": "shiori",
+    "topic": "図表特訓・気体発生",
+    "intro": "実験で加熱が必要かどうか、よく問われますよ。",
+    "q": "次の気体発生のうち、加熱が**不要**なものはどれ？",
+    "options": [
+      "H₂O₂に触媒MnO₂を加えてO₂発生",
+      "固体どうしの反応（NH₄Cl+Ca(OH)₂）",
+      "濃硫酸の脱水作用・酸化作用を使う反応",
+      "MnO₂を酸化剤として使ってCl₂発生"
+    ],
+    "answer": 0,
+    "exp": "MnO₂が『触媒』として働くH₂O₂の分解は常温で進みます。固体どうし・濃硫酸の脱水/酸化・MnO₂を『酸化剤』で使うときは加熱が必要です。",
+    "svg": "<svg viewBox=\"0 0 320 108\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"6\" width=\"304\" height=\"96\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#0ea5e9\" stroke-width=\"1.5\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#0ea5e9\">加熱が必要な3条件</text><text x=\"160\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">① 反応物が固体どうし</text><text x=\"160\" y=\"60\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">② 濃硫酸の脱水・酸化作用</text><text x=\"160\" y=\"78\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">③ MnO₂を酸化剤として使用（触媒は不要）</text></svg>"
+  },
+  {
+    "id": "s73",
+    "heroine": "shiori",
+    "topic": "図表特訓・性質",
+    "intro": "水酸化ナトリウムの粒を置いておくと、ベタッと溶けてしまいますよね。",
+    "q": "水酸化ナトリウム（NaOH）が空気中の水蒸気を吸収して自ら溶ける現象を何という？",
+    "options": [
+      "潮解（ちょうかい）",
+      "風解（ふうかい）",
+      "昇華",
+      "凝縮"
+    ],
+    "answer": 0,
+    "exp": "空気中の水分を吸って溶けるのが『潮解』（NaOHやCaCl₂など）です。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">潮解 と 風解</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#0ea5e9\" opacity=\"0.2\" stroke=\"#0ea5e9\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">潮解</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">NaOH：水分を吸って溶ける</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#f59e0b\" opacity=\"0.2\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">風解</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">Na₂CO₃・10H₂O：水和水が失われる</text></svg>"
+  },
+  {
+    "id": "s74",
+    "heroine": "shiori",
+    "topic": "図表特訓・性質",
+    "intro": "今度は逆の現象ですね。炭酸ナトリウム十水和物の変化です。",
+    "q": "炭酸ナトリウム十水和物（Na₂CO₃・10H₂O）が空気中で水和水を失い、白い粉末になる現象は？",
+    "options": [
+      "風解（ふうかい）",
+      "潮解（ちょうかい）",
+      "水和",
+      "加水分解"
+    ],
+    "answer": 0,
+    "exp": "結晶水を失って粉末状になる現象を『風解』といいます。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">潮解 と 風解</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#0ea5e9\" opacity=\"0.2\" stroke=\"#0ea5e9\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">潮解</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">NaOH：水分を吸って溶ける</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#f59e0b\" opacity=\"0.2\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">風解</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">Na₂CO₃・10H₂O：水和水が失われる</text></svg>"
+  },
+  {
+    "id": "s75",
+    "heroine": "shiori",
+    "topic": "図表特訓・物質",
+    "intro": "医療や建築にも使われる大切な硫酸塩ですよ。",
+    "q": "『セッコウ』と『X線造影剤』の化学式の組み合わせとして正しいものは？",
+    "options": [
+      "セッコウ：CaSO₄ ／ 造影剤：BaSO₄",
+      "セッコウ：BaSO₄ ／ 造影剤：CaSO₄",
+      "セッコウ：CaCO₃ ／ 造影剤：BaCO₃",
+      "セッコウ：Ca(OH)₂ ／ 造影剤：Ba(OH)₂"
+    ],
+    "answer": 0,
+    "exp": "セッコウ（焼石膏等）はCaSO₄、胃のレントゲン造影剤は水に不溶なBaSO₄です。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">硫酸塩の代表</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#64748b\" opacity=\"0.2\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">セッコウ</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">CaSO₄（二水和物など）</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#3b82f6\" opacity=\"0.2\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">X線造影剤</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">BaSO₄（水に不溶）</text></svg>"
+  },
+  {
+    "id": "s76",
+    "heroine": "shiori",
+    "topic": "図表特訓・中和滴定",
+    "intro": "ガラス器具の準備、ミスしやすいところなのでしっかり確認しましょう！",
+    "q": "中和滴定で、使用する前に『共洗い』が**必要**なガラス器具の組み合わせは？",
+    "options": [
+      "ホールピペット と ビュレット",
+      "メスフラスコ と コニカルビーカー",
+      "メスフラスコ と ビュレット",
+      "ホールピペット と コニカルビーカー"
+    ],
+    "answer": 0,
+    "exp": "濃度を薄めてはいけない『ホールピペット・ビュレット』は共洗いが必要です。『メスフラスコ・コニカルビーカー』は水で濡れたままでOKです。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">中和滴定の器具</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#ef4444\" opacity=\"0.2\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">共洗いが必要</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">ホールピペット / ビュレット</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#10b981\" opacity=\"0.2\" stroke=\"#10b981\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">水で濡れたままOK</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">メスフラスコ / コニカルビーカー</text></svg>"
+  },
+  {
+    "id": "s77",
+    "heroine": "shiori",
+    "topic": "図表特訓・酸化還元",
+    "intro": "強い酸化剤と還元剤の整理も共通テストでは頻出です。",
+    "q": "次のうち、代表的な『強い酸化剤』に分類されるものはどれ？",
+    "options": [
+      "過マンガン酸カリウム（KMnO₄）",
+      "硫化水素（H₂S）",
+      "シュウ酸（(COOH)₂）",
+      "チオ硫酸ナトリウム（Na₂S₂O₃）"
+    ],
+    "answer": 0,
+    "exp": "KMnO₄・K₂Cr₂O₇・O₃・MnO₂・ハロゲン単体などは酸化剤、H₂S・(COOH)₂・Na₂S₂O₃・Sn²⁺などは還元剤です。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">酸化剤 と 還元剤</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#ef4444\" opacity=\"0.2\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">酸化剤</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">KMnO₄ / K₂Cr₂O₇ / O₃</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#3b82f6\" opacity=\"0.2\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">還元剤</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">H₂S / (COOH)₂ / Na₂S₂O₃</text></svg>"
+  },
+  {
+    "id": "s78",
+    "heroine": "shiori",
+    "topic": "図表特訓・結晶",
+    "intro": "石英や砂の主成分ですね。",
+    "q": "二酸化ケイ素（SiO₂）はどの結晶分類に当てはまる？",
+    "options": [
+      "共有結合の結晶",
+      "イオン結晶",
+      "分子結晶",
+      "金属結晶"
+    ],
+    "answer": 0,
+    "exp": "SiO₂（石英・水晶）やダイヤモンド、黒鉛、Siは『共有結合の結晶』で非常に硬く融点が高いです。",
+    "svg": null
+  },
+  {
+    "id": "s79",
+    "heroine": "shiori",
+    "topic": "図表特訓・石灰",
+    "intro": "生石灰・消石灰・しっくいの関係、整理しておきましょう。",
+    "q": "生石灰（酸化カルシウム CaO）に水を加えるとどうなる？",
+    "options": [
+      "発熱反応で消石灰 Ca(OH)₂ になる",
+      "吸熱反応で消石灰 Ca(OH)₂ になる",
+      "発熱反応で炭酸カルシウムになる",
+      "反応しない"
+    ],
+    "answer": 0,
+    "exp": "CaO + H₂O → Ca(OH)₂（発熱反応）。なお『しっくい』の壁の原料も消石灰 Ca(OH)₂ です。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"6\" width=\"304\" height=\"78\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#10b981\" stroke-width=\"1.5\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#10b981\">石灰の反応</text><text x=\"160\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">生石灰 CaO ＋ H₂O → 消石灰 Ca(OH)₂</text><text x=\"160\" y=\"60\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">（発熱反応） ※しっくいの主成分</text></svg>"
+  },
+  {
+    "id": "s80",
+    "heroine": "shiori",
+    "topic": "図表特訓・リン",
+    "intro": "黄リンの保存方法、安全のためにとても大切ですよね。",
+    "q": "黄リン（P₄）は自然発火しやすいため、何の中で保存する？",
+    "options": [
+      "水の中",
+      "石油（灯油）の中",
+      "エタノールの中",
+      "空気中"
+    ],
+    "answer": 0,
+    "exp": "黄リン（P₄）は水の中、アルカリ金属（Na・Kなど）は石油（灯油）の中で保存します。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">保存方法の比較</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#3b82f6\" opacity=\"0.2\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">黄リン（P₄）</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">水の中（自然発火防止）</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#f59e0b\" opacity=\"0.2\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Na・K（アルカリ金属）</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">石油・灯油の中</text></svg>"
+  },
+  {
+    "id": "m71",
+    "heroine": "milk",
+    "topic": "図表特訓・分子間力",
+    "intro": "分子どうしの仲良しパワー（分子間力）を比べましょ〜♪",
+    "q": "分子間力の大小の一般的な順序として正しいものは？",
+    "options": [
+      "水素結合 ＞ 極性分子 ＞ 無極性分子",
+      "無極性分子 ＞ 極性分子 ＞ 水素結合",
+      "極性分子 ＞ 水素結合 ＞ 無極性分子",
+      "すべて同じ"
+    ],
+    "answer": 0,
+    "exp": "F・O・Nに結合したHが関わる『水素結合』が最も強く、次いで極性分子間力、無極性分子（ファンデルワールス力）の順です。",
+    "svg": "<svg viewBox=\"0 0 320 114\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"104\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ec4899\">分子間力の強さ</text><text x=\"16\" y=\"45\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">水素結合(H₂O等)</text><rect x=\"108\" y=\"34\" width=\"180\" height=\"14\" rx=\"4\" fill=\"#ec4899\"/><text x=\"16\" y=\"69\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">極性分子(HCl等)</text><rect x=\"108\" y=\"58\" width=\"104\" height=\"14\" rx=\"4\" fill=\"#f59e0b\"/><text x=\"16\" y=\"93\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">無極性(CH₄等)</text><rect x=\"108\" y=\"82\" width=\"47\" height=\"14\" rx=\"4\" fill=\"#94a3b8\"/></svg>"
+  },
+  {
+    "id": "m72",
+    "heroine": "milk",
+    "topic": "図表特訓・分子間力",
+    "intro": "分子のカタチと大きさも関係あるの〜！",
+    "q": "同じ無極性分子どうしで、分子間力（ファンデルワールス力）が大きくなる条件は？",
+    "options": [
+      "分子量が大きく、同じ分子量なら表面積が大きい",
+      "分子量が小さく、球状に近い",
+      "分子量が小さく、表面積が小さい",
+      "電気陰性度がゼロのときのみ"
+    ],
+    "answer": 0,
+    "exp": "分子量が大きいほど、また同じ分子量なら枝分かれが少なく表面積が大きいほど接触面が増え分子間力が大きくなります。",
+    "svg": null
+  },
+  {
+    "id": "m73",
+    "heroine": "milk",
+    "topic": "図表特訓・環境",
+    "intro": "地球温暖化クイズだよ〜！CO₂よりすごい気体があるの！",
+    "q": "二酸化炭素の約21倍の温室効果をもつ気体はどれ？",
+    "options": [
+      "メタン（CH₄）",
+      "窒素（N₂）",
+      "アルゴン（Ar）",
+      "水素（H₂）"
+    ],
+    "answer": 0,
+    "exp": "メタン（CH₄）は強力な温室効果ガスです。海底や永久凍土には『メタンハイドレート』として存在しています。",
+    "svg": null
+  },
+  {
+    "id": "m74",
+    "heroine": "milk",
+    "topic": "図表特訓・環境",
+    "intro": "シベリアなどの地中深くに眠ってる「燃える氷」だよっ！",
+    "q": "シベリアなどの地中深くや海底に埋蔵されている、メタンと水の結晶物質は？",
+    "options": [
+      "メタンハイドレート",
+      "ドライアイス",
+      "石炭",
+      "エタンハイドレート"
+    ],
+    "answer": 0,
+    "exp": "水分子のかご構造の中にメタン分子が閉じ込められた物質をメタンハイドレートといいます。",
+    "svg": null
+  },
+  {
+    "id": "m75",
+    "heroine": "milk",
+    "topic": "図表特訓・農業と化学",
+    "intro": "お花や野菜が元気に育つための3大栄養素〜！",
+    "q": "農業における『肥料の3要素（3元素）』の組み合わせは？",
+    "options": [
+      "窒素(N)・リン(P)・カリウム(K)",
+      "炭素(C)・水素(H)・酸素(O)",
+      "鉄(Fe)・銅(Cu)・亜鉛(Zn)",
+      "ナトリウム(Na)・カルシウム(Ca)・マグネシウム(Mg)"
+    ],
+    "answer": 0,
+    "exp": "葉肥えの窒素(N)、実肥えのリン(P)、根肥えのカリウム(K)が肥料の3要素です。",
+    "svg": "<svg viewBox=\"0 0 320 85\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"6\" width=\"304\" height=\"73\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#10b981\" stroke-width=\"1.5\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#10b981\">肥料の3要素</text><text x=\"160\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">N（窒素） ／ P（リン） ／ K（カリウム）</text></svg>"
+  },
+  {
+    "id": "m76",
+    "heroine": "milk",
+    "topic": "図表特訓・食品化学",
+    "intro": "お弁当のハムやソーセージがきれいなピンク色してる理由、知ってる？",
+    "q": "ハムやソーセージの『発色剤』として使われる化合物は？",
+    "options": [
+      "亜硝酸ナトリウム（NaNO₂）",
+      "塩化ナトリウム（NaCl）",
+      "炭酸水素ナトリウム（NaHCO₃）",
+      "水酸化ナトリウム（NaOH）"
+    ],
+    "answer": 0,
+    "exp": "亜硝酸ナトリウム（NaNO₂）は肉の色素と反応して鮮やかな赤色を保つ発色剤として使われます。",
+    "svg": null
+  },
+  {
+    "id": "m77",
+    "heroine": "milk",
+    "topic": "図表特訓・食品化学",
+    "intro": "ビタミンCの化学名ってカッコいいんだよ〜！",
+    "q": "ゼリーなどの食品に含まれる酸化防止剤（ビタミンC）としても知られる還元剤は？",
+    "options": [
+      "L-アスコルビン酸",
+      "酢酸",
+      "クエン酸ナトリウムのみ",
+      "塩化鉄(III)"
+    ],
+    "answer": 0,
+    "exp": "L-アスコルビン酸（ビタミンC）は還元作用があり、食品の酸化防止剤として広く使われます。",
+    "svg": null
+  },
+  {
+    "id": "m78",
+    "heroine": "milk",
+    "topic": "図表特訓・人体",
+    "intro": "わたしたちの体をつくってる元素ランキング〜！",
+    "q": "人体の中の元素で質量割合が多い順（上位4つ）はどれ？",
+    "options": [
+      "O ＞ C ＞ H ＞ N",
+      "C ＞ O ＞ N ＞ H",
+      "N ＞ O ＞ C ＞ H",
+      "H ＞ O ＞ C ＞ N"
+    ],
+    "answer": 0,
+    "exp": "人体は約60%以上が水なので酸素(O)が最多、次いで炭素(C)・水素(H)・窒素(N)の順です。",
+    "svg": "<svg viewBox=\"0 0 320 138\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"128\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#ec4899\">人体中の元素（多い順）</text><text x=\"16\" y=\"45\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">O（酸素）</text><rect x=\"108\" y=\"34\" width=\"180\" height=\"14\" rx=\"4\" fill=\"#3b82f6\"/><text x=\"16\" y=\"69\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">C（炭素）</text><rect x=\"108\" y=\"58\" width=\"85\" height=\"14\" rx=\"4\" fill=\"#475569\"/><text x=\"16\" y=\"93\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">H（水素）</text><rect x=\"108\" y=\"82\" width=\"47\" height=\"14\" rx=\"4\" fill=\"#0ea5e9\"/><text x=\"16\" y=\"117\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">N（窒素）</text><rect x=\"108\" y=\"106\" width=\"22\" height=\"14\" rx=\"4\" fill=\"#ec4899\"/></svg>"
+  },
+  {
+    "id": "m79",
+    "heroine": "milk",
+    "topic": "図表特訓・空気",
+    "intro": "お外で吸い込んでる空気の成分バランス、わかるかな？",
+    "q": "乾燥空気中の気体で体積割合が多い順（上位3つ）はどれ？",
+    "options": [
+      "N₂ ＞ O₂ ＞ Ar",
+      "O₂ ＞ N₂ ＞ CO₂",
+      "N₂ ＞ CO₂ ＞ O₂",
+      "N₂ ＞ O₂ ＞ CO₂"
+    ],
+    "answer": 0,
+    "exp": "窒素(N₂)約78%、酸素(O₂)約21%、アルゴン(Ar)約0.93%、二酸化炭素(CO₂)約0.04%の順です。",
+    "svg": "<svg viewBox=\"0 0 320 114\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"104\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#6366f1\">空気中の気体（多い順）</text><text x=\"16\" y=\"45\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">N₂（約78%）</text><rect x=\"108\" y=\"34\" width=\"180\" height=\"14\" rx=\"4\" fill=\"#6366f1\"/><text x=\"16\" y=\"69\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">O₂（約21%）</text><rect x=\"108\" y=\"58\" width=\"66\" height=\"14\" rx=\"4\" fill=\"#3b82f6\"/><text x=\"16\" y=\"93\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">Ar（約0.9%）</text><rect x=\"108\" y=\"82\" width=\"19\" height=\"14\" rx=\"4\" fill=\"#94a3b8\"/></svg>"
+  },
+  {
+    "id": "m80",
+    "heroine": "milk",
+    "topic": "図表特訓・ガラス",
+    "intro": "普段使ってる透明なガラスの成分だよっ！",
+    "q": "酸化ケイ素（SiO₂）が主成分の結晶・物質として代表的なものは？",
+    "options": [
+      "石英（水晶）・ガラス",
+      "セッケン",
+      "デンプン",
+      "アンモニア"
+    ],
+    "answer": 0,
+    "exp": "SiO₂にNa₂CO₃やCaCO₃を加えて溶かしたのが一般的なソーダ石灰ガラスです。",
+    "svg": null
+  },
+  {
+    "id": "h71",
+    "heroine": "hina",
+    "topic": "図表特訓・地殻",
+    "intro": "地球の地面に多い元素ランキング！これ鉄板だぞ！",
+    "q": "地殻中の元素で質量割合が多い順（上位4つ）はどれ？",
+    "options": [
+      "O ＞ Si ＞ Al ＞ Fe",
+      "Si ＞ O ＞ Fe ＞ Al",
+      "Fe ＞ O ＞ Si ＞ Al",
+      "O ＞ Al ＞ Si ＞ Fe"
+    ],
+    "answer": 0,
+    "exp": "『お(O)し(Si)あ(Al)る(Fe)け(Ca)…』で覚えよう！酸素・ケイ素・アルミニウム・鉄の順です。",
+    "svg": "<svg viewBox=\"0 0 320 138\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"128\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#f97316\">地殻中の元素（多い順）</text><text x=\"16\" y=\"45\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">O（酸素）</text><rect x=\"108\" y=\"34\" width=\"180\" height=\"14\" rx=\"4\" fill=\"#3b82f6\"/><text x=\"16\" y=\"69\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">Si（ケイ素）</text><rect x=\"108\" y=\"58\" width=\"117\" height=\"14\" rx=\"4\" fill=\"#f59e0b\"/><text x=\"16\" y=\"93\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">Al（アルミ）</text><rect x=\"108\" y=\"82\" width=\"49\" height=\"14\" rx=\"4\" fill=\"#94a3b8\"/><text x=\"16\" y=\"117\" font-size=\"10\" font-weight=\"bold\" fill=\"#1e293b\">Fe（鉄）</text><rect x=\"108\" y=\"106\" width=\"34\" height=\"14\" rx=\"4\" fill=\"#ea580c\"/></svg>"
+  },
+  {
+    "id": "h72",
+    "heroine": "hina",
+    "topic": "図表特訓・金属",
+    "intro": "トタンとブリキ、どっちがどっちか一瞬で答えられるか〜？",
+    "q": "鉄（Fe）に『亜鉛（Zn）』をめっきしたもの（トタン）と『スズ（Sn）』をめっきしたもの（ブリキ）の正しい組み合わせは？",
+    "options": [
+      "トタン：Znめっき ／ ブリキ：Snめっき",
+      "トタン：Snめっき ／ ブリキ：Znめっき",
+      "トタン：Cuめっき ／ ブリキ：Znめっき",
+      "どちらもAlめっき"
+    ],
+    "answer": 0,
+    "exp": "イオン化傾向は Zn ＞ Fe ＞ Sn。トタンは傷がついてもZnが先に溶けてFeを守ります（犠牲防食）。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">トタン と ブリキ</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#3b82f6\" opacity=\"0.2\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">トタン</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">Fe に Zn めっき（傷に強い）</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#f59e0b\" opacity=\"0.2\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ブリキ</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">Fe に Sn めっき（光沢あり）</text></svg>"
+  },
+  {
+    "id": "h73",
+    "heroine": "hina",
+    "topic": "図表特訓・王水",
+    "intro": "金（Au）や白金（Pt）も溶かす最強の混合液だぞ！",
+    "q": "金（Au）を溶かす『王水』の混合比（体積比）はどれ？",
+    "options": [
+      "濃硝酸 1 ： 濃塩酸 3",
+      "濃硝酸 3 ： 濃塩酸 1",
+      "濃硫酸 1 ： 濃塩酸 3",
+      "濃硫酸 1 ： 濃硝酸 1"
+    ],
+    "answer": 0,
+    "exp": "王水は『濃硝酸 1 ： 濃塩酸 3』の混合物です。比率が逆にならないよう注意！",
+    "svg": "<svg viewBox=\"0 0 320 85\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"6\" width=\"304\" height=\"73\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#eab308\" stroke-width=\"1.5\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#eab308\">王水の体積比</text><text x=\"160\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">濃硝酸 (HNO₃) ： 濃塩酸 (HCl) ＝ 1 ： 3</text></svg>"
+  },
+  {
+    "id": "h74",
+    "heroine": "hina",
+    "topic": "図表特訓・宝石",
+    "intro": "ルビーとかサファイアの正体、実はアルミの酸化物なんだぜ！",
+    "q": "ルビーやサファイアの主成分である金属酸化物はどれ？",
+    "options": [
+      "酸化アルミニウム（Al₂O₃）",
+      "酸化鉄(III)（Fe₂O₃）",
+      "二酸化ケイ素（SiO₂）",
+      "酸化銅(II)（CuO）"
+    ],
+    "answer": 0,
+    "exp": "どちらも主成分はAl₂O₃（コランダム）で、わずかな不純物（Cr³⁺など）で色が決まります。",
+    "svg": null
+  },
+  {
+    "id": "h75",
+    "heroine": "hina",
+    "topic": "図表特訓・光触媒",
+    "intro": "日本人研究者の大発見！窓ガラスの汚れを自動で分解するスゴいやつだ！",
+    "q": "光が当たると汚れを分解する『光触媒』としてコーティングに使われる物質は？",
+    "options": [
+      "酸化チタン(IV)（TiO₂）",
+      "酸化亜鉛（ZnO）",
+      "酸化アルミニウム（Al₂O₃）",
+      "酸化鉄(III)（Fe₂O₃）"
+    ],
+    "answer": 0,
+    "exp": "TiO₂（酸化チタン）は紫外線を受けると強い酸化作用と超親水性を示し、セルフクリーニングに利用されます。",
+    "svg": null
+  },
+  {
+    "id": "h76",
+    "heroine": "hina",
+    "topic": "図表特訓・沈殿",
+    "intro": "金属イオンの硫化物沈殿、この色わかるか〜？",
+    "q": "硫化カドミウム（CdS）の沈殿の色は何色？",
+    "options": [
+      "黄色",
+      "黒色",
+      "白色",
+      "赤褐色"
+    ],
+    "answer": 0,
+    "exp": "CdSは黄色沈殿、ZnSは白色沈殿、CuS・PbS・FeSは黒色沈殿です。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">硫化物沈殿の色</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#eab308\" opacity=\"0.2\" stroke=\"#eab308\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">CdS（黄色）</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">カドミウム</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#94a3b8\" opacity=\"0.2\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ZnS（白色）</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">亜鉛</text></svg>"
+  },
+  {
+    "id": "h77",
+    "heroine": "hina",
+    "topic": "図表特訓・操作",
+    "intro": "ろ紙の下を減圧してスピーディーにろ過する装置、名前覚えてる？",
+    "q": "ブフナー漏斗と水流ポンプ（アスピレーター）を使って減圧しながらろ過する操作を何という？",
+    "options": [
+      "吸引ろ過（減圧ろ過）",
+      "自然ろ過",
+      "再結晶",
+      "抽出"
+    ],
+    "answer": 0,
+    "exp": "結晶などの固体を素早く水分から分けたいときに使う『吸引ろ過』です。",
+    "svg": null
+  },
+  {
+    "id": "h78",
+    "heroine": "hina",
+    "topic": "図表特訓・工業",
+    "intro": "アルミニウムの融解塩電解、融点を下げる工夫がポイントだ！",
+    "q": "ホール・エルー法でアルミナ（Al₂O₃）の融点を下げるために加える物質は？",
+    "options": [
+      "氷晶石（Na₃AlF₆）",
+      "塩化ナトリウム（NaCl）",
+      "炭酸カルシウム（CaCO₃）",
+      "濃硫酸（H₂SO₄）"
+    ],
+    "answer": 0,
+    "exp": "Al₂O₃の融点は2000℃以上ですが、氷晶石に溶かすことで約950℃で融解塩電解できます。",
+    "svg": null
+  },
+  {
+    "id": "h79",
+    "heroine": "hina",
+    "topic": "図表特訓・工業",
+    "intro": "食塩水の電気分解で作る工業的製法！",
+    "q": "食塩水を電気分解して水酸化ナトリウム（NaOH）を得る現代の工業的製法は？",
+    "options": [
+      "イオン交換膜法",
+      "接触法",
+      "オストワルト法",
+      "ソルベー法"
+    ],
+    "answer": 0,
+    "exp": "陽イオン交換膜でNa⁺だけを通し、高純度のNaOHとCl₂・H₂を得ます。",
+    "svg": null
+  },
+  {
+    "id": "h80",
+    "heroine": "hina",
+    "topic": "図表特訓・典型/遷移",
+    "intro": "Feは周期表のどっちのグループだ〜？",
+    "q": "鉄（Fe）やマンガン（Mn）の分類として正しいものは？",
+    "options": [
+      "遷移元素",
+      "典型元素（1族）",
+      "典型元素（14族）",
+      "希ガス"
+    ],
+    "answer": 0,
+    "exp": "3〜11族のFe・Mn・Cu・Ag・Crなどは遷移元素です。有色のイオンや錯イオンを作りやすいのが特徴です。",
+    "svg": null
+  },
+  {
+    "id": "r67",
+    "heroine": "rin",
+    "topic": "図表特訓・樹脂",
+    "intro": "合成樹脂の分類は整理しておかないと本番で落とすわよ。",
+    "q": "加熱すると硬くなり、立体網目状構造をもつ『熱硬化性樹脂』の組み合わせは？",
+    "options": [
+      "フェノール樹脂・尿素樹脂・メラミン樹脂",
+      "ポリエチレン・ポリ塩化ビニル・ポリスチレン",
+      "ポリプロピレン・PET・ナイロン",
+      "ポリ酢酸ビニル・ビニロン"
+    ],
+    "answer": 0,
+    "exp": "鎖状構造で加熱すると軟化する『熱可塑性樹脂』と、立体網目状構造で硬くなる『熱硬化性樹脂』を区別しましょう。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">樹脂の分類</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#3b82f6\" opacity=\"0.2\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">熱可塑性樹脂</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">鎖状：加熱で軟化（PE/PVC等）</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#ef4444\" opacity=\"0.2\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">熱硬化性樹脂</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">網目状：加熱で硬化（フェノール/尿素/メラミン）</text></svg>"
+  },
+  {
+    "id": "r68",
+    "heroine": "rin",
+    "topic": "図表特訓・中和滴定",
+    "intro": "言葉の定義を曖昧にしている人が多すぎるわ。ちゃんと答えなさい。",
+    "q": "中和滴定における『中和点（当量点）』と『終点』の違いとして正しい説明は？",
+    "options": [
+      "中和点＝酸と塩基が過不足なく反応した点 ／ 終点＝指示薬の色が変わった点",
+      "中和点＝指示薬が変わった点 ／ 終点＝過不足なく反応した点",
+      "どちらも全く同じ意味",
+      "終点＝pHが必ず7になる点"
+    ],
+    "answer": 0,
+    "exp": "理論上の過不足ない点が中和点（当量点）、実際に指示薬が変色して滴定を止める点が終点です。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">中和点 と 終点</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#6366f1\" opacity=\"0.2\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">中和点（当量点）</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">H⁺とOH⁻が過不足なく反応した点</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#ec4899\" opacity=\"0.2\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">終点</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">指示薬の色が変化した点</text></svg>"
+  },
+  {
+    "id": "r69",
+    "heroine": "rin",
+    "topic": "図表特訓・化学平衡",
+    "intro": "平衡定数の式、うっかり余計なものを入れないことね。",
+    "q": "C(黒鉛) + H₂O(気) ⇄ CO(気) + H₂(気) の平衡定数Kの式に含め**ない**物質は？",
+    "options": [
+      "C(黒鉛)（固体）",
+      "H₂O(気)",
+      "CO(気)",
+      "H₂(気)"
+    ],
+    "answer": 0,
+    "exp": "固体や純粋な液体の濃度は一定とみなすため、平衡定数Kの式には代入しません。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"6\" width=\"304\" height=\"78\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#6366f1\">平衡定数のルール</text><text x=\"160\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">K = [CO][H₂] / [H₂O]</text><text x=\"160\" y=\"60\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">※固体 C(黒鉛) は代入しない！</text></svg>"
+  },
+  {
+    "id": "r70",
+    "heroine": "rin",
+    "topic": "図表特訓・化学平衡",
+    "intro": "ハーバー・ボッシュ法のグラフ問題よ。",
+    "q": "N₂ + 3H₂ ⇄ 2NH₃ の反応で、活性化エネルギーを下げて反応速度を速めるために用いるものは？",
+    "options": [
+      "鉄を主成分とする触媒",
+      "冷却装置",
+      "減圧ポンプ",
+      "水を大量に加えること"
+    ],
+    "answer": 0,
+    "exp": "触媒を用いると反応経路が変わり、活性化エネルギーの山が低くなって速やかに平衡に達します。",
+    "svg": null
+  },
+  {
+    "id": "r71",
+    "heroine": "rin",
+    "topic": "図表特訓・溶解度積",
+    "intro": "溶解度積 Ksp の判断基準、基本中の基本よ。",
+    "q": "Ag⁺とCl⁻を混ぜた直後に [Ag⁺][Cl⁻] ＞ Ksp となったとき、どうなる？",
+    "options": [
+      "AgClが沈殿し、上澄み液では [Ag⁺][Cl⁻] ＝ Ksp になる",
+      "沈殿はまったく生じない",
+      "すべてのAg⁺が気体になる",
+      "Kspが2倍になる"
+    ],
+    "answer": 0,
+    "exp": "溶解度積を超えると沈殿が生じ、平衡に達した上澄み液では [Ag⁺][Cl⁻] ＝ Ksp が成り立ちます。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Ksp の判定</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#ef4444\" opacity=\"0.2\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">[Ag⁺][Cl⁻] ＞ Ksp</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">沈殿が生じる</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#10b981\" opacity=\"0.2\" stroke=\"#10b981\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">[Ag⁺][Cl⁻] ＜ Ksp</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">沈殿しない（そのまま）</text></svg>"
+  },
+  {
+    "id": "r72",
+    "heroine": "rin",
+    "topic": "図表特訓・溶解度積",
+    "intro": "逆のケースも確認しておくわよ。",
+    "q": "溶液を混ぜた直後に [Ag⁺][Cl⁻] ＜ Ksp の場合、どうなる？",
+    "options": [
+      "沈殿は生じず、そのまま溶解している",
+      "直ちに大量の沈殿ができる",
+      "沸騰する",
+      "pHが急上昇する"
+    ],
+    "answer": 0,
+    "exp": "イオン積が溶解度積を下回っていれば不飽和なので沈殿は生じません。",
+    "svg": null
+  },
+  {
+    "id": "r73",
+    "heroine": "rin",
+    "topic": "図表特訓・電離平衡",
+    "intro": "弱酸の電離度αの近似式、スラスラ出てこないと困るわね。",
+    "q": "濃度C、電離定数Kaの弱酸水溶液（α≪1）において、電離度αを表す近似式は？",
+    "options": [
+      "α ＝ √(Ka / C)",
+      "α ＝ Ka × C",
+      "α ＝ C / Ka",
+      "α ＝ √(C / Ka)"
+    ],
+    "answer": 0,
+    "exp": "Ka ≒ Cα² より、α ≒ √(Ka / C) と求められます。",
+    "svg": "<svg viewBox=\"0 0 320 90\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"6\" width=\"304\" height=\"78\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#6366f1\">弱酸の電離平衡（α≪1）</text><text x=\"160\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">Ka ≒ Cα²  →  α ≒ √(Ka / C)</text><text x=\"160\" y=\"60\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">[H⁺] ＝ Cα ≒ √(C・Ka)</text></svg>"
+  },
+  {
+    "id": "r74",
+    "heroine": "rin",
+    "topic": "図表特訓・触媒",
+    "intro": "工業的製法と触媒の組み合わせ、ここで完璧にしなさい。",
+    "q": "『接触法（硫酸）』と『オストワルト法（硝酸）』で使われる触媒の組み合わせは？",
+    "options": [
+      "接触法：V₂O₅ ／ オストワルト法：Pt",
+      "接触法：Pt ／ オストワルト法：V₂O₅",
+      "接触法：Fe ／ オストワルト法：MnO₂",
+      "どちらもCu"
+    ],
+    "answer": 0,
+    "exp": "ハーバー・ボッシュ法はFe、接触法はV₂O₅（酸化バナジウム(V)）、オストワルト法はPt（白金）です。",
+    "svg": "<svg viewBox=\"0 0 320 108\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"6\" width=\"304\" height=\"96\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#6366f1\" stroke-width=\"1.5\"/><text x=\"160\" y=\"24\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#6366f1\">有名な工業的製法の触媒</text><text x=\"160\" y=\"42\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ハーバー・ボッシュ法：Fe（鉄）</text><text x=\"160\" y=\"60\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">接触法（硫酸）：V₂O₅</text><text x=\"160\" y=\"78\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">オストワルト法（硝酸）：Pt（白金）</text></svg>"
+  },
+  {
+    "id": "r75",
+    "heroine": "rin",
+    "topic": "図表特訓・中和滴定",
+    "intro": "メチルオレンジの変色域、答えられるわよね？",
+    "q": "メチルオレンジの色変化（酸性側 → 塩基性側）として正しいものは？",
+    "options": [
+      "赤色 → 黄色",
+      "無色 → 赤色",
+      "黄色 → 青色",
+      "青色 → 赤色"
+    ],
+    "answer": 0,
+    "exp": "メチルオレンジは変色域が酸性側（pH 3.1〜4.4）にあり、酸性で赤色、塩基性で黄色になります。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">指示薬の色変化</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#f59e0b\" opacity=\"0.2\" stroke=\"#f59e0b\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">メチルオレンジ</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">酸性(赤) → 塩基性(黄)</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#ec4899\" opacity=\"0.2\" stroke=\"#ec4899\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">フェノールフタレイン</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">酸性(無色) → 塩基性(赤)</text></svg>"
+  },
+  {
+    "id": "r76",
+    "heroine": "rin",
+    "topic": "図表特訓・反応熱",
+    "intro": "符号のミスだけは絶対許さないわよ。",
+    "q": "N₂ + 3H₂ ⇄ 2NH₃  ΔH ＝ －92 kJ のように、ΔHが負の値（－）の反応は何反応？",
+    "options": [
+      "発熱反応",
+      "吸熱反応",
+      "中立反応",
+      "光反応"
+    ],
+    "answer": 0,
+    "exp": "エンタルピー変化ΔHが負なら発熱反応、正（＋57.2 kJなど）なら吸熱反応です。",
+    "svg": "<svg viewBox=\"0 0 320 96\" class=\"w-full max-w-sm mx-auto\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"5\" y=\"5\" width=\"310\" height=\"86\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"160\" y=\"22\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ΔH の符号</text><rect x=\"18\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#ef4444\" opacity=\"0.2\" stroke=\"#ef4444\" stroke-width=\"1.5\"/><text x=\"84\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ΔH ＜ 0（負）</text><text x=\"84\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">発熱反応</text><rect x=\"170\" y=\"32\" width=\"132\" height=\"50\" rx=\"6\" fill=\"#3b82f6\" opacity=\"0.2\" stroke=\"#3b82f6\" stroke-width=\"1.5\"/><text x=\"236\" y=\"52\" font-size=\"11\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#1e293b\">ΔH ＞ 0（正）</text><text x=\"236\" y=\"70\" font-size=\"9\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#334155\">吸熱反応</text></svg>"
+  }
+];
+
 
     const state = {
       money: 1500,
