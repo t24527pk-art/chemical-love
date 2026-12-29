@@ -1273,7 +1273,67 @@
         `).join('');
       }
     }
+    // ===== 好感度ランク・解放要素・イベント定義 =====
+    const AFFECTION_RANKS = [
+      { min: 0,     label: '知り合い' },
+      { min: 100,   label: '放課後の勉強仲間' },
+      { min: 500,   label: '気になる相手' },
+      { min: 1000,  label: '恋人' },
+      { min: 3000,  label: '深い絆の恋人' },
+      { min: 5000,  label: '運命の相手' },
+      { min: 10000, label: '永遠のパートナー（結婚）' }
+    ];
 
+    const UNLOCKABLES = [
+      { min: 0,     type: 'spot',   label: '図書室' },
+      { min: 50,    type: 'action', label: '頭をなでる' },
+      { min: 150,   type: 'spot',   label: '帰り道のカフェ' },
+      { min: 300,   type: 'action', label: '手を繋いで歩く' },
+      { min: 600,   type: 'spot',   label: '夏祭り・花火大会' },
+      { min: 1000,  type: 'spot',   label: '夜の遊園地' },
+      { min: 2500,  type: 'action', label: '肩を寄せて休む' },
+      { min: 5000,  type: 'spot',   label: '冬のイルミネーション' },
+      { min: 10000, type: 'spot',   label: '秘密の屋上（特別イベント）' }
+    ];
+
+    const MILESTONE_EVENTS = [
+      {
+        id: 'confession',
+        min: 1000,
+        title: '放課後の屋上にて',
+        buttonLabel: '想いを伝える（告白する）',
+        lines: [
+          '「……あのね、最近ずっと一緒に勉強してて、気づいたことがあるんだ。」',
+          '「化学の公式より、君と過ごす時間のことばかり考えちゃうの。」',
+          '「……もしよかったら、これからもずっと、隣にいてもいいかな？」'
+        ],
+        successRank: '恋人',
+        rewardMessage: '関係が【恋人】になりました！新しいデートスポットとセリフが解放されました。'
+      },
+      {
+        id: 'propose',
+        min: 10000,
+        title: '星空の下で',
+        buttonLabel: '指輪を渡す（プロポーズ）',
+        lines: [
+          '「共通テストを乗り越えてから、いろんな季節を一緒に過ごしてきたね。」',
+          '「これからもずっと、同じ未来を見て歩いていきたい。」',
+          '「……俺（私）と、結婚してくれますか？」'
+        ],
+        successRank: '永遠のパートナー（結婚）',
+        rewardMessage: '【結婚】しました！おめでとうございます！'
+      }
+    ];
+
+    // 今の好感度からランク名を取得する関数
+    function getAffectionRankLabel(aff) {
+      let current = AFFECTION_RANKS[0].label;
+      for (const r of AFFECTION_RANKS) {
+        if (aff >= r.min) current = r.label;
+      }
+      return current;
+    }
+    // ===============================================
         // 自動セーブ＆ロード機能
     function saveGame() {
       localStorage.setItem('chemical_love_save', JSON.stringify(state));
