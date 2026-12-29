@@ -1274,7 +1274,26 @@
       }
     }
 
+        // 自動セーブ＆ロード機能
+    function saveGame() {
+      localStorage.setItem('chemical_love_save', JSON.stringify(state));
+    }
+
+    function loadGame() {
+      const saved = localStorage.getItem('chemical_love_save');
+      if (saved) {
+        Object.assign(state, JSON.parse(saved));
+      }
+    }
+
+    // ページが閉じられる直前や操作のたびに自動セーブ
+    window.addEventListener('beforeunload', saveGame);
+    document.addEventListener('click', () => {
+      setTimeout(saveGame, 100);
+    });
+
     window.addEventListener('DOMContentLoaded', () => {
+      loadGame(); // 起動時に前回のデータを読み込む
       updateHeaderAndHome();
       refreshHomeDialogue();
     });
